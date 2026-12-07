@@ -1,2 +1,1 @@
-# Google AdSense 승인 후 아래 pub-0000000000000000을 본인 게시자 ID로 교체하세요.
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-4344637937510386, DIRECT, f08c47fec0942fa0

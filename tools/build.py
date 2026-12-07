@@ -167,6 +167,8 @@ def render_guide(entry, country, entries):
   <meta property="og:type" content="article" />
   <meta property="og:url" content="{url}" />
   <link rel="stylesheet" href="../styles.css" />{canon}
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4344637937510386" crossorigin="anonymous"></script>
+  <meta name="google-adsense-account" content="ca-pub-4344637937510386">
 {faq_ld(entry)}</head>
 <body>
   <header class="topbar">
