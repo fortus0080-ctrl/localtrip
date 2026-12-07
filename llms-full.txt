@@ -1,7 +1,7 @@
 # 차이나패스 (ChinaPass) 전체 가이드 원문 요약
 
 ## 중국 고속철 12306 위챗·공식앱 예매 및 여권 실명인증 방법
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/12306-rail.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/12306-rail.html
 지역: 전국 공통 / 유형: 고속철·교통·결제 / 공식 예약처:  
 요약: 트립닷컴 수수료 없이 정가로 중국 기차표를 예매하려면 12306 공식 앱이나 위챗 미니프로그램에서 여권 인증 1회가 필요합니다.
 순서: 12306 앱 또는 위챗 '铁路12306' 미니프로그램에서 영문 전환 후 회원가입 → 여권 사진 업로드로 실명 인증 완료 (보통 수 분~수 시간 소요) → 한국 비자/마스터카드 또는 알리페이 연동으로 수수료 없이 정가 결제
@@ -10,7 +10,7 @@ Q. 중국 고속철 예매는 며칠 전에 열리나요?
 A. 출발일 포함 15일 전(출발 14일 전)에 오픈됩니다. 예: 12월 25일 탑승 열차는 12월 11일 오픈.
 
 ## 베이징 중국국가박물관 무료 위챗 예약 & 만리장성 케이블카 가이드
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/beijing-museum-wall.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/beijing-museum-wall.html
 지역: 베이징 / 유형: 박물관·유적 / 공식 예약처:  
 요약: 천안문 광장 옆 중국국가박물관(무료)의 치열한 위챗 예약 팁과 만리장성(팔달령/모전욕) 케이블카 예약 방법을 함께 정리했습니다.
 순서: 중국국가박물관은 위챗 '国家博物馆' 미니프로그램에서 7일 전 17:00(중국시간) 오픈 시 여권 정보 입력 → 천안문 광장 진입 자체도 위챗 '天安门广场预约参观' 사전 예약이 필요한 경우가 많으므로 자금성/국가박물관 예약 내역 지참 → 만리장성은 팔달령('八达岭长城' 위챗) 또는 외국인에게 쾌적한 모전욕('慕田峪长城' 위챗/트립닷컴) 중 선택
@@ -19,7 +19,7 @@ Q. 천안문 광장만 걸어가려 해도 예약이 필요한가요?
 A. 네, 천안문 광장 진입 시 검문소에서 당일 자금성·국가박물관 예약 내역이나 천안문 광장 예약 QR을 확인합니다.
 
 ## 백두산 북파·서파 위챗(长白山) 입장권 예약 & 403 에러 해결
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/changbaishan.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/changbaishan.html
 지역: 백두산 / 유형: 풍경구·명소 / 공식 예약처:  
 요약: 백두산 북파 위챗 미니프로그램 예약 시 검표 입구(01 池北区交通集散中心) 선택과 한국 IP code 403 에러 해결 방법을 총정리했습니다.
 순서: 위챗에서 '长白山' 또는 '长白山一机游' 미니프로그램 검색 → 하단 '我的' 탭에서 여권번호·영문명 실명 등록 선행 (미등록 시 403 에러 발생 확률 높음) → 북파(长白山北景区) 선택 후 검표 입구는 이도백하 출발 기준 '01 池北区交通集散中心(HOT)' 지정 → 한국에서 403 에러가 계속 뜨면 '长白山一机游' 또는 트립닷컴·이도백하 호텔 프런트 대리 예약 활용
@@ -30,7 +30,7 @@ Q. 백두산 북파 검표 입구는 어디로 골라야 하나요?
 A. 이도백하 시내 출발 기준 '01 池北区交通集散中心'이 정석입니다.
 
 ## 사천 청두 자이언트 판다 번식연구기지 위챗 실명 예약 방법
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/chengdu-panda.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/chengdu-panda.html
 지역: 사천(청두) / 유형: 풍경구·명소 / 공식 예약처:  
 요약: 청두 판다기지는 현장 매표가 폐지되어 위챗 미니프로그램에서 여권 실명 사전 예약을 해야 하며, 판다가 활발한 오전 타임이 빨리 마감됩니다.
 순서: 위챗에서 '成都大熊猫繁育研究基地' 공식 미니프로그램 검색 → 오전 타임(07:30~12:00) 선택 (판다가 대나무 먹고 활동하는 시간이 오전) → 여권(护照) 유형 선택 후 여권번호·영문명 입력 및 결제 → 입장 당일 남문(南门) 또는 서문(西门)에서 여권 원본 제시 후 입장
@@ -39,7 +39,7 @@ Q. 청두 판다기지 오전과 오후 중 언제가 좋나요?
 A. 판다는 낮에 잠자는 경우가 많아 무조건 오전 타임(07:30~10:30) 방문을 추천합니다.
 
 ## 충칭 장강 케이블카(长江索道) 위챗 번호표 & 우롱 천생삼교 가이드
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/chongqing-cablecar.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/chongqing-cablecar.html
 지역: 충칭 / 유형: 풍경구·명소 / 공식 예약처:  
 요약: 충칭 장강 케이블카는 현장 대기 2시간이 기본이라 위챗 '重庆索道公司'에서 시간대별 번호표를 먼저 끊어두고 이동해야 시간을 아낍니다.
 순서: 위챗 '重庆索道公司' 미니프로그램 접속 후 신화루(新华路·북안) 또는 상신제(上新街·남안) 출발지 선택 → 여권 정보 입력 후 편도/왕복 결제 및 대기 번호 확인 → 남안(上新街)에서 북안 쪽으로 타는 편이 대기 줄이 상대적으로 짧은 편 → 우롱 천생삼교·선녀산은 이동 거리가 멀어 일일 투어 또는 고속철 연계 권장
@@ -48,7 +48,7 @@ Q. 장강 케이블카 왕복과 편도 중 무엇이 좋나요?
 A. 편도로 한 번 건너간 뒤 돌아올 때는 지하철이나 다리 야경 산책으로 돌아오는 코스가 효율적입니다.
 
 ## 충칭 홍야동(洪崖洞) 야경 무료 위챗 예약 & 리즈바 전망대 팁
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/chongqing-hongyadong.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/chongqing-hongyadong.html
 지역: 충칭 / 유형: 풍경구·명소 / 공식 예약처:  
 요약: 충칭 야경 1순위 홍야동은 무료 입장이지만 혼잡 시간대에는 위챗 미니프로그램 '洪崖洞' 사전 예약이 없으면 내부 진입이 통제됩니다.
 순서: 위챗에서 '洪崖洞' 공식 계정/미니프로그램 검색 후 '预约入园(입장 예약)' 선택 → 방문 날짜·시간대 선택 후 여권(护照) 번호 및 영문명 입력 (입장료 0원) → 야경 점등 시간(보통 19:00~23:00)에는 인파가 몰리므로 천쓰먼 대교(千厮门大桥) 위나 맞은편 장베이쭈이에서 찍는 것도 추천 → 리즈바역(李子坝) 모노레일 관통 뷰는 별도 예약 없이 지상 전망대 이용 가능
@@ -57,7 +57,7 @@ Q. 충칭 홍야동 점등 시간은 몇 시인가요?
 A. 계절에 따라 다르지만 보통 저녁 19:00 전후에 켜져서 23:00경 소등합니다.
 
 ## 베이징 자금성(고궁박물원) 위챗 예약 & 매진 시 우회 방법
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/forbidden-city.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/forbidden-city.html
 지역: 베이징 / 유형: 박물관·유적 / 공식 예약처:  
 요약: 자금성은 현장 매표소가 아예 없어 위챗 미니프로그램 '故宫博物院' 사전 예약이나 공식 영문 이메일·여행사 우회가 필수입니다.
 순서: 위챗 '故宫博物院' 미니프로그램에서 '购票(예매)' 클릭 → 외국인 여권(护照) 유형 선택 후 영문명·여권번호 정확히 입력 → 성수기 오픈 즉시 매진될 경우 자금성 영문 공식 예약 메일(bookingticket@dpm.org.cn) 또는 클룩/트립닷컴 활용 → 입장 당일 실물 여권 필수 지참 (별도 종이표 없이 여권 스캔으로 입장)
@@ -66,7 +66,7 @@ Q. 자금성 위챗 예매가 매진되었는데 현장 구매가 가능한가�
 A. 아니요, 자금성은 현장 매표소가 없습니다. 성수기 매진 시 공식 외국인 메일이나 대행 상품을 이용해야 합니다.
 
 ## 광저우 캔톤페어(광교전) 바이어 사전 등록·위챗 연동·전시장 팁
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/guangzhou-canton-fair.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/guangzhou-canton-fair.html
 지역: 광저우 / 유형: 고속철·교통·결제 / 공식 예약처:  
 요약: 광저우 캔톤페어(파저우 전시장) 출장 시 공식 바이어 배지 사전 등록, 위챗 미니프로그램 연동, 공항 현장 발급 동선을 정리했습니다.
 순서: 캔톤페어 공식 영문 사이트 또는 위챗 '广交会(Canton Fair)'에서 바이어 사전 등록(여권·명함·증명사진 업로드) → 승인 후 발급되는 'Receipt(교환증)'를 저장해 백운공항 도착 로비 또는 지정 호텔 배지 데스크에서 실물 배지 수령 → 전시장 내부 식당·셔틀·부스 검색은 위챗 '广交会' 미니프로그램이 가장 빠름 → 파저우 전시장 주변은 택시 잡기가 극심하므로 디디추싱 또는 지하철 8호선(新港东/琶洲역) 이용 권장
@@ -75,7 +75,7 @@ Q. 캔톤페어 바이어 배지는 한 번 만들면 다음 기수에도 쓰나
 A. 네, 기존 배지를 분실하지 않고 보관하면 다음 기수에도 그대로 재사용할 수 있습니다.
 
 ## 광저우 캔톤타워(광저우타워) 시간대 예매 & 백운공항 라운지 가이드
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/guangzhou-canton-tower.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/guangzhou-canton-tower.html
 지역: 광저우 / 유형: 풍경구·명소 / 공식 예약처:  
 요약: 광저우 랜드마크 캔톤타워 야경 시간대(18~20시) 예약과 광저우 백운 국제공항(CAN) T1/T2 라운지 이용법을 정리했습니다.
 순서: 캔톤타워는 위챗 '广州塔' 미니프로그램에서 티켓 종류(433m 전망대 / 450m 야외 / 488m 최고층) 선택 → 일몰·야경 골든타임(18:00~20:00)은 2~3일 전 매진되므로 미리 시간대 지정 예매 필수 → 백운공항(CAN) T1/T2 국제선 출발 시 DragonPass·PP카드 또는 위챗 '机场通'으로 VIP 라운지 예약
@@ -84,7 +84,7 @@ Q. 캔톤타워 어떤 티켓을 사야 가장 가성비가 좋나요?
 A. 대부분 450m 야외 전망대+버블트램(관람차) 또는 433m 실내 전망대 코스를 많이 선택합니다.
 
 ## 항저우 샤오산 국제공항 VIP 라운지 & 항저우동역 고속철 가이드
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/hangzhou-airport.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/hangzhou-airport.html
 지역: 항저우 / 유형: 공항·라운지 / 공식 예약처:  
 요약: 항저우 샤오산 공항(HGH) T4 국제선 라운지와 상하이↔항저우 고속철(항저우동역) 이용 시 여권 입장 동선을 정리했습니다.
 순서: 샤오산 공항 T4 국제선 출국 시 DragonPass/PP카드 지원 라운지 우선 확인 → 국내선 환승 및 VIP 패스트트랙은 위챗 '杭州萧山国际机场' 공식 계정에서 서비스 조회 → 상하이 홍차오역↔항저우동역 고속철은 약 45~60분 소요되며 12306 또는 트립닷컴 예매 후 여권 스캔 탑승
@@ -93,7 +93,7 @@ Q. 상하이에서 항저우까지 고속철로 얼마나 걸리나요?
 A. KTX급 고속열차 기준으로 약 45분~1시간이면 도착합니다.
 
 ## 항저우 서호 유람선·영은사·송성가무쇼 위챗 예약 가이드
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/hangzhou-westlake.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/hangzhou-westlake.html
 지역: 항저우 / 유형: 풍경구·명소 / 공식 예약처:  
 요약: 항저우 핵심 코스인 영은사(비래봉)와 서호 유람선, 송성가무쇼의 위챗 미니프로그램 예약 절차와 외국인 현장 구매 팁을 정리했습니다.
 순서: 영은사 입장 시 위챗 '杭州寺院参观预约平台'에서 비래봉+영은사 권종 선택 → 여권(护照) 선택 후 영문명·여권번호 입력 및 알리페이/위챗페이 결제 → 서호 유람선은 선착장 매표소 현장 구매나 위챗 '西湖旅游' QR 스캔 구매 가능 → 송성가무쇼는 좌석 등급 선택이 필요해 트립닷컴·클룩 사전 예매가 더 편리함
@@ -102,7 +102,7 @@ Q. 항저우 서호 입장료가 있나요?
 A. 서호 호수 주변 산책로는 무료이며, 유람선이나 뇌봉탑·영은사 같은 유료 시설만 티켓을 구매합니다.
 
 ## 지난 야오창 공항 VIP 라운지 위챗 예약 및 이용 가이드
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/jinan-lounge.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/jinan-lounge.html
 지역: 지난(제남) / 유형: 공항·라운지 / 공식 예약처:  
 요약: 지난(제남) 국제공항 VIP 라운지는 중국 로컬 위챗 미니프로그램 전용 예약이 많아 한국인이 사전에 확인하기 어렵습니다. 예약 경로와 대안을 정리했습니다.
 순서: 위챗에서 '济南国际机场' 공식 계정 검색 후 '贵宾服务(VIP 서비스)' 메뉴 진입 → 탑승 터미널(국제선/국내선)과 항공편명, 여권 영문명 입력 → PP카드·더 라운지 미지원 시간대나 구역은 현장 유료 결제 또는 대행 예약 필요 → 라운지 위치나 입장 가능 여부가 불명확할 때는 현장 소통 카드로 안내데스크에 바로 문의
@@ -111,7 +111,7 @@ Q. 지난공항 VIP 라운지는 위챗 없이 이용할 수 없나요?
 A. 국제선 일부 라운지는 트립닷컴·DragonPass 바우처나 현장 유료 결제로 이용 가능하지만, 로컬 전용 귀빈실은 위챗 예약이 필요합니다.
 
 ## 중국 인기 식당 위챗 원격 줄서기(美味不用等) & 번호표 받기
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/local-queue.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/local-queue.html
 지역: 전국 공통 / 유형: 맛집·줄서기 / 공식 예약처:  
 요약: 하이디라오·페이따추 등 중국 인기 식당은 위챗 원격 줄서기 없이 방문하면 2시간 이상 대기하는 경우가 많습니다.
 순서: 위챗 '美味不用等' 미니프로그램에서 매장명 중국어로 검색 → 한국 번호(+82) SMS 인증이 막히면 매장 앞 직원에게 여권 또는 임시 번호표 발급 요청 → 식당 도착 시 포털의 '현장 소통 카드'를 보여주며 대기 번호표 요청
@@ -120,7 +120,7 @@ Q. 중국 식당 웨이팅 앱은 한국 전화번호로 되나요?
 A. 일부 매장은 +86(중국 번호)만 받아 한국 번호 인증이 막힙니다. 현장 직원에게 직접 번호표를 요청하세요.
 
 ## 칭다오 맥주박물관 A/B코스 위챗 예약 & 자오둥 공항 라운지 가이드
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/qingdao-beer.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/qingdao-beer.html
 지역: 칭다오 / 유형: 맛집·줄서기 / 공식 예약처:  
 요약: 한국인 최애 주말 여행지 칭다오의 맥주박물관 시음 코스 예약법과 신공항 자오둥(TAO) 라운지·로컬 꼬치집 웨이팅 팁을 정리했습니다.
 순서: 칭다오 맥주박물관은 위챗 '青岛啤酒博物馆' 또는 현장 매표소에서 A코스(일반·원액 2잔) / B코스(시음 패키지) 선택 → 신호산 공원·소어산 공원 등 주요 전망대는 위챗 '青岛本地宝' 안내 및 현장 QR 구매 가능 → 자오둥 국제공항(TAO) 국제선 라운지는 PP카드/더 라운지 또는 위챗 '青岛国际机场' 서비스 확인
@@ -129,7 +129,7 @@ Q. 칭다오 자오둥 공항에서 시내(5.4광장)까지 얼마나 걸리나�
 A. 지하철 8호선+환승 또는 택시/디디로 약 50분~1시간 10분 정도 걸립니다.
 
 ## 상하이 푸동·홍차오 공항 VIP 라운지 & 시내 인기 식당 줄서기
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-airport.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-airport.html
 지역: 상하이 / 유형: 공항·라운지 / 공식 예약처:  
 요약: 상하이 푸동(PVG)·홍차오(SHA) 공항 라운지 이용 조건과 난징동루·신천지 인기 식당(점도덕·하이디라오 등) 위챗 줄서기 요령을 정리했습니다.
 순서: 푸동공항 T1/T2 국제선 라운지는 PP카드·더 라운지·트립닷컴 바우처 지원 여부가 가장 확실함 → 국내선 환승 구역 로컬 귀빈실은 위챗 '上海机场' 미니프로그램에서 항공편 입력 후 확인 → 시내 인기 식당은 위챗 '美味不用等' 또는 따종디엔핑에서 매장명 검색 후 원격 번호표 확인 → 한국 번호 인증이 막히면 오픈 30분 전 현장 방문 후 '소통 카드'로 대기표 요청
@@ -138,7 +138,7 @@ Q. 상하이 시내 식당 웨이팅을 한국에서 미리 걸 수 있나요?
 A. 대부분 중국 GPS 반경 또는 +86 전화번호가 필요해 현지 도착 후 거는 방식이 일반적입니다.
 
 ## 상하이 디즈니랜드 위챗·공식앱 실명 등록 & 스탠바이패스 공략
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-disney.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-disney.html
 지역: 상하이 / 유형: 풍경구·명소 / 공식 예약처:  
 요약: 상하이 디즈니랜드는 실물 여권 입장 후 공식 앱이나 위챗 미니프로그램에 티켓을 묶어야(링크) 얼리엔트리와 인기 어트랙션 예약이 가능합니다.
 순서: 위챗 '上海迪士尼度假区' 미니프로그램 또는 공식 앱 설치 및 회원가입 → 트립닷컴/클룩에서 구매한 바우처 번호(여권 연동)를 앱에 미리 링크 → 주토피아·트론 등 인기 구역은 입장 스캔 직후 스탠바이패스 또는 DPA(유료 우선탑승) 확보 → 얼리 엔트리(Early Entry) 구매 시 일반 개장 1시간 전 입장 가능
@@ -147,7 +147,7 @@ Q. 상하이 디즈니랜드 입장 시 실물 여권이 꼭 필요한가요?
 A. 네, 여권 번호로 티켓이 발급되므로 일행 전원 실물 여권 원본을 지참해야 합니다.
 
 ## 상하이 박물관(인민광장/동관) 위챗 무료 실명 예약 방법
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-museum.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-museum.html
 지역: 상하이 / 유형: 박물관·유적 / 공식 예약처:  
 요약: 상하이 박물관 인민광장 본관과 새로 연 동관은 무료 입장이지만, 위챗 미니프로그램 '上海博物馆'에서 여권 실명 사전 예약이 필수입니다.
 순서: 위챗에서 '上海博物馆' 공식 계정 팔로우 후 '参观预约(방문 예약)' 클릭 → 본관(人民广场馆) 또는 동관(东馆) 선택 후 날짜·시간대 지정 → 신분증 유형을 여권(护照)으로 바꾸고 영문명·여권번호 입력 → 당일 현장 여권 또는 예약 QR코드 스캔 입장
@@ -156,7 +156,7 @@ Q. 상하이 박물관은 무료인데 왜 예약해야 하나요?
 A. 인원 통제 및 실명제 운영으로 인해 사전 예약 없이는 입장이 제한됩니다.
 
 ## 청두 톈푸(TFU) 공항 라운지 & 사천 훠궈 원격 줄서기 가이드
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/sichuan-airport-food.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/sichuan-airport-food.html
 지역: 사천(청두) / 유형: 공항·라운지 / 공식 예약처:  
 요약: 신공항인 청두 톈푸공항(TFU) 국제선·국내선 VIP 라운지 위치와 청두 시내 유명 훠궈집(호우훠궈·슈다샤 등) 웨이팅 노하우를 정리했습니다.
 순서: 톈푸공항 T1(국제선) 출발 시 DragonPass·PP카드 제휴 라운지 사전 확인 → T2(국내선) 로컬 귀빈실은 위챗 '成都天府国际机场' 미니프로그램 또는 현장 데스크 확인 → 청두 유명 훠궈집은 저녁 6시 이후 대기가 2시간 이상이므로 오후 4시 30분~5시 방문 권장 → 원격 줄서기가 막힐 땐 매장 직원에게 '현장 소통 카드'를 보여주고 번호표 발급 요청
@@ -165,7 +165,7 @@ Q. 청두 공항이 톈푸(TFU)와 솽류(CTU) 두 곳인가요?
 A. 네, 한국 직항·국제선 대부분은 신공항인 톈푸(TFU)를 이용하지만 항공권의 공항 코드를 꼭 확인하세요.
 
 ## 사천 삼성퇴 박물관 위챗 오픈컷 공략 & 구채구·도강언 예약 가이드
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/sichuan-sanxingdui.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/sichuan-sanxingdui.html
 지역: 사천(청두) / 유형: 박물관·유적 / 공식 예약처:  
 요약: 중국 내에서도 표 구하기가 가장 어렵다는 사천 삼성퇴 박물관과 구채구(九寨沟)의 위챗 실명 예매 시간 및 우회 방법을 정리했습니다.
 순서: 삼성퇴 박물관은 위챗 '三星堆博物馆'에서 방문 5일 전 20:00(중국시간) 정각 오픈 → 미리 '常用联系人(자주 쓰는 방문객)'에 여권 정보를 등록해 두어야 오픈 1분 컷 통과 가능 → 구채구·황룡은 위챗 '阿坝旅游网' 미니프로그램에서 여권으로 입장권+셔틀버스 통합 예매 → 청두동역↔황룡구채역 고속철 개통으로 당일치기·1박2일 접근성이 크게 개선됨
@@ -174,7 +174,7 @@ Q. 구채구 갈 때 고속철 역은 어디로 가야 하나요?
 A. 청두동역에서 '黄龙九寨(황룡구채)역'까지 고속철을 타고 셔틀버스로 이동하면 됩니다.
 
 ## 연길(연변) 고속철 12306 예매·화신후이 스파·맛집 웨이팅 가이드
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/yanji-travel.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/yanji-travel.html
 지역: 연길 / 유형: 풍경구·명소 / 공식 예약처:  
 요약: 연길 서역↔장백산역 고속철 정가 예매부터 연길 인기 양꼬치·온천 스파(화신후이)·수상시장 동선까지 한국인 기준으로 정리했습니다.
 순서: 위챗 '铁路12306' 또는 12306 공식 앱에서 영문 전환 후 여권 사진 실명인증 완료 → 연길서역(Yanji West) ↔ 장백산역(Changbaishan) 구간 조회 및 결제 → 풍무양꼬치 본점 등 인기 식당은 피크타임 전 방문하거나 위챗 '美味不用等'으로 대기 확인 → 화신후이 온천 스파·조선민속원은 현장 여권 제시 후 알리페이/위챗페이 결제 가능
@@ -183,7 +183,7 @@ Q. 연길에서 백두산(장백산역) 고속철은 얼마나 걸리나요?
 A. 열차에 따라 약 1시간 30분~1시간 45분 소요됩니다.
 
 ## 장가계 대협곡 유리다리(B코스) 위챗 실명 예약 & 시간대 공략
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/zhangjiajie-glassbridge.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/zhangjiajie-glassbridge.html
 지역: 장가계 / 유형: 풍경구·명소 / 공식 예약처:  
 요약: 장가계 대협곡 유리다리는 일일 입장 인원 제한이 있어 시간대 지정 예약이 필수입니다. B코스(유리다리+협곡 트레킹) 기준을 정리했습니다.
 순서: 위챗 '张家界大峡谷景区' 또는 '张家界一机游'에서 대협곡 B코스(유리다리 포함) 선택 → 입장 시간대(오전/오후) 지정 및 여권 정보 입력 → 유리다리 진입 시 셀카봉·카메라 삼각대·뾰족한 물건 반입 금지 (무료 보관함 또는 덧신 착용)
@@ -192,7 +192,7 @@ Q. 유리다리에 가방을 들고 들어갈 수 있나요?
 A. 작은 크로스백과 휴대폰(스트랩 권장) 정도만 허용되며 큰 배낭은 입구 물품보관소에 맡겨야 합니다.
 
 ## 장가계 국가삼림공원·천문산 A/B/C 코스 위챗 & 한국어 예약 비교
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/zhangjiajie.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/zhangjiajie.html
 지역: 장가계 / 유형: 풍경구·명소 / 공식 예약처:  
 요약: 장가계 천문산은 A/B/C 노선 구분과 시간대 지정이 중요합니다. 위챗 '张家界一机游' 기준과 트립닷컴·클룩 우회법을 비교했습니다.
 순서: 위챗 '张家界一机游'에서 천문산(A노선 추천: 시내 케이블카 상행) 또는 국가삼림공원 4일권 선택 → 입장 시간대(예: 08:00~09:00) 선택 후 여권정보 입력 → 천문산과 삼림공원 모두 입장 시 여권 원본 스캔과 안면인식을 거침
@@ -201,7 +201,7 @@ Q. 장가계 천문산 A노선과 B노선 차이는 무엇인가요?
 A. A노선은 시내 케이블카로 올라가 셔틀버스로 내려오고, B노선은 셔틀버스로 올라가 케이블카로 내려오는 동선입니다.
 
 ## 상하이 지하철·버스 알리페이 QR로 타기 — 교통카드 없이 3분 세팅
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-metro-payment.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-metro-payment.html
 지역: 상하이 / 유형: 고속철·교통·결제 / 공식 예약처: 알리페이 上海公共交通乘车码 / Metropolis 상하이교통 위챗 미니프로그램 https://www.shmetro.com/
 요약: 상하이 지하철은 표 판매기 줄이 길고 잔돈이 없습니다. 알리페이 안의 '상하이 교통 QR(乘车码)'을 한 번 열어두면 지하철·버스·페리까지 전부 폰으로 통과합니다.
 순서: 알리페이 실행 → 出行(교통) 탭 → 乘车码 선택 후 도시를 상하이로 지정 → 여권 실명인증이 끝난 계정인지 확인 (미인증이면 QR 생성이 막힘) → 개찰구 QR 리더기에 화면을 대고 통과, 하차 시에도 같은 QR을 다시 태그 → 여행 마지막에 出行 → 乘车码 → 결제내역에서 잔여 확인 후 자동결제 해지
@@ -210,7 +210,7 @@ Q. QR 결제가 안 되고 '实名认证' 창이 뜹니다.
 A. 알리페이 我的 → 身份认证에서 여권 정보를 등록해야 QR이 생성됩니다. 공항 도착 후 5분이면 끝나니 입국 직후 처리하세요.
 
 ## 상하이 황푸강 야경 유람선 — 와이탄 선착장에서 정가로 타는 법
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-bund-cruise.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-bund-cruise.html
 지역: 상하이 / 유형: 풍경구·명소 / 공식 예약처: 上海浦江游览 공식 위챗 미니프로그램 
 요약: 와이탄 야경을 강 위에서 보는 50분 코스. 선착장 앞 호객꾼이 'VIP 좌석'이라며 2배 값을 부르는 곳이라 공식 미니프로그램에서 시간대를 지정해 예매해야 합니다.
 순서: 위챗에서 '上海浦江游览' 미니프로그램 검색 후 十六铺码头(스리우푸) 또는 秦皇岛码头 선택 → 일몰 30분 전 출항편(여름 18:30~19:30 / 겨울 17:00~18:00) 예약 — 야경이 켜지는 시간이 핵심 → 예약 후 QR을 선착장 직원에게 보여주고 2층 갑판 자리를 먼저 잡기 → 비 오는 날은 갑판 통제가 되니 실내 좌석표로 교환 가능한지 확인
@@ -219,7 +219,7 @@ Q. 유람선 표를 현장에서 사도 되나요?
 A. 주말·공휴일 야간편은 1~2시간 전 매진이 잦습니다. 공식 미니프로그램에서 하루 전 예약하는 편이 안전합니다.
 
 ## 상하이 동방명주 전망대 — 위챗 예약과 259m 유리바닥 시간대 고르기
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-oriental-pearl.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-oriental-pearl.html
 지역: 상하이 / 유형: 풍경구·명소 / 공식 예약처: 东方明珠 공식 위챗 미니프로그램 
 요약: 루자쭈이의 상징인 동방명주는 263m 실내 전망대와 259m 유리바닥 전망대가 나뉘어 있어, 표 종류를 잘못 사면 유리바닥을 못 밟습니다.
 순서: 위챗 '东方明珠' 미니프로그램에서 날짜·시간대 지정 예매 (여권 영문 이름 입력) → 입장 30분 전 도착해 1층 보안검색 후 지정 엘리베이터 대기 → 259m 유리바닥 → 263m 전망대 → 0m 상하이도시역사발전전시관 순서로 내려오기 → 야경을 원하면 일몰 40분 전 시간대 선택
@@ -228,7 +228,7 @@ Q. 전망대와 유리바닥 표가 따로인가요?
 A. 네, 입장권 종류가 여러 개입니다. '259m悬空观光廊' 포함권을 골라야 유리바닥에 오를 수 있습니다.
 
 ## 상하이 위위안(예원)과 청황먀오 — 아침 입장으로 인파 피하기
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-yuyuan.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-yuyuan.html
 지역: 상하이 / 유형: 풍경구·명소 / 공식 예약처: 豫园 공식 위챗 미니프로그램 
 요약: 명나라 정원 위위안과 바로 옆 상하이 청황먀오(城隍庙) 상가가 붙어 있어 반나절 코스로 묶입니다. 오전 10시 이후엔 단체관광객으로 길이 막힙니다.
 순서: 위챗 '豫园' 미니프로그램에서 입장권 예매 후 08:45 개원 시간에 맞춰 도착 → 정원 안쪽 玉玲珑 돌과 九曲桥를 먼저 돌고 나오기 → 청황먀오 상가에서 샤오롱바오(南翔馒头店) 줄서기 — 2층 착석은 별도 대기 → 난징둥루까지 도보 15분, 와이탄까지 이어서 걷기
@@ -237,7 +237,7 @@ Q. 위위안 입장권을 현장에서 살 수 있나요?
 A. 현장 매표는 있지만 주말엔 오후 매진이 됩니다. 위챗 미니프로그램 예약 후 QR 입장이 가장 빠릅니다.
 
 ## 상하이타워 118층 관람대 — 시간대 지정 예약과 날씨 체크
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-tower.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-tower.html
 지역: 상하이 / 유형: 풍경구·명소 / 공식 예약처: 上海中心大厦 상하이타워 공식 위챗 
 요약: 632m 상하이타워 118층 관람대는 시간대별 입장 인원을 제한합니다. 맑은 날 일몰 시간대는 3~4일 전에 마감됩니다.
 순서: 위챗 '上海中心ShanghaiTower'에서 날짜·시간대 예매 (여권 이름) → B1 입구에서 QR 확인 후 초고속 엘리베이터 탑승 (55초) → 118층에서 와이탄·동방명주 방향 확인 후 119층 카페 이용 → 일몰편은日落 시간 40분 전 입장
@@ -246,7 +246,7 @@ Q. 상하이타워와 동방명주 중 어디가 좋나요?
 A. 상하이타워가 더 높고 시야가 넓지만, 동방명주가 와이탄을 정면으로 봅니다. 사진 목적이면 상하이타워 118층이 유리합니다.
 
 ## 푸동공항(PVG)에서 시내까지 — 자기부상+2호선 조합이 가장 빠른 이유
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-pudong-transfer.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-pudong-transfer.html
 지역: 상하이 / 유형: 고속철·교통·결제 / 공식 예약처: 上海地铁 / 磁浮列车 공식 https://www.smtdc.com/
 요약: 푸동공항은 시내까지 30km입니다. 자기부상(磁浮)으로 룽양루까지 7분, 이후 2호선으로 환승하면 인민광장까지 총 50분 안에 도착합니다.
 순서: 입국장 나와 磁浮(자기부상) 표지 따라 2층으로 이동, 龙阳路행 승차 → 룽양루역에서 2호선 환승 — 人民广场·南京东路 방면 → 짐이 많으면 룽양루에서 택시로 갈아타도 30元 내외 → 심야 도착 시엔 자기부상 운행 종료(21:40)라 2호선 야간버스나 디디 이용
@@ -255,7 +255,7 @@ Q. 자기부상은 교통카드로 탈 수 있나요?
 A. 알리페이 QR과 교통카드 모두 됩니다. 표 판매기에서 현금도 받습니다.
 
 ## 상하이 근교 주자자오(朱家角) 수향 — 당일치기 보트 코스
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-zhujiajiao.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-zhujiajiao.html
 지역: 상하이 / 유형: 풍경구·명소 / 공식 예약처: 朱家角古镇 공식 위챗 
 요약: 상하이 시내에서 지하철 17호선으로 1시간, 입장료 없는 수향 마을입니다. 유료 투어 대신 17호선+보트 한 번이면 충분합니다.
 순서: 2호선 홍차오역 → 17호선 주자자오역 하차 (약 35분) → 역에서 도보 15분, 北大街에서 아침 일찍 시작 → 보트(手摇船)는 40분 코스, 선착장에서 4~6인 합승 흥정 (1척 150~200元) → 점심은 阿婆粽(쭝즈)과 扎肉, 오후 3시 전 복귀
@@ -264,7 +264,7 @@ Q. 주자자오 입장료가 있나요?
 A. 마을 입장은 무료입니다. 개별 정원(课植园 등)만 20元 내외의 입장료를 받습니다.
 
 ## 상하이 여행 중 아플 때 — 외국인 진료 가능한 병원과 약국 찾기
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-hospital.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-hospital.html
 지역: 상하이 / 유형: 앱·위챗 설정 / 공식 예약처: 上海和睦家医院 / 华山医院 외국인 진료 
 요약: 상하이는 외국인 진료가 가능한 국제 클리닉이 잘 갖춰져 있습니다. 응급은 120, 일반 진료는 호텔을 통해 예약하는 편이 빠릅니다.
 순서: 응급 상황은 120 신고 후 호텔에 연락해 통역 지원 요청 → 경증은 华山医院(화산병원) 외국인 진료부 또는 和睦家(United Family) 예약 → 진료비는 선불 카드 결제가 일반적 — 여행자보험 영수증 필수 보관 → 약은 병원 내 药房에서 수령, 편의점 약국은 처방약 취급 안 함
@@ -273,7 +273,7 @@ Q. 영어 진료가 되나요?
 A. 국제 클리닉(United Family, Parkway)은 영어 진료가 됩니다. 일반 시립병원은 통역 앱을 준비하는 편이 좋습니다.
 
 ## 와이탄 야경 보며 먹는 상하이 식당 — 예약 없이 들어가는 시간
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-waitan-bars.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-waitan-bars.html
 지역: 상하이 / 유형: 맛집·줄서기 / 공식 예약처: 大众点评(따중띠엔핑) 예약 
 요약: 와이탄 뷰 식당은 18~20시가 만석입니다. 따중띠엔핑(大众点评)으로 좌석을 잡거나 17시 이른 저녁, 21시 이후로 시간을 비틀면 대기가 거의 없습니다.
 순서: 따중띠엔핑 앱에서 지역 外滩, 평점 4.5 이상, 예약 가능 필터 적용 → 18시 이전 입장해 창가석 요청 (요청은 선착순) → 본토 요리 1~2개 + 샤오롱바오 조합으로 주문 → 식후 와이탄 산책로를 19~20시에 걷기
@@ -282,7 +282,7 @@ Q. 영어 메뉴가 있나요?
 A. 와이탄 지역 식당은 대부분 사진 메뉴와 영어 메뉴가 있습니다. 알리페이로 결제하면 주문도 QR로 가능합니다.
 
 ## 상하이 홍차오역 고속철 환승 — 공항·지하철·기차역 3중 이동법
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-hongqiao-hsr.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-hongqiao-hsr.html
 지역: 상하이 / 유형: 고속철·교통·결제 / 공식 예약처: 铁路12306 공식 https://www.12306.cn/
 요약: 홍차오공항 T2와 홍차오역은 연결 통로로 이어져 있습니다. 항저우·쑤저우·베이징행 고속철을 여기서 타면 시내로 들어갔다 나올 필요가 없습니다.
 순서: 12306 앱에서 上海虹桥 출발 열차 검색, 여권번호로 예매 → 홍차오공항 도착 후 2층 연결통로 따라 虹桥火车站 이동 (10분) → 역 2층 자동발권기에서 여권 스캔해 실물표 수령 → 보안검색 후 20분 전 도착 권장
@@ -291,7 +291,7 @@ Q. 홍차오역과 상하이역은 다른 곳인가요?
 A. 완전히 다른 역입니다. 항저우·쑤저우 방면은 홍차오가 편하고, 동북 방면은 상하이역 출발도 많습니다.
 
 ## 중국 여행 eSIM·데이터 — 구글·카톡 되는 회선 고르는 법
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-esim.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-esim.html
 지역: 상하이 / 유형: 앱·위챗 설정 / 공식 예약처: Trip.com eSIM / 에어알로 eSIM 
 요약: 중국 현지 통신사 유심은 방화벽이 걸려 구글·인스타그램이 안 열립니다. 여행자용 eSIM(홍콩·싱가포르 경유)은 이 제한이 없어 지도·번역이 그대로 됩니다.
 순서: 출발 전 eSIM 구매 후 QR 프로파일을 폰에 설치 → 중국 도착 후 데이터 회선을 eSIM으로 전환, 로밍 데이터 ON → 위챗·알리페이만 현지 와이파이에서도 사용 가능하도록 미리 로그인 → 결제·택시 앱은 eSIM 데이터로, 호텔 와이파이는 보조로 사용
@@ -300,7 +300,7 @@ Q. 중국에서 카카오톡이 되나요?
 A. eSIM 로밍형 회선에서는 됩니다. 현지 유심은 카톡 텍스트는 되지만 사진·통화가 불안정합니다.
 
 ## 백두산 서파(西坡) — 계단 1442개와 시간대 예약 실전
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/changbaishan-west.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/changbaishan-west.html
 지역: 백두산 / 유형: 풍경구·명소 / 공식 예약처: 长白山 위챗 미니프로그램 
 요약: 서파는 천지까지 계단 1442개를 올라야 하지만 북파보다 사람이 적고 초원 지대가 아름답습니다. 입장권은 북파와 별도로 관리됩니다.
 순서: 위챗 '长白山'에서 西景区 선택, 날짜·시간대 예약 (여권 실명) → 서파 산문(西坡山门) 도착 후 셔틀버스로 등산로 입구 이동 → 계단 1442개 왕복 1시간 30분 — 무릎 보호대 권장 → 정상 기온이 여름에도 10도 이하이니 바람막이 필수
@@ -309,7 +309,7 @@ Q. 서파와 북파 표를 같이 살 수 있나요?
 A. 별도 예약입니다. 같은 날 양쪽을 가는 것은 이동 시간상 어렵고, 1박 2일로 나누는 편이 낫습니다.
 
 ## 백두산 남파(南坡) — 하루 1,000명 제한 코스 예약
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/changbaishan-south.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/changbaishan-south.html
 지역: 백두산 / 유형: 풍경구·명소 / 공식 예약처: 长白山 위챗 미니프로그램 
 요약: 남파는 하루 입장 인원이 1,000명 안팎으로 제한된 코스입니다. 차량으로 천지 근처까지 올라가 계단이 거의 없습니다.
 순서: 위챗 '长白山'에서 南景区 오픈 여부 확인 (6~10월만 운영) → 예약 오픈 첫날 시간대 지정 예매 — 매진이 빠름 → 장백현(长白县) 숙소에서 출발, 산문에서 셔틀 탑승 → 천지 전망대에서 30분 체류 후 하산
@@ -318,7 +318,7 @@ Q. 남파는 겨울에 운영하나요?
 A. 아니요. 통상 6월 중순~10월 초만 개방하며 눈이 오면 즉시 폐쇄됩니다.
 
 ## 백두산 등반 후 온천 — 이도백하 노천탕 3곳 비교
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/changbaishan-hotspring.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/changbaishan-hotspring.html
 지역: 백두산 / 유형: 투어·체험 / 공식 예약처: 皇冠假日酒店温泉 / 蓝景温泉 
 요약: 백두산 북파 하산 후 이도백하 시내 온천이 정석입니다. 노천탕은 크라운플라자(皇冠假日)와 란징(蓝景)이 대표적입니다.
 순서: 산에서 내려와 숙소 체크인 후 18시 전후 온천장으로 이동 → 수영복·수건 지참 여부 확인 (대여 가능하나 사이즈 부족) → 노천탕은 39~42도, 10분씩 나눠 입수 → 온천 후 근처에서 훠궈나 순두부 식당 이용
@@ -327,7 +327,7 @@ Q. 온천에 수영복이 필요한가요?
 A. 네, 중국 온천은 수영복 착용이 기본입니다. 대여도 가능하지만 위생상 개인 지참을 권합니다.
 
 ## 겨울 백두산 — 영하 30도 방한 준비와 셔틀 운행 확인
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/changbaishan-winter.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/changbaishan-winter.html
 지역: 백두산 / 유형: 풍경구·명소 / 공식 예약처: 长白山 위챗 미니프로그램 
 요약: 겨울 백두산은 천지가 얼어붙은 설경이지만 체감 -35도까지 내려갑니다. 셔틀은 기상에 따라 당일 중단되므로 오전 운행 공지를 확인해야 합니다.
 순서: 전날 밤 위챗 '长白山' 공지에서 익일 셔틀 운행 여부 확인 → 이도백하에서 방한복·부츠·핫팩 대여 (3종 세트 5~8만 원) → 오전 8시 첫 셔틀 탑승, 정상 체류 20분 이내 → 카메라 배터리는 보온 파우치에 넣어 예비 배터리 지참
@@ -336,7 +336,7 @@ Q. 겨울에 천지가 보이나요?
 A. 운 좋으면 보이지만 흐린 날이 많습니다. 2일 이상 일정을 두고 첫날 실패하면 다음 날 재시도하세요.
 
 ## 이도백하(二道白河) 숙소와 맛집 — 북파 등반 거점 고르기
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/changbaishan-erdaobaihe.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/changbaishan-erdaobaihe.html
 지역: 백두산 / 유형: 맛집·줄서기 / 공식 예약처: 따중띠엔핑 / 취날 / 메이투안 
 요약: 북파 등반은 이도백하 시내가 거점입니다. 산문까지 차로 30분, 시내에 숙소·식당·온천이 몰려 있습니다.
 순서: 메이투안·취날에서 시내 중심(白河大街) 숙소 검색 후 조식 포함 여부 확인 → 산문 셔틀 픽업이 되는 숙소인지 예약 전 문의 → 저녁은 朝鲜族 순두부·돼지고기 구이 식당 위주로 선택 → 다음 날 새벽 출발이면 전날 밤 택시 예약
@@ -345,7 +345,7 @@ Q. 산문까지 대중교통이 있나요?
 A. 시내에서 산문 가는 정규 버스는 드물고, 대부분 택시나 숙소 픽업을 이용합니다.
 
 ## 연길 서시장(西市场) — 조선족 반찬과 순대 투어
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/yanji-west-market.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/yanji-west-market.html
 지역: 연길 / 유형: 맛집·줄서기 / 공식 예약처: 연길 서시장 (현장) 
 요약: 연길 서시장은 조선족 반찬·순대·냉면 재료가 모인 곳입니다. 관광지화되지 않아 가격이 착하고 시식도 됩니다.
 순서: 오전 9시~11시 방문 — 반찬이 가장 신선한 시간 → 1층 반찬 코너에서 김치·족발·순대 조금씩 구매 → 2층 식당가에서 순두부·냉면 한 그릇 → 현금 대신 위챗·알리페이 QR 결제 가능
@@ -354,7 +354,7 @@ Q. 서시장에서 카드가 되나요?
 A. 해외 카드는 거의 안 되고, 위챗·알리페이 QR이 표준입니다. 현금은 소액만 준비하세요.
 
 ## 연길에서 훈춘 방천(防川) — 두만강 삼국 국경 전망대
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/yanji-tumen-border.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/yanji-tumen-border.html
 지역: 연길 / 유형: 풍경구·명소 / 공식 예약처: 防川景区 공식 위챗 
 요약: 방천은 중국·북한·러시아 국경이 한눈에 보이는 전망대입니다. 연길에서 기차로 훈춘까지 40분, 이후 차로 1시간입니다.
 순서: 연길서역 → 훈춘역 고속철(40분) 예매 후 오전 출발 → 훈춘역에서 방천행 버스 또는 택시 (편도 1시간) → 전망대 입장권 구매 후 망루 올라 삼국 경계 확인 → 오후 4시 전 훈춘역 복귀
@@ -363,7 +363,7 @@ Q. 방천에 개인 차로 갈 수 있나요?
 A. 구간에 따라 통제가 있어 셔틀 이용이 일반적입니다. 렌터카보다 기차+택시 조합이 확실합니다.
 
 ## 연길 냉면과 양꼬치 — 현지인이 가는 집 고르는 기준
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/yanji-korean-food.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/yanji-korean-food.html
 지역: 연길 / 유형: 맛집·줄서기 / 공식 예약처: 따중띠엔핑 연길 
 요약: 연길은 냉면·양꼬치·순두부가 모두 수준급입니다. 시내 대형 프랜차이즈보다 골목 노포가 가격과 맛 모두 낫습니다.
 순서: 따중띠엔핑에서 延吉 지역, 평점 4.3 이상·현지인 리뷰 많은 집 필터 → 냉면은 11시~13시 붐비니 11시 이전 입장 → 양꼬치는 10개 단위 주문, 숯불 상태 확인 후 추가 → 식후 연길대학 앞 카페거리 산책
@@ -372,7 +372,7 @@ Q. 연길에서 한국어가 통하나요?
 A. 조선족 자치주라 식당·상점에서 한국어가 상당히 통합니다. 다만 표기·메뉴는 중국어가 기본입니다.
 
 ## 연길 공항(YNJ) — 인천 노선과 시내 이동, 라운지
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/yanji-airport.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/yanji-airport.html
 지역: 연길 / 유형: 공항·라운지 / 공식 예약처: 延吉朝阳川国际机场 
 요약: 연길 차오양천 공항은 시내에서 차로 10분입니다. 인천·부산 노선이 있고 규모가 작아 수속이 빠릅니다.
 순서: 출국 1시간 30분 전 도착 (국제선 규모 작음) → 체크인 카운터에서 여권 제시, 위탁수하물 20kg 확인 → 보안검색 후 2층 라운지에서 대기 → 시내는 택시 20元 내외, 버스도 2元
@@ -381,7 +381,7 @@ Q. 공항에서 백두산으로 바로 갈 수 있나요?
 A. 공항에서 이도백하까지 차로 4시간입니다. 연길 1박 후 고속철로 이동하는 편이 편합니다.
 
 ## 항저우 시시습지(西溪湿地) — 무료 구역과 유료 구역 구분법
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/hangzhou-xixi.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/hangzhou-xixi.html
 지역: 항저우 / 유형: 풍경구·명소 / 공식 예약처: 西溪湿地 공식 위챗 
 요약: 시시습지는 유료 동구역과 무료 개방 구역이 나뉩니다. 배 타고 습지를 도는 코스는 유료권이 필요합니다.
 순서: 위챗 '西溪湿地'에서 东区 입장권+보트 콤보 예약 → 지하철 5호선 蒋村站 하차 후 도보 또는 셔틀 → 보트는 周家村 선착장에서 승선, 1시간 코스 → 오후엔 무료 구역(西溪天堂)에서 카페·산책
@@ -390,7 +390,7 @@ Q. 시시습지 입장료는 얼마인가요?
 A. 동구역 80元, 보트 포함 콤보는 140元 내외입니다. 서구역 무료 구역은 별도입니다.
 
 ## 항저우 룽징(龙井) 차밭 — 차 농가 직거래와 시음 예절
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/hangzhou-longjing.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/hangzhou-longjing.html
 지역: 항저우 / 유형: 맛집·줄서기 / 공식 예약처: 龙井村 / 梅家坞 차농가 
 요약: 룽징차 산지는 시내 차 상점보다 신선하고 쌉니다. 다만 관광객용 '명품' 가격을 부르는 집이 많아 시음 후 결정이 원칙입니다.
 순서: 버스 27路 또는 택시로 龙井村·梅家坞 이동 (시내에서 30분) → 농가에 들어가 明前龙井 시음 요청 (보통 무료) → 1~2종만 소량 구매, 500g 가격 기준으로 비교 → 포장은 진공·밀봉 요청
@@ -399,7 +399,7 @@ Q. 차 시음만 하고 사지 않아도 되나요?
 A. 가능합니다. 다만 시음 후 구매를 권유받으니 1~2종만 보겠다고 미리 말하는 편이 편합니다.
 
 ## 항저우 송성(宋城) 야간 가무쇼 — 시간대별 좌석 고르기
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/hangzhou-songcheng.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/hangzhou-songcheng.html
 지역: 항저우 / 유형: 풍경구·명소 / 공식 예약처: 宋城 공식 위챗 
 요약: 송성은 송나라 거리 재현 테마파크로, 저녁 가무쇼(宋城千古情)가 핵심입니다. 쇼 좌석은 등급별로 가격이 다릅니다.
 순서: 위챗 '宋城演艺'에서 날짜 선택 후 千古情 쇼 시간대(18:00/19:30) 확인 → 입장권+쇼 VIP석 또는 일반석 선택 — 중앙 블록이 시야 좋음 → 15시 입장해 거리 공연·놀이 체험 후 저녁 쇼 → 쇼 시작 20분 전 착석
@@ -408,7 +408,7 @@ Q. 쇼 표만 따로 살 수 있나요?
 A. 입장권과 쇼가 세트로 판매되는 경우가 대부분입니다. 콤보가 개별 구매보다 쌉니다.
 
 ## 항저우 대운하와 궁슈구(拱宸桥) — 무료 야경 산책 코스
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/hangzhou-grand-canal.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/hangzhou-grand-canal.html
 지역: 항저우 / 유형: 풍경구·명소 / 공식 예약처: 京杭大运河 항저우 구간 
 요약: 세계유산 대운하 항저우 구간은 궁슈구와 박물관이 이어지는 무료 산책 코스입니다. 수상버스를 타면 3元에 운하를 달립니다.
 순서: 지하철 5호선 大运河站 하차 후 拱宸桥 방면 도보 → 운하변 박물관(우산·부채·칼) 무료 관람 → 水上巴士(수상버스) 탑승해 武林门 방면 이동 → 저녁엔 운하변 식당에서 항저우 본토 요리
@@ -417,7 +417,7 @@ Q. 운하 수상버스 요금은?
 A. 구간에 따라 3~5元 수준입니다. 관광 유람선(50元)과 다른 노선이니 표지판을 확인하세요.
 
 ## 항저우-상하이 고속철 — 45분 노선과 역 선택 요령
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/hangzhou-shanghai-hsr.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/hangzhou-shanghai-hsr.html
 지역: 항저우 / 유형: 고속철·교통·결제 / 공식 예약처: 铁路12306 https://www.12306.cn/
 요약: 항저우 동역(杭州东)에서 상하이 홍차오까지 G열차로 45~60분입니다. 역마다 도착지가 달라 숙소 위치에 맞춰 골라야 합니다.
 순서: 12306에서 杭州东 → 上海虹桥 검색, 여권으로 예매 → 역 도착 후 자동발권기에서 여권 스캔, 실물표 수령 → 보안검색 후 15분 전 승강장 이동 → 홍차오역에서 지하철 2·10호선 환승
@@ -426,7 +426,7 @@ Q. 당일 현장에서 표를 살 수 있나요?
 A. 자동발권기에서 가능하지만 인기 시간대는 매진됩니다. 12306 앱 예매가 확실합니다.
 
 ## 항저우 치안다오호(千岛湖) — 호수 섬 투어와 1박 코스
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/hangzhou-qiandao.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/hangzhou-qiandao.html
 지역: 항저우 / 유형: 풍경구·명소 / 공식 예약처: 千岛湖 공식 위챗 
 요약: 치안다오호는 항저우에서 차로 2시간, 섬 1,000여 개가 있는 호수입니다. 유람선은 섬 조합에 따라 3~4시간 코스입니다.
 순서: 항저우 서역에서 치안다오호역 고속철(40분) 또는 버스 이용 → 숙소 체크인 후 다음 날 오전 유람선 탑승 (08:30 첫편) → A·B·C 노선 중 섬 3~4곳 도는 B노선 추천 → 오후엔 자전거로 호수변 도로 달리기
@@ -435,7 +435,7 @@ Q. 치안다오호는 당일치기로 가능한가요?
 A. 가능하지만 왕복 4시간이라 1박을 권합니다. 호수 일몰과 아침 안개가 핵심입니다.
 
 ## 광저우 바이윈공항(CAN) T1·T2 — 국제선 환승과 시내 이동
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/guangzhou-baiyun-airport.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/guangzhou-baiyun-airport.html
 지역: 광저우 / 유형: 공항·라운지 / 공식 예약처: 广州白云国际机场 공식 
 요약: 바이윈공항은 T1과 T2가 떨어져 있습니다. 국제선은 주로 T2, 국내선 일부가 T1이라 환승 시 셔틀버스로 이동해야 합니다.
 순서: 입국 후 표지판에서 地铁3号线·机场南 방향으로 이동 → 지하철 3호선 북쪽 연장선으로 体育西路 환승, 시내까지 8元 → 환승편이 T1↔T2 이동이면 무료 셔틀(10분 간격) 이용 → 출국 시 항공사 카운터 터미널을 먼저 확인
@@ -444,7 +444,7 @@ Q. 공항에서 광저우 남역(고속철)으로 바로 갈 수 있나요?
 A. 지하철 3호선→2호선 환승으로 1시간 내외입니다. 택시는 45분, 120元 정도입니다.
 
 ## 광저우 딤섬 — 아침 茶楼 예약과 주문 방식
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/guangzhou-dimsun.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/guangzhou-dimsun.html
 지역: 광저우 / 유형: 맛집·줄서기 / 공식 예약처: 点都德 / 广州酒家 공식 
 요약: 광저우 딤섬은 아침 일찍 차를 마시며 먹는 早茶 문화입니다. 인기 점은 주말에 1시간 대기가 기본입니다.
 순서: 따중띠엔핑에서 点都德·广州酒家 지점별 대기표 원격 발급 → 오전 9시 이전 입장해 普洱 차와 함께 주문 → 샤오마이·하가우·창펀·볶음밥 순으로 주문 (양 조절) → 계산은 테이블 QR 또는 카운터
@@ -453,7 +453,7 @@ Q. 광저우 딤섬집은 예약이 되나요?
 A. 대형 점은 예약을 받지 않고 대기표만 운영합니다. 원격 대기표를 앱으로 뽑아두면 시간을 아낄 수 있습니다.
 
 ## 광저우 샤미안섬(沙面) — 무료 유럽 조계지 산책 코스
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/guangzhou-shamian.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/guangzhou-shamian.html
 지역: 광저우 / 유형: 풍경구·명소 / 공식 예약처: 沙面岛 (공공 개방) 
 요약: 샤미안은 19세기 조계지 건축이 남은 섬으로 무료 산책 코스입니다. 카페와 사진 스팟이 밀집해 반나절이면 충분합니다.
 순서: 지하철 1호선 黄沙站 또는 6호선 文化公园站 하차 → 샤미안 대로를 따라 남쪽 강변까지 걷기 → 성당·옛 영사관 건물 사진 촬영 (실내 출입 불가) → 강 건너 주강 야경 보며 저녁
@@ -462,7 +462,7 @@ Q. 샤미안섬에 차로 들어갈 수 있나요?
 A. 외부 차량 통행이 제한됩니다. 지하철이나 택시로 입구에서 내리는 편이 좋습니다.
 
 ## 광저우 진가사(陈家祠) — 광둥 민간예술 박물관 관람
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/guangzhou-chen-clan.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/guangzhou-chen-clan.html
 지역: 광저우 / 유형: 박물관·유적 / 공식 예약처: 广东民间工艺博物馆 
 요약: 진가사는 청나라 광둥 가문 사당으로, 목조·도자·자수 장식이 압권인 민간공예 박물관입니다. 입장료가 10元으로 저렴합니다.
 순서: 위챗 '广东民间工艺博物馆'에서 시간대 예약 → 지하철 1호선 陈家祠站 D출구 도보 3분 → 입장 후 중앙 홀 목조 장식과 지붕 조각 먼저 관람 → 기념품점에서 광저우 자수 소품 구매
@@ -471,7 +471,7 @@ Q. 월요일에 문을 닫나요?
 A. 대부분의 박물관이 월요일 휴관입니다. 진가사도 월요일 휴관이니 화~일요일에 방문하세요.
 
 ## 광저우 지하철·APM — 알리페이 QR과 3호선 혼잡 피하기
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/guangzhou-metro-apm.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/guangzhou-metro-apm.html
 지역: 광저우 / 유형: 고속철·교통·결제 / 공식 예약처: 广州地铁 공식 
 요약: 광저우 지하철은 16개 노선으로 시내 대부분을 커버합니다. 3호선은 출퇴근 시간 극도로 혼잡합니다.
 순서: 알리페이 出行 → 乘车码 도시를 광저우로 설정 → 주강신성(珠江新城) 이동은 5호선·APM 등 우회 노선 확인 → 3호선 体育西路 환승은 8~9시, 18~19시 피하기 → APM은 2元 정액, 투어 구간에 유용
@@ -480,7 +480,7 @@ Q. 지하철 요금은 얼마인가요?
 A. 거리제로 2~14元입니다. QR 결제와 교통카드 모두 가능합니다.
 
 ## 광저우 남역-홍콩 서구룡 고속철 — 47분 국경 통과 요령
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/guangzhou-hongkong-hsr.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/guangzhou-hongkong-hsr.html
 지역: 광저우 / 유형: 고속철·교통·결제 / 공식 예약처: 铁路12306 https://www.12306.cn/
 요약: 광저우 남역에서 홍콩 서구룡까지 47분입니다. 국경 검사는 홍콩역에서 한 번에 처리되는 '협동검사' 방식입니다.
 순서: 12306에서 广州南 → 香港西九龙 검색, 여권으로 예매 → 광저우 남역 2층에서 발권 후 승강장 이동 → 홍콩 서구룡 도착 후 B2층에서 출국·입국 심사 동시 처리 → 홍콩 도착 후 옥토퍼스 카드 또는 알리페이 HK 사용
@@ -489,7 +489,7 @@ Q. 광저우-홍콩 고속철은 하루 몇 편인가요?
 A. 하루 30편 이상입니다. 다만 아침 시간대는 매진이 빠르니 전날 예약하세요.
 
 ## 캔톤페어 기간 파저우 숙소 — 전시장 도보권 vs 지하철권
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/guangzhou-pazhou-stay.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/guangzhou-pazhou-stay.html
 지역: 광저우 / 유형: 숙소·거점 / 공식 예약처: Booking.com / Agoda / 携程 
 요약: 캔톤페어(4월·10월) 기간 파저우 인근 호텔은 평소 3배까지 오릅니다. 지하철 8호선 新港东·琶洲 역세권이 실속입니다.
 순서: 전시 일정 확정 후 최소 2개월 전 무료취소 조건으로 예약 → 파저우 도보권이 비싸면 8호선 客村·赤岗까지 넓혀 검색 → 호텔 셔틀이 전시장까지 있는지 확인 → 출국일 공항 이동은 지하철 3호선+8호선 환승 1시간
@@ -498,7 +498,7 @@ Q. 캔톤페어 기간에 숙소를 당일 예약할 수 있나요?
 A. 사실상 불가능합니다. 최소 1개월 전, 가급적 2개월 전에 잡아야 합니다.
 
 ## 충칭 리지바(李子坝) 경전철 — 건물 관통 촬영 명당
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/chongqing-liziba.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/chongqing-liziba.html
 지역: 충칭 / 유형: 풍경구·명소 / 공식 예약처: 重庆轨道交通 공식 
 요약: 2호선 열차가 아파트 8층을 뚫고 지나가는 장면으로 유명한 곳입니다. 촬영은 역 아래 전망대에서 합니다.
 순서: 2호선 李子坝站 하차, 1번 출구 전망대(观景平台)로 이동 → 열차 진입 5분 전 도착해 자리 잡기 (열차 3~5분 간격) → 전망대 아래 카페에서 대기하며 촬영 → 이어서 2호선으로 曾家岩·较场口 이동
@@ -507,7 +507,7 @@ Q. 열차 타고 지나가는 것도 가능한가요?
 A. 네, 2호선을 타고 리지바역을 통과할 수 있습니다. 다만 촬영은 역 밖 전망대가 낫습니다.
 
 ## 충칭 츠치커우(磁器口) — 오전 방문으로 인파 피하기
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/chongqing-ciqikou.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/chongqing-ciqikou.html
 지역: 충칭 / 유형: 풍경구·명소 / 공식 예약처: 磁器口古镇 
 요약: 자링강변의 옛 상업 마을로, 충칭 특산 간식과 골목이 이어집니다. 오후엔 사람이 넘쳐 걷기 어렵습니다.
 순서: 1호선 磁器口站 하차 후 도보 10분 → 오전 9시 이전 입구 통과, 골목 안쪽까지 먼저 걷기 → 마화(麻花)·두부 요리·고추기름 소스 시식 → 강변 카페에서 30분 휴식 후 복귀
@@ -516,7 +516,7 @@ Q. 츠치커우에서 충칭 시내까지 얼마나 걸리나요?
 A. 지하철 1호선으로 30분 내외입니다. 택시는 40분, 50元 정도입니다.
 
 ## 충칭 훠궈 — 맵기 조절과 주문 실패 안 하는 법
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/chongqing-hotpot.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/chongqing-hotpot.html
 지역: 충칭 / 유형: 맛집·줄서기 / 공식 예약처: 따중띠엔핑 충칭 훠궈 
 요약: 충칭 훠궈는 소고기 기름 육수에 화자오가 강합니다. '微辣'도 한국인 기준으로 매우 매울 수 있어 반반锅가 안전합니다.
 순서: 따중띠엔핑에서 평점 4.5 이상, 鸳鸯锅 제공 여부 확인 → 주문 시 微辣(약간 매움)를 요청하고 소스는 직접 배합 → 고기→채소→면 순서로 익히기 (육수 온도 유지) → 계산은 테이블 QR로
@@ -525,7 +525,7 @@ Q. 훠궈집에서 채식 메뉴도 있나요?
 A. 버섯·두부·채소 코너가 대부분 있습니다. 육수는 番茄(토마토)나 菌汤(버섯)으로 고르면 됩니다.
 
 ## 충칭 우룽(武隆) 카르스트 — 천생삼교 당일치기
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/chongqing-wulong.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/chongqing-wulong.html
 지역: 충칭 / 유형: 풍경구·명소 / 공식 예약처: 武隆喀斯特 공식 위챗 
 요약: 우룽 천생삼교(天生三桥)는 거대한 자연 석교 3개가 이어진 유네스코 유산입니다. 충칭 시내에서 고속철로 1시간 30분입니다.
 순서: 충칭 북역 → 武隆站 고속철 예매 (1시간 30분) → 역에서 관광 셔틀버스로 仙女山游客中心 이동 → 입장권+에코카 트롤리 콤보 구매 → 천생삼교 → 용수협 → 선녀산 순서로 오후 5시 전 복귀
@@ -534,7 +534,7 @@ Q. 우룽을 당일치기로 다녀올 수 있나요?
 A. 가능합니다. 오전 8시 출발하면 오후 7시경 충칭 복귀가 가능합니다.
 
 ## 충칭-이창 양쯔강 크루즈 — 3박 4일 선실 등급 고르기
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/chongqing-yangtze-cruise.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/chongqing-yangtze-cruise.html
 지역: 충칭 / 유형: 투어·체험 / 공식 예약처: 长江游轮 공식 예매(취날/메이투안) 
 요약: 충칭에서 이창까지 삼협을 지나는 크루즈입니다. 3박 4일이 표준이고, 선실 등급과 상류·하류 방향에 따라 가격이 다릅니다.
 순서: 취날·메이투안에서 重庆 출발 크루즈 검색, 날짜·선박 등급 비교 → 발코니 선실 여부와 식사 포함 여부 확인 → 탑승 2시간 전 충칭 차오톈먼 부두 도착 → 삼협댐·백제성 등 기항지 투어는 별도 요금인지 확인
@@ -543,7 +543,7 @@ Q. 크루즈 요금에 관광지 입장료가 포함되나요?
 A. 선박마다 다릅니다. 기항지 투어가 옵션인 경우가 많으니 예약 시 포함 항목을 확인하세요.
 
 ## 구채구(九寨沟) — 하루 인원 제한과 셔틀 동선
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/chengdu-jiuzhaigou.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/chengdu-jiuzhaigou.html
 지역: 사천(청두) / 유형: 풍경구·명소 / 공식 예약처: 九寨沟景区 공식 위챗 
 요약: 구채구는 하루 입장 인원이 제한된 유네스코 유산입니다. 입장권은 방문일 기준 사전 예약제이고, 현장 판매가 없습니다.
 순서: 위챗 '九寨沟'에서 방문일 30일 전 오픈 시 즉시 예약 → 청두에서 차로 8시간 또는 항공(황룡공항)으로 접근 → 입구에서 셔틀 탑승, 최상단 长海까지 올라가 내려오는 동선 → 호수별 하차 지점에서 15~20분씩 도보
@@ -552,7 +552,7 @@ Q. 구채구 입장권을 현장에서 살 수 있나요?
 A. 성수기엔 현장 판매가 없습니다. 위챗 예약 후 여권으로 입장해야 합니다.
 
 ## 황룡(黄龙) — 3,500m 고도 대비와 케이블카 조합
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/chengdu-huanglong.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/chengdu-huanglong.html
 지역: 사천(청두) / 유형: 풍경구·명소 / 공식 예약처: 黄龙景区 공식 위챗 
 요약: 황룡은 해발 3,500m 계곡을 따라 형형색색 석회화 연못이 이어집니다. 고도가 높아 케이블카로 올라가 걷는 내리막 코스가 일반적입니다.
 순서: 위챗 '黄龙景区'에서 입장권+케이블카 예매 → 황룡공항 또는 구채구에서 버스로 이동 → 케이블카 상행 후 30분 도보로 최상단 五彩池 → 하산은 도보 2시간, 중간 전망대에서 휴식
@@ -561,7 +561,7 @@ Q. 황룡에서 구채구로 바로 갈 수 있나요?
 A. 차로 2시간 거리입니다. 보통 구채구 1박 후 황룡을 오거나 반대 순서로 묶습니다.
 
 ## 러산 대불(乐山大佛) — 배 위에서 보는 코스 vs 계단 코스
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/chengdu-leshan.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/chengdu-leshan.html
 지역: 사천(청두) / 유형: 풍경구·명소 / 공식 예약처: 乐山大佛景区 공식 위챗 
 요약: 71m 러산 대불은 계단으로 발치까지 내려가는 코스와 배에서 보는 코스가 있습니다. 주말엔 계단 대기가 2시간을 넘습니다.
 순서: 위챗 '乐山大佛'에서 입장권 예매 후 오전 도착 → 계단 코스는 8:30 입장, 구불구불 9층 계단 하산 → 배 코스는 八仙洞 부두에서 유람선 탑승 (30분) → 청두에서 고속철 1시간, 당일 복귀 가능
@@ -570,7 +570,7 @@ Q. 러산 대불과 어메이산을 하루에 볼 수 있나요?
 A. 가능하지만 매우 빡빡합니다. 러산 대불 오전, 어메이산은 1박 일정을 권합니다.
 
 ## 어메이산(峨眉山) 금정 — 케이블카 2회와 일출 1박
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/chengdu-emeishan.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/chengdu-emeishan.html
 지역: 사천(청두) / 유형: 풍경구·명소 / 공식 예약처: 峨眉山景区 공식 위챗 
 요약: 어메이산 금정(3,099m)은 일출과 운해로 유명합니다. 산 중턱까지 셔틀, 이후 케이블카 2회를 타고 정상에 오릅니다.
 순서: 위챗 '峨眉山'에서 입장권·셔틀·케이블카 예매 → 바오궈사(报国寺)에서 셔틀로 雷洞坪까지 2시간 → 雷洞坪에서 도보 30분 후 케이블카 2회 탑승 → 금정에서 1박 후 새벽 일출 관람
@@ -579,7 +579,7 @@ Q. 어메이산 당일치기도 가능한가요?
 A. 가능은 하지만 일출·운해를 보려면 산상 1박이 정석입니다.
 
 ## 청두 훠궈와 민간 찻집 — 천천히 즐기는 사천 방식
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/chengdu-hotpot-teahouse.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/chengdu-hotpot-teahouse.html
 지역: 사천(청두) / 유형: 맛집·줄서기 / 공식 예약처: 따중띠엔핑 청두 
 요약: 청두는 훠궈의 본고장이자 찻집(茶馆) 문화의 도시입니다. 인민공원 찻집에서 차 한 잔으로 반나절을 보내는 것이 현지 방식입니다.
 순서: 인민공원 鹤鸣茶社에서 오전 차 마시기 (15~30元) → 점심은 골목 훠궈집, 微辣 요청 → 오후엔 콴자이샹쯔(宽窄巷子) 산책 → 저녁은 사천식 볶음·마파두부
@@ -588,7 +588,7 @@ Q. 청두 훠궈는 충칭보다 덜 매운가요?
 A. 청두가 상대적으로 부드럽고 향이 강합니다. 그래도 微辣부터 시작하세요.
 
 ## 청두 지하철과 공항철도 — 톈푸공항에서 시내까지
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/chengdu-transport.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/chengdu-transport.html
 지역: 사천(청두) / 유형: 고속철·교통·결제 / 공식 예약처: 成都地铁 / 天府机场 공식 
 요약: 청두는 톈푸(TFU)와 솽류(CTU) 두 공항이 있습니다. 톈푸공항은 18호선으로 시내까지 40분입니다.
 순서: 톈푸공항 도착 후 지하철 18호선 표지 따라 이동 → 18호선으로 火车南站 환승, 시내 1호선 연결 → 솽류공항은 10호선으로 시내 접근 → 지하철 QR은 알리페이 出行에서 설정
@@ -597,7 +597,7 @@ Q. 청두 공항이 두 개인데 어떻게 구분하나요?
 A. 톈푸(TFU)는 국제선 위주 신공항, 솽류(CTU)는 시내 근접 공항입니다. 항공권에 공항 코드를 확인하세요.
 
 ## 두장옌(都江堰) — 2,000년 관개 수리와 칭청산
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/chengdu-dujiangyan.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/chengdu-dujiangyan.html
 지역: 사천(청두) / 유형: 풍경구·명소 / 공식 예약처: 都江堰景区 공식 위챗 
 요약: 진나라 때 만든 관개 수리시설이 지금도 작동하는 세계유산입니다. 청두에서 고속철로 30분 거리입니다.
 순서: 청두 시내에서 지하철 2호선→高铁로 都江堰站 (30분) → 입장권 예매 후 离堆公园 → 宝瓶口 → 安澜索桥 순서 → 칭청산(青城山)까지 이어서 가려면 셔틀 이용 → 저녁에 청두 복귀
@@ -606,7 +606,7 @@ Q. 두장옌 입장료는 얼마인가요?
 A. 80元 수준이며, 칭청산은 별도 80元입니다.
 
 ## 구채구 가는 법 — 황룡공항 항공편과 버스 연결
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/chengdu-jiuzhai-flight.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/chengdu-jiuzhai-flight.html
 지역: 사천(청두) / 유형: 고속철·교통·결제 / 공식 예약처: 九寨黄龙机场 / 四川航空 
 요약: 청두에서 구채구까지 버스로 8시간, 항공으로 1시간입니다. 황룡공항은 해발 3,400m 고산공항입니다.
 순서: 청두발 九寨黄龙机场 항공권을 2개월 전 예약 → 공항에서 구채구까지 버스·셔틀 1시간 30분 → 고산공항이라 도착 후 30분은 천천히 움직이기 → 귀환편은 기상으로 결항이 잦아 하루 여유 두기
@@ -615,7 +615,7 @@ Q. 구채구 버스는 어디서 타나요?
 A. 청두 茶店子客运站에서 출발합니다. 8시간 소요, 침대버스가 편합니다.
 
 ## 장가계 우링위안(武陵源) — 4일권과 사대문 중 고르기
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/zhangjiajie-wulingyuan.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/zhangjiajie-wulingyuan.html
 지역: 장가계 / 유형: 풍경구·명소 / 공식 예약처: 张家界武陵源 공식 위챗 
 요약: 우링위안 핵심 풍경구는 입장권 1장으로 4일간 재입장이 가능합니다. 입구가 4개(森林公园·武陵源·天子山·杨家界)라 숙소 위치에 따라 달라집니다.
 순서: 위챗 '张家界'에서 武陵源 입장권 4일권 예매 → 숙소 기준 가장 가까운 입구 확인 (보통 森林公园 or 武陵源) → 첫날은 天子山·袁家界, 둘째날 杨家界·金鞭溪 → 내부 셔틀은 무료, 케이블카·백룡엘리베이터는 별도
@@ -624,7 +624,7 @@ Q. 입장권 4일권은 연속 4일인가요?
 A. 네, 발권일 포함 4일간 유효하며 재입장이 가능합니다.
 
 ## 톈쯔산·위안자제 — 영화 아바타 촬영지 동선
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/zhangjiajie-tianzishan.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/zhangjiajie-tianzishan.html
 지역: 장가계 / 유형: 풍경구·명소 / 공식 예약처: 武陵源景区 (天子山 케이블카) 
 요약: 톈쯔산과 위안자제는 아바타 봉우리의 실제 모델입니다. 케이블카·리프트 대기 시간을 피하는 동선이 관건입니다.
 순서: 오전 7:30 天子山 케이블카 상행 (대기 최소) → 天子山 전망대 → 贺龙公园 → 袁家界 哈利路亚山 이동 → 점심 후 杨家界 방면으로 하산 → 16시 이후 백룡엘리베이터로 하산
@@ -633,7 +633,7 @@ Q. 아바타 촬영지는 어디인가요?
 A. 위안자제의 哈利路亚山(남천일주)입니다. 셔틀로 접근하며 표지판이 있습니다.
 
 ## 펑황 고성(凤凰古城) — 야경 1박과 입장료 구조
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/zhangjiajie-fenghuang.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/zhangjiajie-fenghuang.html
 지역: 장가계 / 유형: 풍경구·명소 / 공식 예약처: 凤凰古城 공식 
 요약: 장가계에서 차로 3시간, 투자강변의 수상 가옥이 이어지는 고성입니다. 고성 자체는 무료이고 개별 명소만 유료입니다.
 순서: 장가계에서 버스·전세차로 3시간 이동 → 강변 숙소 체크인 후 18시 이후 야경 산책 → 다음 날 오전 沱江 배 한 번 (1인 30~50元) → 통합권은 볼 명소가 많을 때만 구매
@@ -642,7 +642,7 @@ Q. 펑황 고성 입장료가 있나요?
 A. 고성 입장은 무료이고, 9개 명소 통합권(148元)은 선택입니다.
 
 ## 푸룽진(芙蓉镇) — 폭포 위 마을과 1시간 코스
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/zhangjiajie-furong.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/zhangjiajie-furong.html
 지역: 장가계 / 유형: 풍경구·명소 / 공식 예약처: 芙蓉镇景区 
 요약: 폭포 위에 마을이 걸쳐 있는 작은 고진입니다. 장가계와 펑황 사이에 있어 경유지로 들르기 좋습니다.
 순서: 장가계에서 펑황 방면 버스로 2시간, 푸룽진 하차 → 입장권 구매 후 폭포 전망대 → 골목 → 강변 순서 → 두부조림(米豆腐) 한 그릇 → 오후 펑황으로 이동
@@ -651,7 +651,7 @@ Q. 푸룽진 입장료는?
 A. 100元 내외입니다. 짧게 둘러보는 코스라 1~2시간이면 충분합니다.
 
 ## 베이징 후퉁 산책과 베이징덕 — 예약과 현지 가격
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/beijing-hutong-duc.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/beijing-hutong-duc.html
 지역: 베이징 / 유형: 맛집·줄서기 / 공식 예약처: 全聚德 / 四季民福 공식 예약 
 요약: 베이징덕은 지점에 따라 대기 2시간, 가격 20% 차이가 납니다. 후퉁 산책과 묶어 오후 코스로 잡으세요.
 순서: 따중띠엔핑에서 지점 선택 후 원격 대기표 발급 → 오리 반 마리(半只)부터 주문 — 2인 적당 → 난루구샹(南锣鼓巷)→옌다이셰제(烟袋斜街) 후퉁 산책 → 식후 스차하이(什刹海) 호수 산책
@@ -660,7 +660,7 @@ Q. 베이징덕 한 마리 가격은?
 A. 지점별 200~300元 수준입니다. 반 마리로도 2인이 충분합니다.
 
 ## 천단공원(天坛) — 개원 직후 현지인 아침 풍경
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/beijing-temple-heaven.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/beijing-temple-heaven.html
 지역: 베이징 / 유형: 풍경구·명소 / 공식 예약처: 天坛公园 공식 위챗 
 요약: 천단은 명청 황제의 제천단으로, 새벽부터 광장에서 태극권·광장춤을 추는 베이징 시민을 볼 수 있습니다.
 순서: 위챗 '天坛'에서 입장권 예매 후 06:30 개원에 맞춰 입장 → 동문 쪽 광장에서 아침 운동하는 시민들 관찰 → 祈年殿은 별도 입장권 필요 — 통표 소지 → 남문 쪽 圜丘坛까지 걸어서 관람
@@ -669,7 +669,7 @@ Q. 천단 입장료는?
 A. 공원 입장 15元, 주요 건축물 포함 통표 35元입니다.
 
 ## 이화원(颐和园) — 동궁문 입장과 곤명호 유람선
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/beijing-summer-palace.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/beijing-summer-palace.html
 지역: 베이징 / 유형: 풍경구·명소 / 공식 예약처: 颐和园 공식 위챗 
 요약: 이화원은 황실 정원으로 곤명호를 중심으로 4시간 코스입니다. 동궁문 입장 후 만수산을 넘어 서쪽으로 나오는 동선이 효율적입니다.
 순서: 위챗 '颐和园'에서 입장권 예매 (동궁문 东宫门 권장) → 仁寿殿 → 长廊 → 排云殿 순서로 이동 → 곤명호 유람선으로 南湖岛 건너기 → 서문 쪽으로 나와 택시
@@ -678,7 +678,7 @@ Q. 이화원과 원명원을 하루에 볼 수 있나요?
 A. 차로 20분 거리라 오전 이화원, 오후 원명원(圆明园) 코스가 가능합니다.
 
 ## 베이징 798 예술구 — 무료 갤러리와 카페 산책
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/beijing-798.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/beijing-798.html
 지역: 베이징 / 유형: 풍경구·명소 / 공식 예약처: 798艺术区 
 요약: 옛 공장을 개조한 예술구로 무료 갤러리가 많습니다. 주말엔 인파가 많고 평일 오후가 한적합니다.
 순서: 지하철 14호선 望京南站 또는 택시로 이동 → 동쪽 입구에서 시작해 주요 갤러리 3~4곳 관람 → 카페에서 30분 휴식, 기념품숍 확인 → 저녁엔 三里屯 방면으로 이동
@@ -687,7 +687,7 @@ Q. 798 입장료가 있나요?
 A. 구역 입장은 무료이고, 특별전만 별도 입장료를 받습니다.
 
 ## 무톈위(慕田峪) 만리장성 — 케이블카와 슬라이드 조합
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/beijing-mutianyu.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/beijing-mutianyu.html
 지역: 베이징 / 유형: 풍경구·명소 / 공식 예약처: 慕田峪长城 공식 위챗 
 요약: 무톈위는 복원 상태가 좋고 경사가 완만해 가족도 오르기 좋습니다. 바다링보다 사람이 적습니다.
 순서: 위챗 '慕田峪长城'에서 입장권+케이블카 예매 → 동직문(东直门)에서 916快 버스 후 환승, 또는 전세차 1시간 30분 → 케이블카로 14敌楼까지 올라 20敌楼 방면으로 걷기 → 하산은 슬라이드(100元) 또는 케이블카
@@ -696,7 +696,7 @@ Q. 무톈위와 바다링 중 어디가 좋나요?
 A. 인파가 적고 경치가 좋은 곳은 무톈위입니다. 대중교통 편의는 바다링이 낫습니다.
 
 ## 베이징 다싱공항(PKX) — 공항철도와 시내 접근
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/beijing-daxing-airport.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/beijing-daxing-airport.html
 지역: 베이징 / 유형: 공항·라운지 / 공식 예약처: 北京大兴国际机场 공식 
 요약: 다싱공항은 베이징 남부에 있어 시내 중심까지 50km입니다. 공항철도(大兴机场线)가 가장 빠릅니다.
 순서: 입국장에서 机场线 표지 따라 지하로 이동 → 大兴机场线으로 草桥站까지 20분 (35元) → 草桥에서 지하철 10호선 환승 → 심야 도착 시 공항버스 또는 디디 이용
@@ -705,7 +705,7 @@ Q. 다싱공항과 서우두공항 중 어디로 가야 하나요?
 A. 항공사별로 다릅니다. 중국국제항공(CA) 일부와 외항사가 다싱을 쓰니 항공권을 확인하세요.
 
 ## 칭다오 자오둥공항(TAO) — 지하철 8호선과 시내 이동
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/qingdao-airport.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/qingdao-airport.html
 지역: 칭다오 / 유형: 공항·라운지 / 공식 예약처: 青岛胶东国际机场 공식 
 요약: 칭다오 신공항은 2021년 개항해 시내에서 40km 떨어져 있습니다. 지하철 8호선이 시내와 연결됩니다.
 순서: 입국 후 지하철 8호선 표지 따라 이동 → 8호선으로 青岛北站 환승, 시내 1·3호선 연결 → 짐이 많으면 공항버스(30元) 이용 → 택시는 시내까지 120~150元
@@ -714,7 +714,7 @@ Q. 공항에서 시내까지 얼마나 걸리나요?
 A. 지하철 45~60분, 택시 50분입니다.
 
 ## 칭다오 제1해수욕장과 잔교 — 여름 성수기 피하는 시간
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/qingdao-beach-pier.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/qingdao-beach-pier.html
 지역: 칭다오 / 유형: 풍경구·명소 / 공식 예약처: 青岛栈桥 공식 
 요약: 잔교(栈桥)는 칭다오의 상징이고 제1해수욕장은 도보 10분 거리입니다. 여름 오후엔 해변과 잔교가 사람으로 가득합니다.
 순서: 오전 7시 이전 잔교 산책 (일출 방향) → 해수욕장은 오전 9시 이전 또는 17시 이후 입수 → 근처 天主教堂(천주교당) 사진 → 중산로(中山路) 구시가 산책
@@ -723,7 +723,7 @@ Q. 해수욕장 입장료가 있나요?
 A. 무료입니다. 샤워장·파라솔만 유료입니다.
 
 ## 칭다오 라오산(崂山) — 도교 사찰과 케이블카 코스
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/qingdao-laoshan.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/qingdao-laoshan.html
 지역: 칭다오 / 유형: 풍경구·명소 / 공식 예약처: 崂山风景区 공식 위챗 
 요약: 라오산은 바다와 맞닿은 도교 명산입니다. 남쪽 太清宫 코스와 북쪽 北九水 코스로 나뉩니다.
 순서: 위챗 '崂山风景区'에서 루트(太清/巨峰/北九水) 선택 예매 → 시내에서 관광버스 1시간 30분 → 太清宫 사찰 관람 후 케이블카로 전망대 → 오후 5시 전 하산
@@ -732,7 +732,7 @@ Q. 라오산은 차로 올라갈 수 있나요?
 A. 핵심 구간은 관광버스만 통행 가능합니다. 입구 주차장에 차를 세우고 환승하세요.
 
 ## 칭다오 해산물 시장 — 台东 맥주와 조개구이
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/qingdao-seafood.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/qingdao-seafood.html
 지역: 칭다오 / 유형: 맛집·줄서기 / 공식 예약처: 台东夜市 / 劈柴院 
 요약: 칭다오는 맥주와 해산물의 도시입니다. 시장에서 조개·새우를 사서 근처 식당에 조리를 맡기는 방식이 저렴합니다.
 순서: 台东夜市에서 해산물 시세 확인 (kg 단위) → 근처 식당에 조리 의뢰 (조리비 20~40元) → 생맥주는 1斤(500ml) 단위로 주문 → 劈柴院에서 야식·군만두
@@ -741,7 +741,7 @@ Q. 칭다오 맥주는 어디서 마시나요?
 A. 맥주박물관 내 시음장과 台东·劈柴院 포장마차 모두 있습니다. 생맥주 1L가 10~20元 수준입니다.
 
 ## 칭다오-인천 카페리 — 항공보다 저렴한 야간 이동
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/qingdao-ferry.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/qingdao-ferry.html
 지역: 칭다오 / 유형: 고속철·교통·결제 / 공식 예약처: 威海/青岛 국제여객 페리 
 요약: 칭다오·웨이하이에서 인천으로 가는 카페리가 운항합니다. 야간에 출항해 다음 날 아침 인천에 도착합니다.
 순서: 출발 2주 전 여객 예약 (선사 공식 또는 여행사) → 출항 3시간 전 칭다오 국제여객터미널 도착 → 여권·승선권 확인 후 탑승, 선실 등급 선택 → 기상에 따라 결항이 있으니 일정 여유 필요
@@ -750,7 +750,7 @@ Q. 페리로 짐을 많이 실을 수 있나요?
 A. 위탁 수하물 한도가 항공보다 넉넉하지만 별도 요금이 붙습니다. 선사 규정을 확인하세요.
 
 ## 지난 바오투취안(趵突泉) — 샘물 명소 반나절 코스
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/jinan-baotu.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/jinan-baotu.html
 지역: 지난(제남) / 유형: 풍경구·명소 / 공식 예약처: 趵突泉公园 공식 위챗 
 요약: 지난은 '샘의 도시'로 바오투취안이 대표입니다. 공원 안에 이청조 기념관이 함께 있습니다.
 순서: 위챗에서 입장권 예매 후 동문 입장 → 바오투취안 샘 → 李清照纪念堂 → 万竹园 순서 → 근처 芙蓉街에서 간식 → 다밍호까지 도보 20분
@@ -759,7 +759,7 @@ Q. 지난 시내 명소를 도보로 볼 수 있나요?
 A. 바오투취안-다밍호-푸룽제가 도보로 이어집니다. 반나절 코스로 충분합니다.
 
 ## 지난 다밍호(大明湖) — 무료 공원과 여름 연꽃
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/jinan-daminghu.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/jinan-daminghu.html
 지역: 지난(제남) / 유형: 풍경구·명소 / 공식 예약처: 大明湖 공식 
 요약: 다밍호는 지난 시내 중심의 큰 호수 공원으로 입장이 무료입니다. 여름엔 연꽃이 가득합니다.
 순서: 남문 입장 후 호수 한 바퀴 (3km, 1시간) → 유람선으로 섬 历下亭 방문 → 북문 쪽 超然楼 야경 확인 (일몰 후) → 호수변 식당에서 지난식 볶음
@@ -768,7 +768,7 @@ Q. 다밍호 입장료가 있나요?
 A. 공원은 무료이고, 일부 정원과 유람선만 유료입니다.
 
 ## 타이산(泰山) — 지난에서 고속철로 당일 등반
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/jinan-taishan.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/jinan-taishan.html
 지역: 지난(제남) / 유형: 풍경구·명소 / 공식 예약처: 泰山景区 공식 위챗 
 요약: 타이산은 오악의 으뜸으로, 지난에서 고속철 20분(타이안역) 거리입니다. 케이블카를 쓰면 당일 등반이 가능합니다.
 순서: 위챗 '泰山景区'에서 입장권+케이블카 예매 → 지난 서역 → 泰安 고속철 20분, 역에서 버스로 红门 또는 天外村 → 天外村에서 셔틀+케이블카로 南天门 → 정상 玉皇顶 왕복 4~5시간
@@ -777,7 +777,7 @@ Q. 타이산 등반에 얼마나 걸리나요?
 A. 케이블카 이용 시 왕복 4~5시간, 전 구간 도보는 7~8시간입니다.
 
 ## 지난(제남) 장시간 환승 — 야오창공항에서 시내 반나절
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/jinan-hsr-transfer.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/jinan-hsr-transfer.html
 지역: 지난(제남) / 유형: 고속철·교통·결제 / 공식 예약처: 济南遥墙国际机场 / 12306 https://www.12306.cn/
 요약: 산둥항공 경유편은 지난에서 20시간 환승이 생기기도 합니다. 수하물을 맡기고 시내 반나절 관광으로 채울 수 있습니다.
 순서: 환승 카운터에서 수하물 직송 여부 확인 (직송 아니면 수취 후 재위탁) → 공항 지하철·버스로 시내까지 1시간 → 바오투취안·다밍호 반나절 코스 → 출발 3시간 전 공항 복귀
@@ -786,7 +786,7 @@ Q. 환승 시 비자를 다시 받아야 하나요?
 A. 중국 입국은 한 번이므로 공항 밖으로 나가는 데 문제없습니다. 다만 재입국 심사 시간을 고려하세요.
 
 ## 지난 야오창공항(TNA) — 시내 버스와 택시 요금
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/jinan-airport-transfer.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/jinan-airport-transfer.html
 지역: 지난(제남) / 유형: 고속철·교통·결제 / 공식 예약처: 济南遥墙国际机场 공식 
 요약: 야오창공항은 시내에서 35km입니다. 공항버스가 시내 주요 호텔과 역으로 운행합니다.
 순서: 입국장 1층 공항버스 매표소에서 시내행 표 구매 → 1호선(기차역·중심가) 또는 3호선(서역) 선택 → 택시는 정찰제 아닌 미터기 — 100~130元 → 심야엔 디디 호출
@@ -795,7 +795,7 @@ Q. 공항에서 지난 서역까지 어떻게 가나요?
 A. 공항버스 3호선이 서역으로 갑니다. 택시로는 50분, 110元 정도입니다.
 
 ## 산둥박물관 — 무료 관람과 위챗 예약
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/jinan-shandong-museum.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/jinan-shandong-museum.html
 지역: 지난(제남) / 유형: 박물관·유적 / 공식 예약처: 山东博物馆 공식 위챗 
 요약: 산둥박물관은 한나라 화상석과 청동기가 풍부한 무료 박물관입니다. 위챗 예약이 필요합니다.
 순서: 위챗 '山东博物馆'에서 관람일 예약 (여권 정보) → 지난 시내에서 지하철·버스로 이동 → 1층 한화상석실 → 2층 청동기실 순서 → 기념품숍에서 서예 관련 소품
@@ -804,7 +804,7 @@ Q. 산둥박물관 입장료가 있나요?
 A. 무료이지만 예약이 필수입니다. 특별전은 유료일 수 있습니다.
 
 ## 시안 병마용(兵马俑) — 시간대 예약과 관람 순서
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/xian-terracotta.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/xian-terracotta.html
 지역: 시안 / 유형: 풍경구·명소 / 공식 예약처: 秦始皇帝陵博物院 공식 위챗 
 요약: 병마용은 1·2·3호갱 순서로 보는 것이 정석입니다. 성수기엔 입장 대기가 40분 이상입니다.
 순서: 위챗 '秦始皇帝陵博物院'에서 날짜·시간대 예매 → 시안 시내에서 관광버스 游5(306) 또는 전세차 1시간 → 1호갱 → 3호갱 → 2호갱 순서로 관람 → 청동마차관까지 도보 15분
@@ -813,7 +813,7 @@ Q. 병마용 입장권은 당일 구매 가능한가요?
 A. 현장 판매가 제한적입니다. 위챗 예약이 안전하고, 여권으로 입장합니다.
 
 ## 시안 성벽(西安城墙) — 자전거 한 바퀴 13.7km
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/xian-city-wall.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/xian-city-wall.html
 지역: 시안 / 유형: 풍경구·명소 / 공식 예약처: 西安城墙 공식 위챗 
 요약: 명나라 성벽 위를 자전거로 한 바퀴 도는 코스입니다. 13.7km, 1시간 30분이면 충분합니다.
 순서: 남문(永宁门)에서 입장권 예매 후 성벽 위로 → 자전거 대여소에서 2시간권 대여 (여권 보증) → 남문 → 동문 → 북문 → 서문 순으로 일주 → 일몰 시간대에 남문에서 야경
@@ -822,7 +822,7 @@ Q. 성벽 자전거는 1인용만 있나요?
 A. 2인용(탠덤)도 대여합니다. 2시간권이 기본이고 연장 요금이 붙습니다.
 
 ## 시안 회민거리(回民街) — 양고기와 빵 투어
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/xian-muslim-quarter.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/xian-muslim-quarter.html
 지역: 시안 / 유형: 맛집·줄서기 / 공식 예약처: 回民街 (현장) 
 요약: 시안 회민거리는 양꼬치·양고기 국수·빵(馍)이 이어지는 먹자골목입니다. 입구보다 안쪽 골목이 저렴합니다.
 순서: 북원문(北院门) 입구에서 시작해 안쪽으로 이동 → 양고기 泡馍(포모) 한 그릇 — 빵을 직접 찢어 넣는 방식 → 양꼬치 10개 단위 주문, 柿子饼 디저트 → 저녁엔 대학습항(大学习巷) 골목 탐방
@@ -831,7 +831,7 @@ Q. 회민거리는 할랄 음식만 있나요?
 A. 대부분 할랄입니다. 돼지고기 메뉴는 없으니 참고하세요.
 
 ## 화산(华山) — 서봉 케이블카와 당일 코스
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/xian-huashan.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/xian-huashan.html
 지역: 시안 / 유형: 풍경구·명소 / 공식 예약처: 华山景区 공식 위챗 
 요약: 화산은 다섯 봉우리가 이어진 험준한 산입니다. 서봉 케이블카로 올라 남봉까지 걷는 코스가 표준입니다.
 순서: 위챗 '华山'에서 입장권+케이블카 예매 → 시안 북역에서 고속철 30분(华山北站), 셔틀 15분 → 서봉 케이블카 상행 → 西峰 → 南峰 → 东峰 → 하산은 서봉 케이블카 또는 北峰 코스
@@ -840,7 +840,7 @@ Q. 화산은 하루에 다 볼 수 있나요?
 A. 케이블카를 쓰면 5~6시간으로 충분합니다. 전 구간 도보는 2일이 필요합니다.
 
 ## 하얼빈 빙설대세계 — 개장 시기와 야간 입장
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/harbin-ice-festival.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/harbin-ice-festival.html
 지역: 하얼빈 / 유형: 풍경구·명소 / 공식 예약처: 哈尔滨冰雪大世界 공식 위챗 
 요약: 빙설대세계는 12월 하순~2월 말 운영되는 얼음 조각 테마파크입니다. 조명이 켜지는 16시 이후가 절정입니다.
 순서: 위챗 '哈尔滨冰雪大世界'에서 날짜·시간대 예매 → 16시 입장해 해 지기 전 조각 감상 → 17시 점등 후 메인 얼음성 사진 → 체감 -30도 대비 방한복·핫팩 필수
@@ -849,7 +849,7 @@ Q. 빙설제 표는 얼마인가요?
 A. 연도별로 다르지만 300元 안팎입니다. 야간권이 별도로 있는 경우가 있습니다.
 
 ## 하얼빈 성소피아 성당과 중앙대가 — 겨울 산책
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/harbin-sophia.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/harbin-sophia.html
 지역: 하얼빈 / 유형: 풍경구·명소 / 공식 예약처: 圣索菲亚教堂 공식 
 요약: 러시아 정교회 성당과 유럽풍 중앙대가가 이어지는 하얼빈 중심 코스입니다. 겨울엔 조명이 특히 예쁩니다.
 순서: 중앙대가(中央大街)에서 러시아식 빵·아이스크림 → 성소피아 성당 광장에서 사진 → 내부 사진박물관 관람 (20元) → 송화강(松花江) 얼음 축제장까지 도보
@@ -858,7 +858,7 @@ Q. 성소피아 성당 내부에 들어갈 수 있나요?
 A. 성당은 박물관으로 운영되며 입장료 20元입니다.
 
 ## 야부리(亚布力) 스키장 — 하얼빈에서 1박 스키
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/harbin-ski.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/harbin-ski.html
 지역: 하얼빈 / 유형: 풍경구·명소 / 공식 예약처: 亚布力滑雪场 공식 위챗 
 요약: 야부리는 중국 최대 규모 스키 리조트로 하얼빈에서 차로 3시간입니다. 초보 슬로프와 장비 대여가 잘 갖춰져 있습니다.
 순서: 위챗에서 리조트 패키지(숙박+리프트권) 예매 → 하얼빈에서 리조트 셔틀버스 3시간 → 장비 대여 후 초보 슬로프부터 → 저녁엔 리조트 내 온천
@@ -867,7 +867,7 @@ Q. 스키 장비를 빌릴 수 있나요?
 A. 스키·보드·부츠 모두 대여 가능합니다. 헬멧은 별도 요금인 경우가 있습니다.
 
 ## 계림 리강(漓江) 유람선 — 4시간 코스와 선실 등급
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/guilin-li-river.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/guilin-li-river.html
 지역: 계림 / 유형: 풍경구·명소 / 공식 예약처: 漓江游船 공식 예매(취날) 
 요약: 계림에서 양숴까지 리강을 따라 4시간 유람하는 코스입니다. 20元 지폐 배경이 이 구간입니다.
 순서: 취날·메이투안에서 桂林→阳朔 리강 유람선 예매 (오전편) → 출발 1시간 전 磨盘山码头 도착, 승선권 교환 → 갑판 자리를 먼저 잡고 九马画山·20元 배경 구간 대기 → 양숴 도착 후 서가(西街) 숙소로
@@ -876,7 +876,7 @@ Q. 리강 유람선과 죽벌(竹筏) 중 뭐가 좋나요?
 A. 전 구간은 유람선, 짧은 구간은 죽벌이 좋습니다. 죽벌은 兴坪 구간이 대표적입니다.
 
 ## 양숴(阳朔) 서가와 자전거 — 시골길 10km 코스
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/guilin-yangshuo.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/guilin-yangshuo.html
 지역: 계림 / 유형: 풍경구·명소 / 공식 예약처: 阳朔 서가 (현장) 
 요약: 양숴는 카르스트 봉우리 사이 시골길을 자전거로 달리는 곳입니다. 서가(西街)는 저녁에 활기가 넘칩니다.
 순서: 서가 근처 자전거 대여점에서 전기자전거 대여 (여권 보증) → 遇龙河 방면 시골길 왕복 10km 코스 → 죽벌(竹筏) 한 번 타기 (1인 100元 내외) → 저녁 서가에서 양숴 맥주와 생선요리
@@ -885,7 +885,7 @@ Q. 양숴에서 계림으로 돌아가는 방법은?
 A. 버스로 1시간 30분, 고속철은 阳朔站에서 20분 거리입니다.
 
 ## 룽지(龙脊) 계단식 논 — 1박으로 일출 보기
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/guilin-longji.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/guilin-longji.html
 지역: 계림 / 유형: 풍경구·명소 / 공식 예약처: 龙脊梯田 공식 위챗 
 요약: 룽지는 700년 된 계단식 논으로, 平安寨와 大寨 두 구역이 있습니다. 1박하며 아침 안개를 보는 것이 핵심입니다.
 순서: 위챗에서 입장권 예매 후 계림에서 버스 2시간 30분 → 平安寨 또는 大寨 민박 예약 (짐은 케이블카·포터 이용) → 저녁 노을, 다음 날 새벽 일출 전망대 → 오전 하산 후 계림 복귀
@@ -894,7 +894,7 @@ Q. 룽지 당일치기는 가능한가요?
 A. 가능하지만 왕복 5시간이라 일출·노을을 보려면 1박이 필요합니다.
 
 ## 리장(丽江) 고성 — 입장료와 야간 혼잡 피하기
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/lijiang-old-town.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/lijiang-old-town.html
 지역: 리장 / 유형: 풍경구·명소 / 공식 예약처: 丽江古城 공식 
 요약: 리장 고성은 나시족의 물길과 돌길이 이어진 유네스코 유산입니다. 오전엔 한적하고 밤엔 매우 붐빕니다.
 순서: 고성 유지비(古城维护费) 납부 후 입장 → 오전 8~10시 四方街·木府 방면 산책 → 낮엔 黑龙潭 공원에서 옥룡설산 전망 → 저녁엔 골목 안쪽 바에서 조용히
@@ -903,7 +903,7 @@ Q. 리장 고성 입장료가 있나요?
 A. 유지비 50元을 내야 하며 7일간 유효합니다. 숙소에서 대신 징수하기도 합니다.
 
 ## 옥룡설산(玉龙雪山) — 4,506m 케이블카와 산소
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/lijiang-jade-dragon.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/lijiang-jade-dragon.html
 지역: 리장 / 유형: 풍경구·명소 / 공식 예약처: 玉龙雪山 공식 위챗 
 요약: 옥룡설산은 리장에서 30분 거리, 케이블카로 4,506m까지 오릅니다. 고도 반응이 있어 산소캔이 필수입니다.
 순서: 위챗에서 대케이블카(冰川公园) 콤보 예매 → 리장에서 셔틀버스 40분, 입구에서 산소캔 구매 → 케이블카 상행 후 전망대 20분 이내 체류 → 하산 후 蓝月谷 방면으로 이동
@@ -912,7 +912,7 @@ Q. 옥룡설산 케이블카 예약이 필수인가요?
 A. 성수기엔 필수입니다. 당일 매진이 잦아 2~3일 전 예약하세요.
 
 ## 리장에서 샹그릴라 — 쑹찬린사와 3,300m 고도
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/lijiang-shangri-la.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/lijiang-shangri-la.html
 지역: 리장 / 유형: 풍경구·명소 / 공식 예약처: 松赞林寺 공식 
 요약: 샹그릴라는 티베트 문화권의 고원 도시로, 쑹찬린사(松赞林寺)가 대표 명소입니다. 리장에서 버스 3시간입니다.
 순서: 리장客运站에서 샹그릴라행 버스 예매 (3시간) → 숙소 체크인 후 고도 적응 1시간 휴식 → 다음 날 오전 쑹찬린사 관람 (계단 많음) → 독克宗 고성 산책 후 리장 복귀
@@ -921,7 +921,7 @@ Q. 샹그릴라를 당일치기로 갈 수 있나요?
 A. 왕복 6시간이라 1박을 권합니다. 고도 적응도 필요합니다.
 
 ## 샤먼 구랑위(鼓浪屿) — 페리 예매와 섬 산책
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/xiamen-gulangyu.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/xiamen-gulangyu.html
 지역: 샤먼 / 유형: 풍경구·명소 / 공식 예약처: 厦门轮渡 공식 위챗 
 요약: 구랑위는 식민지 시대 건축이 남은 섬입니다. 관광객은 东渡 邮轮中心에서 페리를 타야 합니다.
 순서: 위챗 '厦门轮渡'에서 페리 예매 (여권 필요) → 邮轮中心 하선 후 三丘田码头 도착 → 섬 안은 차가 없어 도보로 日光岩·菽庄花园 → 돌아올 때는 三丘田 → 邮轮中心 페리
@@ -930,7 +930,7 @@ Q. 구랑위 페리를 현장에서 살 수 있나요?
 A. 관광객 노선은 사전 예약이 원칙입니다. 현장 판매는 제한적입니다.
 
 ## 푸젠 토루(福建土楼) — 난징·융딩 1박 코스
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/xiamen-tulou.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/xiamen-tulou.html
 지역: 샤먼 / 유형: 풍경구·명소 / 공식 예약처: 福建土楼 공식 
 요약: 흙으로 지은 원형 집단주거 토루는 세계유산입니다. 난징(南靖)과 융딩(永定) 두 군데가 대표적입니다.
 순서: 샤먼에서 난징 토루행 버스 3시간 → 田螺坑·云水谣 코스 관람 (입장 90元) → 토루 민박 1박 후 융딩 承启楼 이동 → 다음 날 샤먼 복귀
@@ -939,7 +939,7 @@ Q. 토루는 당일치기로 가능한가요?
 A. 왕복 6시간이라 1박을 권합니다. 당일은 云水谣 한 곳만 보는 정도입니다.
 
 ## 쿤밍 석림(石林) — 카르스트 바위숲 반나절
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/kunming-stone-forest.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/kunming-stone-forest.html
 지역: 쿤밍 / 유형: 풍경구·명소 / 공식 예약처: 石林风景区 공식 위챗 
 요약: 석림은 2억 년 전 해저 석회암이 융기해 만들어진 바위숲입니다. 쿤밍에서 당일치기가 가능합니다.
 순서: 위챗 '石林'에서 입장권 예매 → 쿤밍 东部客运站에서 버스 1시간 30분 → 관광차로 대석림·소석림 순환 → 오후엔 乃古石林 방면 산책
@@ -948,7 +948,7 @@ Q. 석림 입장료는?
 A. 130元이며 관광차는 별도 25元입니다.
 
 ## 쿤밍에서 다리(大理) — 고성과 이탑, 洱海 일주
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/kunming-dali.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/kunming-dali.html
 지역: 쿤밍 / 유형: 풍경구·명소 / 공식 예약처: 大理古城 공식 
 요약: 다리는 백족 문화의 고성과 洱海 호수가 있는 도시입니다. 쿤밍에서 고속철 2시간입니다.
 순서: 쿤밍 남역 → 大理 고속철 2시간 예매 → 고성 숙소 체크인 후 삼탑(崇圣寺三塔) 관람 → 전기자전거로 洱海 서안 30km 일주 → 다음 날 喜洲 마을과 双廊
@@ -957,7 +957,7 @@ Q. 다리와 리장을 함께 볼 수 있나요?
 A. 다리-리장 고속철로 2시간입니다. 2박 3일 코스로 묶기 좋습니다.
 
 ## 쑤저우 정원(拙政园·留园) — 시간대 예약과 비교
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/suzhou-gardens.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/suzhou-gardens.html
 지역: 쑤저우 / 유형: 풍경구·명소 / 공식 예약처: 拙政园 공식 위챗 
 요약: 쑤저우 고전 정원은 세계유산입니다. 쭤정위안이 가장 크고, 류위안이 정교합니다.
 순서: 위챗 '拙政园'에서 시간대 예약 (여권) → 08:30 개원 입장, 東部 → 中部 → 西部 순서 → 류위안은 14시 이후 한적 → 平江路 골목 산책과 찻집
@@ -966,7 +966,7 @@ Q. 쑤저우 정원 예약이 필요한가요?
 A. 쭤정위안은 시간대 예약제입니다. 현장 구매는 대기가 깁니다.
 
 ## 쑤저우 퉁리(同里) 수향 — 배와 차의 하루
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/suzhou-tongli.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/suzhou-tongli.html
 지역: 쑤저우 / 유형: 풍경구·명소 / 공식 예약처: 同里古镇 공식 위챗 
 요약: 퉁리는 운하와 다리가 이어진 수향 마을입니다. 쑤저우 시내에서 지하철 4호선으로 접근합니다.
 순서: 지하철 4호선으로 同里站, 셔틀버스 10분 → 통표 대신 운하변 산책과 배 코스만 선택 → 退思园 관람 (정원 중 가장 정교) → 찻집에서 阿婆茶 체험
@@ -975,7 +975,7 @@ Q. 퉁리와 주자자오 중 어디가 좋나요?
 A. 퉁리는 조용하고 정원이 좋습니다. 규모와 활기는 주자자오가 큽니다.
 
 ## 중국 여행 전 위챗 세팅 — 설치부터 결제까지 30분
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/china-wechat-setup.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/china-wechat-setup.html
 지역: 전국 공통 / 유형: 앱·위챗 설정 / 공식 예약처: WeChat 위챗 공식 https://www.wechat.com/
 요약: 중국 풍경구·박물관·식당 예약은 대부분 위챗 미니프로그램입니다. 한국에서 미리 설치·실명인증·카드 등록을 끝내야 합니다.
 순서: 앱스토어에서 WeChat 설치 후 한국 번호로 가입 → 我 → 服务 → 钱包에서 여권 실명인증 등록 → 해외 카드(Visa/Master) 등록 후 소액 결제 테스트 → 미니프로그램 검색 사용법과 QR 스캔 위치 익히기
@@ -984,7 +984,7 @@ Q. 위챗 없이 중국 여행이 가능한가요?
 A. 가능하지만 인기 풍경구·박물관 예약이 어렵습니다. 최소한 위챗 설치는 권합니다.
 
 ## 알리페이(Alipay) — 외국인 카드 등록과 QR 결제
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/china-alipay-setup.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/china-alipay-setup.html
 지역: 전국 공통 / 유형: 앱·위챗 설정 / 공식 예약처: Alipay 알리페이 공식 https://www.alipay.com/
 요약: 알리페이는 중국에서 위챗 다음으로 많이 쓰이는 결제·교통 앱입니다. 외국인 카드를 등록하면 대부분 가맹점에서 QR 결제가 됩니다.
 순서: Alipay 앱 설치 후 한국 번호로 가입 → 身份认证에서 여권 등록 → 해외 카드 등록, 200元 이하 소액 결제 테스트 → 出行 탭에서 교통 QR·디디 호출 활성화
@@ -993,7 +993,7 @@ Q. 위챗과 알리페이 둘 다 필요한가요?
 A. 하나만 있어도 되지만, 예약은 위챗·결제는 알리페이로 나뉘는 경우가 많아 둘 다 세팅하는 편이 안전합니다.
 
 ## 중국 디디(滴滴) 호출 — 한국어 주소 입력과 바가지 방지
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/china-didi.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/china-didi.html
 지역: 전국 공통 / 유형: 고속철·교통·결제 / 공식 예약처: 滴滴出行 공식 
 요약: 중국 택시는 호객·바가지가 흔합니다. 디디로 호출하면 요금이 앱에 고정되어 목적지 분쟁이 없습니다.
 순서: 알리페이 出行 또는 디디 앱 실행 → 출발지·목적지를 한자로 입력 (지도에서 핀 선택) → 차량 도착 시 번호판 확인 후 탑승 → 결제는 앱 자동 결제, 영수증 저장
@@ -1002,7 +1002,7 @@ Q. 디디에서 영어가 되나요?
 A. 앱 언어를 영어로 바꿀 수 있고, 목적지는 지도 핀으로 지정하면 언어 문제가 없습니다.
 
 ## 따중띠엔핑(大众点评) — 식당 대기표·쿠폰 사용법
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/china-meituan-dianping.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/china-meituan-dianping.html
 지역: 전국 공통 / 유형: 맛집·줄서기 / 공식 예약처: 大众点评 공식 
 요약: 따중띠엔핑은 중국의 식당 리뷰·대기표·할인쿠폰 앱입니다. 인기 식당은 원격 대기표를 뽑아 시간을 아낍니다.
 순서: 앱 설치 후 지역·음식 종류로 검색 → 식당 상세에서 排队(대기) 버튼으로 원격 대기표 → 团购 쿠폰 구매 후 계산 시 QR 제시 → 리뷰 사진으로 실제 양·가격 확인
@@ -1011,7 +1011,7 @@ Q. 따중띠엔핑에 한국어가 있나요?
 A. 없습니다. 다만 사진 메뉴와 가격이 있어 번역 앱과 함께 쓰면 충분합니다.
 
 ## 중국 공항 라운지 — 카드사 무료 라운지와 위챗 예약
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/china-airport-lounge.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/china-airport-lounge.html
 지역: 전국 공통 / 유형: 공항·라운지 / 공식 예약처: 各机场贵宾厅 (PP/드림스) 
 요약: 중국 주요 공항 라운지는 프리미엄 카드로 무료 입장이 되거나, 위챗으로 30~80元에 구매할 수 있습니다.
 순서: 출발 전 카드사 앱에서 라운지 이용 가능 공항 확인 → 공항 도착 후 라운지 위치와 이용 시간(2~3시간) 확인 → 프런트에서 카드·탑승권 제시 → 식사·샤워·수면 공간 여부 확인
@@ -1020,7 +1020,7 @@ Q. 라운지를 현장에서 돈을 내고 이용할 수 있나요?
 A. 대부분 가능하며 1회 30~80元입니다. 위챗 미니프로그램으로 사전 구매하면 저렴합니다.
 
 ## 중국 택스리펀(退税) — 출국장 절차와 한도
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/china-tax-refund.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/china-tax-refund.html
 지역: 전국 공통 / 유형: 앱·위챗 설정 / 공식 예약처: 중국 세관 택스리펀 
 요약: 중국에서 500元 이상 구매하면 출국 시 부가세 환급을 받을 수 있습니다. 영수증과 여권, 물품 실물이 필요합니다.
 순서: 상점에서 退税 표지 확인 후 여권 제시, 환급 신청서 수령 → 출국 당일 탑승권 수령 후 세관 환급 카운터 방문 → 물품 실물과 영수증 제시, 도장 수령 → 환급 카운터에서 현금 또는 카드 환급
@@ -1029,7 +1029,7 @@ Q. 환급률은 얼마인가요?
 A. 부가세율에 따라 다르지만 통상 11% 내외이며 수수료가 차감됩니다.
 
 ## 중국 여행 기본 예절 — 줄서기·사진·팁 문화
-URL: https://fortus0080-ctrl.github.io/chinapass/china/guides/china-etiquette.html
+URL: https://fortus0080-ctrl.github.io/localtrip/china/guides/china-etiquette.html
 지역: 전국 공통 / 유형: 앱·위챗 설정 / 공식 예약처: 현지 문화 가이드 
 요약: 중국은 팁 문화가 없고 결제는 QR이 표준입니다. 관광지에서 사진 촬영 예절과 줄서기 방식이 한국과 다릅니다.
 순서: 식당·택시에서 팁을 주지 않아도 됩니다 → 줄이 없으면 카운터 앞에서 순서를 말로 확인 → 사람 얼굴 클로즈업 촬영은 피하기 → 술자리에서 잔을 낮게 대는 예절 정도만 알면 충분
@@ -1040,7 +1040,7 @@ A. 일반 식당·택시는 팁이 없습니다. 고급 호텔·투어 가이드
 # 오지캠프 (AussieCamp) 전체 가이드 원문 요약
 
 ## 호주 캠핑카 브랜드(Maui·Britz·Apollo·Jucy) 자사몰 비교 & 보험 절약법
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/campervan-brands.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/campervan-brands.html
 지역: 전국 공통 / 유형: 캠핑카·리로케이션 / 공식 예약처: Maui / Britz / Apollo / Jucy / Spaceships 자사몰 
 요약: 호주 캠핑카는 중개 사이트보다 각 브랜드 공식 자사몰 장기할인(Early Bird)과 자체 보험 vs 외부 면책보험 차이를 아는 것이 수십만 원을 아낍니다.
 순서: 신차급 프리미엄은 Maui/StarRV, 가성비 4~6인 가족형은 Britz/Apollo, 2인 소형은 Jucy/Spaceships 선택 → 공식 자사몰 'Specials' 탭의 얼리버드·장기 대여(14일+·21일+) 할인 코드 확인 → 창구에서 권하는 풀커버(하루 $45~$65) 대신, RentalCover 등 외부 여행자 자차면책 보험과 조건 비교 → 비포장도로(Unsealed Road) 주행 금지 조항 여부 반드시 체크 (일반 2WD 캠핑카는 비포장 진입 시 보험 무효)
@@ -1049,7 +1049,7 @@ Q. 한국 운전면허증으로 호주 캠핑카 운전이 가능한가요?
 A. 한국 운전면허증 + 국제운전면허증(또는 NAATI 공증 번역본)을 함께 지참하면 일반 승용 면허(2종 보통 이상)로 대부분 6인승 이하 캠핑카까지 운전 가능합니다.
 
 ## 호주 현지인 필수 앱(WikiCamps·CamperMate) & 오수 처리(Dump Point) 가이드
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/campsite-apps.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/campsite-apps.html
 지역: 전국 공통 / 유형: 국립공원·캠핑장 / 공식 예약처: WikiCamps Australia / CamperMate / FuelMap 
 요약: 호주 아웃백과 해안도로는 통신이 끊기는 구간이 많습니다. 무료 캠핑장, 샤워장, 오수 처리(Dump Point)를 찾는 현지인 필수 루틴을 정리했습니다.
 순서: WikiCamps Australia(유료 1회 약 $8) 또는 CamperMate(무료) 앱 설치 후 주별 오프라인 지도 다운로드 → 필터에서 'Free Camps', 'Showers', 'Dump Point(오수/화장실 비우는 곳)', 'Drinking Water' 체크 → 캠핑카 반납 전 반드시 지정 Dump Point에서 화장실 카세트(Black Water) 및 회수(Grey Water) 비우기 → FuelMap 앱으로 지역별 기름값 비교 (시내 벗어나기 전 미리 주유 필수)
@@ -1058,7 +1058,7 @@ Q. 호주에서 아무 주차장이나 차박(캠핑카 취침)해도 되나요?
 A. 아니요! 해안가 도심이나 국립공원 지정 구역 외 불법 차박 시 카운실 레인저에게 $200~$1,000 이상 벌금을 부과받습니다.
 
 ## 호주 홀리데이 파크(BIG4·Discovery·NRMA) 자사몰 직거래 & 멤버십 10% 할인
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/holiday-parks.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/holiday-parks.html
 지역: 전국 공통 / 유형: 홀리데이 파크·캐빈 / 공식 예약처: big4.com.au / discoveryholidayparks.com.au / nrmaparksandresorts.com.au 
 요약: 호주 로컬 캠핑장·캐빈 숙박은 아고다·부킹닷컴에 수수료가 붙거나 아예 객실이 안 풀립니다. 현지 3대 체인 자사몰과 멤버십 직거래가 정답입니다.
 순서: BIG4(가족·워터파크 강점), Discovery Parks(국립공원·아웃백 거점 강점), NRMA(시설 깔끔) 공식 사이트 직접 접속 → Powered Site(전기+수도 연결) vs Ensuite Site(전용 화장실) vs Cabin(독채 방갈로) 중 선택 → BIG4 Perks+ 또는 Discovery G'day Rewards 멤버십(약 $40~50/2년) 가입 시 1박부터 바로 10% 할인(최대 $50) 적용 → 체크인 마감(보통 17:00~18:00) 이후 도착 시 자사몰 예약 메모에 'Late Check-in' 사전 요청 필수
@@ -1067,7 +1067,7 @@ Q. Powered Site와 Unpowered Site 차이는 무엇인가요?
 A. Powered Site는 캠핑카에 외부 전기(240V)와 수도를 꽂아 에어컨·전자레인지·충전을 마음껏 쓸 수 있는 구역입니다.
 
 ## NSW 국립공원(시드니·블루마운틴·저비스베이) 자사몰 예약 & 차량 패스
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/nsw-parks.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/nsw-parks.html
 지역: NSW(시드니) / 유형: 국립공원·캠핑장 / 공식 예약처: nationalparks.nsw.gov.au 
 요약: 시드니 근교 블루마운틴, 저비스베이(Booderee 포함), 포트스테판, 바이런베이 캠핑장은 호주 OTA에 없고 NSW 국립공원 공식 사이트에서만 예약됩니다.
 순서: nationalparks.nsw.gov.au 접속 후 'Stay → Camping' 메뉴에서 지역·날짜 검색 → 캠핑장 이용료 외에 차량 1대당 국립공원 입장료(Park Entry Fee, 하루 약 $8~$12) 합산 확인 → 예약 확정 후 이메일로 온 예약번호와 차량 번호판(Rego) 입력 여부 확인 (렌터카 번호판은 픽업 후 마이페이지 수정) → 저비스베이 Booderee 국립공원은 원주민 자치 공원이라 별도 사이트(parksaustralia.gov.au/booderee)에서 예약
@@ -1076,7 +1076,7 @@ Q. 캠핑카 번호판을 아직 모르는데 미리 예약할 수 있나요?
 A. 네, 예약 시 임의로 입력하거나 비워두고 나중에 렌터카 픽업 후 웹사이트에서 번호판만 업데이트하면 됩니다.
 
 ## 호주 울룰루(Ayers Rock) 캠핑장·킹스캐년·카카두 국립공원 가이드
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/nt-uluru.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/nt-uluru.html
 지역: NT(울룰루) / 유형: 국립공원·캠핑장 / 공식 예약처: parksaustralia.gov.au/uluru / ayersrockresort.com.au 
 요약: 울룰루 주변은 숙박 시설이 사실상 Ayers Rock Resort 한 곳에 집중되어 있어, 자사몰 캠프그라운드 예약과 국립공원 패스 준비가 핵심입니다.
 순서: 울룰루·카타추타 국립공원 입장권(3일권 등)은 parksaustralia.gov.au/uluru 에서 사전 구매 → 숙박/캠핑카 자리는 Ayers Rock Resort Campground 공식 자사몰에서 Powered/Unpowered Site 예약 → 킹스캐년(Kings Canyon) 및 웨스트 맥도넬 산맥(NT Parks) 캠핑장은 nt.gov.au/parks 에서 별도 예약 → 한낮 사막 더위(11~3월)와 한겨울 새벽 영하(6~8월)에 대비해 에어컨/히터 전원 확보
@@ -1085,7 +1085,7 @@ Q. 울룰루까지 2WD 일반 캠핑카로 갈 수 있나요?
 A. 포장도로(Stuart Hwy → Lasseter Hwy)로 되어 있어 일반 2WD 캠핑카로도 앨리스스프링스·울룰루·킹스캐년까지 문제없이 이동 가능합니다.
 
 ## 퀸즐랜드(QLD) 국립공원 캠핑 & 카가리(프레이저 아일랜드) 4WD 퍼밋 가이드
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/qld-parks.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/qld-parks.html
 지역: QLD(케언즈·골드코스트) / 유형: 국립공원·캠핑장 / 공식 예약처: parks.desi.qld.gov.au 
 요약: 골드코스트·케언즈·휘트선데이즈 및 카가리(프레이저 아일랜드) 해변 캠핑은 QLD 주정부 사이트에서 '캠핑 퍼밋'과 '차량 퍼밋'을 따로 끊어야 합니다.
 순서: parks.desi.qld.gov.au 에서 회원가입 후 원하는 국립공원/해변 캠핑 구역(Zone) 선택 → 카가리(K'gari / Fraser Island)나 모튼 아일랜드는 4WD 차량 진입 허가증(Vehicle Access Permit)도 같은 사이트에서 별도 구매 → 발급된 캠핑 퍼밋 태그 번호를 출력해 차량 대시보드와 텐트에 부착 → 케언즈·에얼리비치(휘트선데이즈)는 열대 기후라 에어컨이 되는 Powered Site 또는 BIG4 캐빈 선호도가 높음
@@ -1094,7 +1094,7 @@ Q. 일반 2WD 캠핑카로 프레이저 아일랜드(카가리)에 들어갈 수
 A. 불가합니다. 모래섬이라 반드시 4WD 차량 및 4WD 허용 보험이 있어야 들어갈 수 있습니다.
 
 ## 호주 캠핑카 하루 $1~$5 편도 탁송(Relocation) 예약 노하우 총정리
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/relocation-deals.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/relocation-deals.html
 지역: 전국 공통 / 유형: 캠핑카·리로케이션 / 공식 예약처: Imoova / Transfercar / Britz·Apollo 자사몰 
 요약: 호주 현지인들이 가장 잘 쓰는 꿀팁: 렌터카 회사가 차를 다른 도시로 옮겨야 할 때 하루 $1~$5에 내놓는 편도 탁송(Relocation) 매물 잡는 법입니다.
 순서: Imoova(imoova.com) 및 Transfercar(transfercar.com.au)에서 출발·도착 도시(예: 시드니→브리즈번, 멜버른→애들레이드) 알림 설정 → Britz, Maui, Apollo, Jucy, Cruisin 자사몰 하단 'Relocation Deals' 페이지 직접 즐겨찾기 → 제공 일수(예: 4박 5일)와 포함 주행거리(km), 연료비 지원($100~$250 캐시백 포함 여부) 확인 후 즉시 카드 예약 → 보증금(Bond)과 면책 조건 확인 (Relocation은 기본 보험만 포함된 경우가 많아 추가 커버 여부 결정)
@@ -1103,7 +1103,7 @@ Q. Relocation 캠핑카는 왜 이렇게 싼가요?
 A. 성수기/비수기 전환 시 한 도시로 몰린 캠핑카를 다른 지점으로 옮기는 인건비 대신 여행자에게 초저가로 빌려주는 구조입니다.
 
 ## 태즈메이니아(크래들마운틴·와인글래스베이) 캠핑카·국립공원 패스 가이드
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/tas-parks.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/tas-parks.html
 지역: TAS(태즈메이니아) / 유형: 국립공원·캠핑장 / 공식 예약처: parks.tas.gov.au 
 요약: 호주 캠핑카 성지 태즈메이니아는 무료·저렴한 카운실 캠프사이트가 가장 많고, 국립공원 차량 패스(Holiday Pass) 1장으로 섬 전체를 돌 수 있습니다.
 순서: parks.tas.gov.au 에서 차량 1대당 'Holiday Pass'(최대 2개월 유효, 페리 포함 여부 확인) 온라인 구매 → 프레이시넷(Freycinet) 국립공원 내 캠핑장은 여름(12~2월) 추첨/사전 예약제 → 크래들 마운틴(Cradle Mountain) 입구는 Discovery Parks Cradle Mountain 자사몰에서 Powered Site나 캐빈 예약 권장 → WikiCamps로 바이날롱 베이(Bay of Fires) 무료 해변 캠핑장 위치 확인 후 일찍 자리 선점
@@ -1112,7 +1112,7 @@ Q. 태즈메이니아로 본토에서 캠핑카를 페리로 실어갈 수 있�
 A. 네, 멜버른(질롱)에서 Spirit of Tasmania 페리를 타거나, 호바트·론세스턴 공항에서 직접 캠핑카를 픽업할 수 있습니다.
 
 ## 빅토리아주(그레이트 오션 로드·윌슨스 프로몬토리) Parks Victoria 예약 가이드
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/vic-parks.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/vic-parks.html
 지역: VIC(멜버른) / 유형: 국립공원·캠핑장 / 공식 예약처: parks.vic.gov.au 
 요약: 멜버른 그레이트 오션 로드(아폴로베이·포트캠벨)와 윌슨스 프로몬토리 국립공원 캠핑장은 Parks Victoria 자사몰과 로컬 카라반 파크로 나뉘어 있습니다.
 순서: 국립공원 캠핑장(Blanket Bay, Aire River 등)은 bookings.parks.vic.gov.au 에서 계정 생성 후 예약 → 12사도 근처나 아폴로베이 시내는 BIG4 Apollo Bay 등 로컬 홀리데이 파크 자사몰 이용이 샤워·전기 면에서 쾌적 → 윌슨스 프로몬토리(Tidal River) 여름 성수기는 추첨(Ballot) 또는 오픈일 경쟁이 매우 치열함 → 그레이트 오션 로드는 야생 코알라가 많은 켄넷 리버(Kennett River) 인근 홀리데이 파크가 인기
@@ -1121,7 +1121,7 @@ Q. 그레이트 오션 로드 캠핑장 1박 추천 거점은 어디인가요?
 A. 중간 지점인 아폴로베이(Apollo Bay)나 12사도 인근 포트캠벨(Port Campbell)이 동선상 가장 좋습니다.
 
 ## 서호주(퍼스·마가렛리버·칼바리·엑스머스) Park Stay WA 예약 노하우
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-parks.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-parks.html
 지역: WA(퍼스) / 유형: 국립공원·캠핑장 / 공식 예약처: exploreparks.dbca.wa.gov.au 
 요약: 서호주 로드트립의 핵심인 에스페란스(럭키베이), 마가렛리버, 닝갈루 리프(케이프 레인지) 캠핑장은 Park Stay WA 자사몰에서 180일 전 광클이 필요합니다.
 순서: exploreparks.dbca.wa.gov.au (Park Stay WA)에서 가고 싶은 국립공원 캠핑장(Lucky Bay, Osprey Bay 등) 오픈일 계산 → 서호주 시간(AWST, 한국보다 1시간 느림) 기준 180일 전 자정 오픈 시 즉시 예약 → 국립공원 입장료는 개별 결제보다 'Holiday Park Pass(5일/14일/4주권)'를 미리 사두면 무제한 입장 가능 → 서호주는 주유소·마트 간격이 수백 km에 달하므로 물 10L 이상과 여분 식량을 항상 싣고 이동
@@ -1130,7 +1130,7 @@ Q. 서호주 국립공원 패스는 캠핑비까지 포함인가요?
 A. 아니요! Holiday Park Pass는 차량 입장료만 커버하며, 캠핑장 숙박비는 Park Stay WA에서 별도 결제해야 합니다.
 
 ## 퍼스공항 Dollar 렌터카 — 7일 렌트 실사용과 보험 함정
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-perth-airport-dollar.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-perth-airport-dollar.html
 지역: WA(퍼스) / 유형: 렌터카·공항 / 공식 예약처: Dollar Car Rental 호주 공식몰 https://www.dollar.com.au/
 요약: 퍼스공항 렌터카 카운터는 T1·T2 국제선과 T3·T4 국내선이 떨어져 있습니다. 반납 시간과 보험 면책 조건을 미리 확인하지 않으면 공항에서 30분을 잃습니다.
 순서: 퍼스공항 도착 후 렌터카 표지 따라 셔틀 또는 연결 통로로 카운터 이동 (T1·T2는 Redcliffe 지점) → 여권·한국 면허증·국제면허증(영문) 제시, 보증금 카드 등록 → 면책 보험(Excess Reduction) 가입 여부를 계약서에서 확인 — 기본 보험은 자기부담금 3,000~5,500호주달러 → 반납 시 주유 잔량과 차량 사진을 찍고 영수증 수령
@@ -1139,7 +1139,7 @@ Q. 한국 면허증만으로 렌트가 되나요?
 A. 영문 표기가 없으면 국제면허증이 필요합니다. 호주는 한국 면허증+국제면허증 조합을 요구하는 경우가 많습니다.
 
 ## 퍼스 킹스파크 — 무료 전망대와 야생화 시즌
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-perth-kings-park.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-perth-kings-park.html
 지역: WA(퍼스) / 유형: 도시·먹거리 / 공식 예약처: Botanic Gardens and Parks Authority https://www.bgpa.wa.gov.au/
 요약: 킹스파크는 퍼스 CBD를 내려다보는 도심 공원입니다. 9~11월 야생화 시즌에 가장 아름답고 입장은 무료입니다.
 순서: 퍼스 CAT 무료 버스(Red/Blue)로 킹스파크 정류장 하차 → State War Memorial 전망대에서 스완강·CBD 조망 → 식물원 산책로를 따라 1시간 코스 → 일몰 시간대에 다시 올라 야경
@@ -1148,7 +1148,7 @@ Q. 킹스파크 입장료가 있나요?
 A. 무료입니다. 주차만 유료(시간당 2~3호주달러)입니다.
 
 ## 퍼스 스완강 — 무료 CAT 버스와 사우스퍼스 페리
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-perth-swan-river.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-perth-swan-river.html
 지역: WA(퍼스) / 유형: 도시·먹거리 / 공식 예약처: Transperth https://www.transperth.wa.gov.au/
 요약: 퍼스는 스완강을 사이에 두고 CBD와 사우스퍼스가 나뉩니다. CAT 버스는 무료이고 페리로 강을 건너는 코스가 짧습니다.
 순서: 퍼스역에서 Blue CAT 버스 탑승 (무료) → Barrack Street Jetty에서 사우스퍼스행 페리 승선 → 사우스퍼스 산책로에서 CBD 스카이라인 사진 → 돌아와 엘리자베스 키 야경
@@ -1157,7 +1157,7 @@ Q. 퍼스 CAT 버스는 정말 무료인가요?
 A. 네, 시내 순환 CAT 버스는 무료입니다. 노선도는 정류장에 붙어 있습니다.
 
 ## 로트네스트 익스프레스 — 노스포트 06시 출항 실사용
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-perth-rottnest-express.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-perth-rottnest-express.html
 지역: WA(퍼스) / 유형: 투어·체험·페리 / 공식 예약처: Rottnest Express https://www.rottnestexpress.com.au/
 요약: 로트네스트 페리는 프리맨틀(노스포트·B Shed)과 퍼스 Barrack Street에서 출발합니다. 노스포트 06:00 첫 배는 섬에서 가장 조용한 오전을 만들어 줍니다.
 순서: 공식 사이트에서 날짜·시간대 예약 후 QR 이메일 보관 (체크인 불필요) → 출항 20분 전 노스포트 터미널 도착 — 주차는 Wilson Parking 앱 사전 결제 → QR을 크루에게 보여주고 승선, 25분 후 섬 도착 → 귀항은 B Shed 경유편도 선택 가능
@@ -1166,7 +1166,7 @@ Q. 페리 표에 섬 입장료가 포함되나요?
 A. 로트네스트 섬 입장료(Island Admission Fee)가 포함되어 발권됩니다. 별도 결제는 없습니다.
 
 ## 로트네스트 아일랜드 익스플로러 — 쿼카코치 홉온홉오프 27달러
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-rottnest-quokka-hoho.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-rottnest-quokka-hoho.html
 지역: WA(로트네스트) / 유형: 투어·체험·페리 / 공식 예약처: Quokka Coaches (Australian Pinnacle Tours) https://www.australianpinnacletours.com.au/
 요약: 로트네스트 섬은 자전거 아니면 이 순환버스가 유일한 대중교통입니다. 08:30 첫 차를 타면 주요 해변을 하루에 다 볼 수 있습니다.
 순서: 메인 버스 정류장에서 예약 확인서를 보여주고 손목밴드 수령 (스크린샷 불가, 원본 이메일 필요) → 08:30 첫 차로 스톱 19 西端(Wadjemup) 방면 이동 → West End·Pinky Beach·Little Salmon Bay에서 하차 후 다음 차로 이동 → 마지막 차 시간을 확인하고 16시 전 메인 정류장 복귀
@@ -1175,7 +1175,7 @@ Q. 홉온홉오프 표에 페리가 포함되나요?
 A. 포함되지 않습니다. 페리와 별도로 예약해야 합니다.
 
 ## 프리맨틀 마켓 — 주말 운영 시간과 먹거리
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-fremantle-markets.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-fremantle-markets.html
 지역: WA(퍼스) / 유형: 도시·먹거리 / 공식 예약처: Fremantle Markets https://www.fremantlemarkets.com.au/
 요약: 프리맨틀 마켓은 1897년부터 이어진 시장으로 금~일요일만 엽니다. 과일·치즈·수공예품이 한 건물에 모여 있습니다.
 순서: 퍼스역에서 프리맨틀선 기차 25분, 도보 10분 → 금 09:00~20:00 / 토·일 09:00~18:00 운영 확인 → Halls A·B 구분해서 과일·델리·기념품 순서로 보기 → 근처 프리맨틀 항구와 어시장 산책
@@ -1184,7 +1184,7 @@ Q. 프리맨틀 마켓은 매일 여나요?
 A. 아니요, 금·토·일요일만 운영합니다. 공휴일은 별도 공지가 있습니다.
 
 ## 퍼스 대중교통 — SmartRider 카드와 무료 CAT
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-perth-transperth.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-perth-transperth.html
 지역: WA(퍼스) / 유형: 도시·먹거리 / 공식 예약처: Transperth https://www.transperth.wa.gov.au/
 요약: 퍼스는 기차·버스·페리가 Transperth로 통합되어 있습니다. SmartRider 카드를 쓰면 요금이 20% 할인되고 하루 상한도 적용됩니다.
 순서: 퍼스역 매표소나 편의점에서 SmartRider 카드 구매 (카드값 10호주달러) → 웹사이트에 등록해 자동충전·할인 활성화 → 탑승·하차 시 카드 태그 (하차 태그 필수) → 시내 CAT 버스는 카드 없이 무료
@@ -1193,7 +1193,7 @@ Q. 한국 카드로 대중교통을 탈 수 있나요?
 A. 컨택리스 카드 태그가 가능한 노선이 있지만 SmartRider가 가장 저렴합니다.
 
 ## 퍼스 CBD 주차 — 무료 구간과 앱 결제
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-perth-parking.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-perth-parking.html
 지역: WA(퍼스) / 유형: 렌터카·공항 / 공식 예약처: City of Perth Parking https://www.cityofperthparking.com.au/
 요약: 퍼스 시내 주차는 시간당 4~8호주달러로 비쌉니다. 주말·공휴일 무료 구역과 앱 결제를 알아두면 하루 3만 원을 아낍니다.
 순서: 주차 표지판의 요금 시간(보통 월~금 08:00~17:00) 확인 → EasyPark 앱 또는 표지판 QR로 결제 → 일요일·공휴일 무료 구역은 초록 표지 → 퍼스역 근처는 만차가 빠르니 30분 여유
@@ -1202,7 +1202,7 @@ Q. 주차 위반 딱지는 얼마인가요?
 A. 100호주달러 안팎입니다. 렌터카 회사로 청구서가 오니 시간을 꼭 확인하세요.
 
 ## 옵터스 스타디움 — 경기 관람과 스타디움 투어
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-perth-optus-stadium.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-perth-optus-stadium.html
 지역: WA(퍼스) / 유형: 투어·체험·페리 / 공식 예약처: Optus Stadium https://www.optusstadium.com.au/
 요약: 옵터스 스타디움은 호주 최대급 경기장입니다. 비경기일에 스타디움 투어로 라커룸·루프탑을 볼 수 있습니다.
 순서: 공식 사이트에서 투어 날짜·시간 예약 → 퍼스역에서 스타디움 기차선(Stadium Station) 이용 → 투어 90분 — 미디어석·라커룸·VIP 룸 → 경기일이면 입장 2시간 전 도착
@@ -1211,7 +1211,7 @@ Q. 스타디움 투어는 사전 예약이 필요한가요?
 A. 네, 공식 사이트에서 시간대별로 예약합니다. 당일 현장 판매는 제한적입니다.
 
 ## 로트네스트 자전거 대여 — 전기 vs 일반, 22km 일주
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-rottnest-bike-hire.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-rottnest-bike-hire.html
 지역: WA(로트네스트) / 유형: 투어·체험·페리 / 공식 예약처: Rottnest Island Authority 자전거 대여 https://www.ria.wa.gov.au/
 요약: 섬 일주는 22km이고 언덕이 많습니다. 일반 자전거는 하루 30호주달러, 전기자전거는 70호주달러 안팎입니다.
 순서: 페리 도착 후 메인 정류장 옆 대여소에서 자전거 선택 → 헬멧 착용 의무 — 사이즈 확인 → 남쪽 West End 방면으로 시계방향 일주 (오전에 남쪽) → 반납 시간 확인 후 15분 전 도착
@@ -1220,7 +1220,7 @@ Q. 자전거 없이 섬을 볼 수 있나요?
 A. 홉온홉오프 버스로 주요 해변은 갈 수 있습니다. 자전거가 더 자유롭습니다.
 
 ## 로트네스트 핑키비치 — 스노클 장비 없이 즐기기
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-rottnest-pinky-beach.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-rottnest-pinky-beach.html
 지역: WA(로트네스트) / 유형: 도시·먹거리 / 공식 예약처: Rottnest Island Authority https://www.ria.wa.gov.au/
 요약: 핑키비치는 섬 남동쪽의 완만한 해변으로 스노클 입문에 좋습니다. 물이 얕고 파도가 약합니다.
 순서: 홉온홉오프 스톱 12 Pinky Beach 하차 → 모래사장 왼쪽 바위 지대에서 스노클 시작 → 물 온도가 낮으니 래시가드 착용 → 바스스 정류장 옆 카페에서 쉬기
@@ -1229,7 +1229,7 @@ Q. 핑키비치에 상어가 있나요?
 A. 해변에 상어 감시 안내판이 있습니다. 안내에 따라 수영하고, 혼자 멀리 나가지 마세요.
 
 ## 로트네스트 섬 숙박 — 새벽·일몰을 혼자 갖는 법
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-rottnest-stay.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-rottnest-stay.html
 지역: WA(로트네스트) / 유형: 홀리데이 파크·캐빈 / 공식 예약처: Rottnest Island Authority / Discovery Rottnest https://www.ria.wa.gov.au/
 요약: 섬 숙박은 1박 30만 원부터로 비쌉니다. 대신 마지막 배가 떠난 뒤의 해변과 새벽 쿼카를 볼 수 있습니다.
 순서: 공식 숙소(Governor's Lodge, Discovery Rottnest) 또는 ria.wa.gov.au의 유닛 예약 → 페리+숙박 패키지 여부 확인 → 짐은 최소로 — 섬 내 차량 없음 → 다음 날 07시 해변 산책 후 첫 배로 복귀
@@ -1238,7 +1238,7 @@ Q. 섬에서 하룻밤 자면 뭘 할 수 있나요?
 A. 일몰 해변, 별 관측, 새벽 쿼카 산책이 핵심입니다. 식당은 2곳뿐이라 예약을 권합니다.
 
 ## 로트네스트 쿼카 — 만지지도 먹이지도 말아야 하는 이유
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-rottnest-rules.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-rottnest-rules.html
 지역: WA(로트네스트) / 유형: 도시·먹거리 / 공식 예약처: Rottnest Island Authority https://www.ria.wa.gov.au/
 요약: 쿼카는 사람을 무서워하지 않아 쉽게 다가갑니다. 하지만 먹이 제공·접촉은 벌금 대상이고, 쿼카에게는 치명적입니다.
 순서: 셀피는 쿼카가 스스로 다가오게 두고 1m 거리 유지 → 음식·물을 절대 주지 않기 (과자·빵 금지) → 자전거 위에서 쿼카를 피해 서행 → 섬 내 쓰레기통 뚜껑 닫기
@@ -1247,7 +1247,7 @@ Q. 쿼카를 만질 수 있나요?
 A. 금지입니다. 접촉·먹이 제공은 벌금 대상이며 동물 건강에도 해롭습니다.
 
 ## 퍼스공항에서 CBD까지 — 공항선 기차 vs 택시
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-perth-airport-transfer.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-perth-airport-transfer.html
 지역: WA(퍼스) / 유형: 렌터카·공항 / 공식 예약처: Transperth Airport Line https://www.transperth.wa.gov.au/
 요약: 퍼스공항은 2022년 공항선이 개통해 CBD까지 기차로 20분입니다. 택시보다 10배 저렴합니다.
 순서: 터미널에서 Airport Line 표지 따라 지하 역사 이동 → SmartRider 카드 또는 카드 태그로 탑승 → 퍼스역까지 20분, CBD 도보 연결 → 짐이 많으면 퍼스역에서 택시로 짧게 이동
@@ -1256,7 +1256,7 @@ Q. 공항선은 24시간 운행하나요?
 A. 아니요, 첫차 05시경·막차 24시경입니다. 심야 도착은 택시나 차량 호출을 이용하세요.
 
 ## 마가렛리버 와이너리 — 시음료와 지정운전자 규칙
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-margaret-river-wineries.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-margaret-river-wineries.html
 지역: WA(마가렛리버) / 유형: 도시·먹거리 / 공식 예약처: Margaret River Wine Association https://www.margaretriver.wine/
 요약: 마가렛리버는 호주 3대 와인 산지입니다. 시음은 유료로 바뀌었고, 운전자는 반드시 시음하지 않아야 합니다.
 순서: 방문 전 3~4곳만 정해 동선 짜기 (Caves Road 축) → 시음 시 운전자 표시를 요청하면 별도 잔을 준다 → 점심은 와이너리 레스토랑 예약 (주말 필수) → 오후 4시 이후는 음주하지 않고 숙소 복귀
@@ -1265,7 +1265,7 @@ Q. 시음이 무료인 곳도 있나요?
 A. 예전엔 무료가 많았지만 지금은 10~15호주달러가 일반적이고 구매 시 차감해주는 곳도 있습니다.
 
 ## 던스보로 — 이글베이와 스노클 포인트
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-dunsborough-beach.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-dunsborough-beach.html
 지역: WA(마가렛리버) / 유형: 도시·먹거리 / 공식 예약처: City of Busselton https://www.busselton.wa.gov.au/
 요약: 던스보로는 마가렛리버 지역의 조용한 해변 마을입니다. 이글베이는 물이 잔잔해 가족 스노클에 좋습니다.
 순서: 버셀턴에서 차로 25분, 던스보로 타운 도착 → Eagle Bay·Meelup Beach 중 하나 선택 → 오전 물때 확인 후 스노클 → 저녁은 던스보로 타운에서 피시앤칩스
@@ -1274,7 +1274,7 @@ Q. 던스보로와 마가렛리버 중 어디에 묵을까요?
 A. 해변 중심이면 던스보로, 와이너리 중심이면 마가렛리버 타운이 편합니다.
 
 ## 버셀턴 부두(jetty) — 1.8km 수상 기차와 해저관
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-busselton-jetty.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-busselton-jetty.html
 지역: WA(마가렛리버) / 유형: 투어·체험·페리 / 공식 예약처: Busselton Jetty https://www.busseltonjetty.com.au/
 요약: 남반구 최장 목조 부두 1.8km를 수상 기차로 달립니다. 끝에는 수심 8m 해저 관람관이 있습니다.
 순서: 공식 사이트에서 기차+Underwater Observatory 콤보 예약 → 부두 입구 매표소에서 승차권 교환 → 기차 45분 왕복, 해저관 20분 해설 → 부두 입구 카페에서 쉬기
@@ -1283,7 +1283,7 @@ Q. 부두를 걸어서 갈 수 있나요?
 A. 도보 입장권(4호주달러)으로 가능하지만 왕복 3.6km입니다. 기차를 권합니다.
 
 ## 마가렛리버 동굴 — 4개 동굴 중 하나만 고르기
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-margaret-river-caves.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-margaret-river-caves.html
 지역: WA(마가렛리버) / 유형: 투어·체험·페리 / 공식 예약처: Margaret River Caves https://www.margaretrivercaves.com.au/
 요약: 마가렛리버 지역에는 주얼·레이크·마무스·응기리 동굴이 있습니다. 가이드 투어와 자유 관람이 나뉩니다.
 순서: 공식 사이트에서 동굴별 투어 시간 확인 → 주얼 케이브(가이드) 또는 레이크 케이브(자유) 선택 → 동굴 내부 기온 16도 — 겉옷 준비 → 예약 시간 15분 전 도착
@@ -1292,7 +1292,7 @@ Q. 동굴 투어 예약이 필요한가요?
 A. 가이드 투어는 인원 제한이 있어 사전 예약을 권합니다. 자유 관람 동굴은 현장 구매 가능합니다.
 
 ## 케이프 리웬 등대 — 인도양과 남극해가 만나는 곳
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-cape-leeuwin.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-cape-leeuwin.html
 지역: WA(마가렛리버) / 유형: 투어·체험·페리 / 공식 예약처: Cape Leeuwin Lighthouse https://www.capelights.com.au/
 요약: 호주 본토 최남서단 등대입니다. 인도양과 남극해가 만나는 지점 표지석이 있습니다.
 순서: 마가렛리버에서 차로 45분, Augusta 방면 → 등대 투어 시간 확인 후 매표 → 등대 176계단 오르기 (가이드 동행) → 근처 해안 바위 전망대 산책
@@ -1301,7 +1301,7 @@ Q. 등대 내부에 들어갈 수 있나요?
 A. 가이드 투어로만 가능합니다. 외부와 전망대는 무료입니다.
 
 ## 얼링업 서핑 — 초보 강습과 파도 시간
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-yallingup-surf.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-yallingup-surf.html
 지역: WA(마가렛리버) / 유형: 도시·먹거리 / 공식 예약처: Surfing WA / Yallingup https://www.surfingwa.com.au/
 요약: 얼링업은 서호주 서핑 성지입니다. 초보는 오전 파도가 잔잔한 시간에 강습을 받는 것이 좋습니다.
 순서: 현지 서핑 스쿨에서 2시간 그룹 강습 예약 → 래시가드·부기보드 제공 여부 확인 → 오전 7~9시 물때에 입수 → 강습 후 근처 카페에서 온수 샤워
@@ -1310,7 +1310,7 @@ Q. 서핑을 처음 해도 되나요?
 A. 초보 강습이 잘 갖춰져 있습니다. 수영 실력이 기본이고 12세 이상이 일반적입니다.
 
 ## 마가렛리버 숙소 — 홀리데이 파크와 와이너리 스테이
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-margaret-river-stay.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-margaret-river-stay.html
 지역: WA(마가렛리버) / 유형: 홀리데이 파크·캐빈 / 공식 예약처: Summerstar / BIG4 / Discovery https://www.summerstar.com.au/
 요약: 마가렛리버 숙소는 와이너리 스테이·캐빈·캠핑장으로 나뉩니다. 성수기엔 6개월 전 마감이 흔합니다.
 순서: 여행 시기 확정 후 홀리데이 파크 공식몰에서 캐빈 조회 → 2박 이상·비수기 할인 조건 확인 → 주방·세탁 시설 여부 체크 (장기 체류 시 중요) → 예약 후 무료취소 기한 메모
@@ -1319,7 +1319,7 @@ Q. 캠핑장과 캐빈 중 어디가 좋나요?
 A. 캐빈은 화장실·주방이 있어 편하고, 캠핑장은 비용이 절반입니다. 겨울엔 캐빈을 권합니다.
 
 ## 마가렛리버 먹거리 — 브루어리·치즈·초콜릿 코스
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-margaret-river-food.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-margaret-river-food.html
 지역: WA(마가렛리버) / 유형: 도시·먹거리 / 공식 예약처: Margaret River 지역 상점 
 요약: 마가렛리버는 와인 외에 브루어리·치즈 공방·초콜릿 공장이 이어집니다. 가족 여행이면 이 코스가 더 인기입니다.
 순서: 오전 치즈 공방에서 시식 후 소량 구매 → 점심은 브루어리에서 버거·맥주 플라이트 → 오후 초콜릿 공방과 올리브 오일 농장 → 저녁은 숙소 바비큐
@@ -1328,7 +1328,7 @@ Q. 아이와 갈 만한 곳이 있나요?
 A. 치즈·초콜릿 공방과 브루어리(주스 제공)는 가족에게 적합합니다. 와이너리 시음은 아이 동반이 제한됩니다.
 
 ## 올버니 더 갭·내추럴 브리지 — 무료 절경 3곳
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-albany-gap.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-albany-gap.html
 지역: WA(올버니·덴마크) / 유형: 도시·먹거리 / 공식 예약처: City of Albany https://www.albany.wa.gov.au/
 요약: 올버니는 남해안 절경이 모인 도시입니다. The Gap·Natural Bridge·Blowholes가 차로 10분 거리에 있습니다.
 순서: 올버니 시내에서 Torndirrup 국립공원 방면으로 이동 → The Gap 전망대 → Natural Bridge → Blowholes 순서 → 바람이 강한 날은 파도가 절벽을 넘으니 안전선 준수 → 돌아와 올버니 타운에서 저녁
@@ -1337,7 +1337,7 @@ Q. 올버니 절경은 하루에 다 볼 수 있나요?
 A. 네, 차로 반나절이면 충분합니다. 앨버니 타운의 옛 시가지도 함께 보세요.
 
 ## 앨버니 포경기지 박물관 — 6~10월 고래 관찰
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-albany-whaling.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-albany-whaling.html
 지역: WA(올버니·덴마크) / 유형: 투어·체험·페리 / 공식 예약처: Discovery Bay Albany https://www.discoverybay.com.au/
 요약: 옛 포경기지를 그대로 보존한 박물관입니다. 6~10월에는 해안에서 남방고래를 볼 수 있습니다.
 순서: 공식 사이트에서 입장권 예약 (고래 시즌엔 권장) → 오디오 가이드로 포경선·작업장 동선 관람 → 전망대에서 고래 분수 찾기 → 기념품점에서 지역 역사 책자
@@ -1346,7 +1346,7 @@ Q. 고래 투어도 있나요?
 A. 앨버니 항구에서 보트 투어가 있습니다. 해안 관찰만으로도 충분히 볼 수 있습니다.
 
 ## 덴마크 그린스풀 — 바위 사이 천연 수영장
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-denmark-greens-pool.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-denmark-greens-pool.html
 지역: WA(올버니·덴마크) / 유형: 도시·먹거리 / 공식 예약처: Denmark Visitor Centre https://www.denmark.com.au/
 요약: 그린스풀은 거대한 화강암 사이로 바닷물이 들어오는 천연 수영장입니다. 파도가 잔잔한 날만 입수 가능합니다.
 순서: 덴마크 타운에서 차로 20분, 주차장 도착 → 계단으로 내려가 수심·파도 확인 → 입수 시 바위 미끄럼 주의, 신발 착용 → 엘리펀트록 전망대까지 10분 산책
@@ -1355,7 +1355,7 @@ Q. 그린스풀은 수영해도 안전한가요?
 A. 잔잔한 날은 가능하지만 파도·조류가 강할 수 있습니다. 현지 안내판과 다른 방문객을 참고하세요.
 
 ## 월폴 밸리 오브 자이언츠 — 나무 위 산책로
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-walpole-tree-top.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-walpole-tree-top.html
 지역: WA(올버니·덴마크) / 유형: 투어·체험·페리 / 공식 예약처: Valley of the Giants https://www.valleyofthegiants.com.au/
 요약: 거대한 팅글 나무 위를 걷는 산책로입니다. 지상 40m 높이에서 숲을 내려다봅니다.
 순서: 덴마크에서 차로 40분, 월폴 도착 → 트리톱워크 입장권 구매 후 600m 코스 → 나무 위 흔들림이 있으니 손잡이 사용 → 지상 산책로(무료)와 고대 나무 관람
@@ -1364,7 +1364,7 @@ Q. 트리톱워크와 지상 산책로 중 뭘 골라야 하나요?
 A. 높이를 원하면 트리톱워크, 무료로 즐기려면 지상 산책로입니다.
 
 ## 펨버튼 트램 — 목재 수송선로와 카리 나무 숲
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-pemberton-tram.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-pemberton-tram.html
 지역: WA(올버니·덴마크) / 유형: 투어·체험·페리 / 공식 예약처: Pemberton Tramway Company https://www.pembertontramway.com.au/
 요약: 옛 목재 수송 철로를 달리는 트램입니다. 카리 나무 숲과 다리를 지나갑니다.
 순서: 펨버튼 타운 매표소에서 출발 시간 확인 → 왕복 코스 승차 후 숲 구간 창가 자리 → 중간 정류장에서 숲 산책 (선택) → 귀환 후 타운 카페
@@ -1373,7 +1373,7 @@ Q. 트램은 미리 예약해야 하나요?
 A. 성수기엔 예약을 권합니다. 비수기는 현장 구매도 가능합니다.
 
 ## 올버니 숙소 — 남해안 로드트립 중간 기착지
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-albany-stay.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-albany-stay.html
 지역: WA(올버니·덴마크) / 유형: 홀리데이 파크·캐빈 / 공식 예약처: BIG4 / Summerstar Albany https://www.big4.com.au/
 요약: 올버니는 퍼스와 에스페란스 사이 중간 기착지로 숙박 수요가 몰립니다. 홀리데이 파크 캐빈이 실속입니다.
 순서: BIG4·Summerstar 공식몰에서 올버니 지점 캐빈 조회 → 주방·세탁기 포함 여부 확인 → 체크인 시간(보통 14시) 전 도착하면 짐 보관 요청 → 다음 날 에스페란스 방면 출발
@@ -1382,7 +1382,7 @@ Q. 올버니에 호텔도 있나요?
 A. 시내에 모텔·호텔이 있지만 캐빈이 가족·장기 체류에 유리합니다.
 
 ## 덴마크 와이너리 — 마가렛리버보다 조용한 시음
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-denmark-wine.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-denmark-wine.html
 지역: WA(올버니·덴마크) / 유형: 도시·먹거리 / 공식 예약처: Denmark Wine Region https://www.denmark.com.au/
 요약: 덴마크는 남해안의 작은 와인 산지입니다. 규모는 작지만 시음실이 조용하고 가격이 합리적입니다.
 순서: 덴마크 타운 주변 와이너리 2곳 선정 → 시음 시간(보통 10~16시) 확인 → 운전자는 시음하지 않기 → 점심은 와이너리 레스토랑 또는 타운 베이커리
@@ -1391,7 +1391,7 @@ Q. 덴마크 와이너리는 예약이 필요한가요?
 A. 대부분 필요 없지만 소규모 농가는 예약을 권합니다.
 
 ## 에스페란스 베이 홀리데이 파크 — 스튜디오 캐빈 실사용
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-esperance-bay-park.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-esperance-bay-park.html
 지역: WA(에스페란스) / 유형: 홀리데이 파크·캐빈 / 공식 예약처: Summerstar Tourist Parks (Esperance Bay Holiday Park) https://www.summerstar.com.au/
 요약: 에스페란스 시내 중심, 162 Dempster Street에 있는 홀리데이 파크입니다. 스튜디오 캐빈은 2인 기준 주방·욕실이 갖춰져 있고 시내와 해변에 가깝습니다.
 순서: summerstar.com.au에서 에스페란스 베이 지점 선택, 캐빈 타입·날짜 조회 → 예약 시 도착 예정 시간을 입력 (늦으면 프런트 운영시간 확인) → 체크인 14시 이후, 체크아웃 10시 — 리셉션 운영 08:30~18:00 → 차량 번호를 예약에 등록하고 주차장 위치 확인
@@ -1400,7 +1400,7 @@ Q. 캐빈에 주방이 있나요?
 A. 스튜디오 캐빈은 간단한 조리 시설과 냉장고가 있습니다. 취사도구는 프런트에 요청하면 받을 수 있습니다.
 
 ## 럭키베이 — 캥거루 해변 캠핑 예약 180일 전쟁
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-esperance-lucky-bay.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-esperance-lucky-bay.html
 지역: WA(에스페란스) / 유형: 국립공원·캠핑장 / 공식 예약처: Park Stay WA (Cape Le Grand National Park) https://exploreparks.dbca.wa.gov.au/
 요약: 럭키베이는 백사장에 캥거루가 있는 것으로 유명한 캠핑장입니다. 자리는 Park Stay WA에서 방문일 180일 전에 열립니다.
 순서: exploreparks.dbca.wa.gov.au에서 Lucky Bay 캠프사이트 오픈일 계산 → 서호주 시간 자정(한국 01시) 오픈 시 즉시 예약 → 차량 1대·텐트 1동 기준으로 예약, 추가 인원 입력 → 도착 시 국립공원 입장료 별도 결제
@@ -1409,7 +1409,7 @@ Q. 럭키베이에 샤워 시설이 있나요?
 A. 간이 화장실과 야외 샤워만 있습니다. 온수는 없으니 시내 숙소에서 씻는 편이 좋습니다.
 
 ## 케이프 르 그랑 — 르 그랑 해변과 프렌치맨 피크
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-esperance-le-grand.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-esperance-le-grand.html
 지역: WA(에스페란스) / 유형: 국립공원·캠핑장 / 공식 예약처: Cape Le Grand National Park https://exploreparks.dbca.wa.gov.au/
 요약: 케이프 르 그랑 국립공원은 에스페란스 최고의 해변들을 품고 있습니다. 르 그랑 해변은 흰 모래와 바위가 절경입니다.
 순서: 에스페란스에서 차로 1시간, 국립공원 입구에서 입장권 구매 → 르 그랑 해변 주차 후 바위 왼쪽 스노클 → 프렌치맨 피크 정상 30분 등반 (전망) → 헬파이어 베이에서 일몰
@@ -1418,7 +1418,7 @@ Q. 국립공원 입장료는 며칠 유효한가요?
 A. 차량 기준 1일권이 기본이고, Holiday Park Pass(2주권)가 별도로 있습니다.
 
 ## 에스페란스 핑크레이크 — 물색이 진한 시기와 전망
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-esperance-pink-lake.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-esperance-pink-lake.html
 지역: WA(에스페란스) / 유형: 도시·먹거리 / 공식 예약처: Lake Hillier / Pink Lake Esperance 
 요약: 에스페란스 근처에는 분홍빛 호수가 여러 곳 있습니다. 물색은 염도와 조류에 따라 계절마다 다릅니다.
 순서: 에스페란스에서 차로 10분, Pink Lake 전망대 도착 → 오전 햇빛이 강할 때 색이 가장 진함 → 호수에 들어가지 않기 (염도 높음) → 이어서 Great Ocean Drive 40km 드라이브
@@ -1427,7 +1427,7 @@ Q. 핑크레이크는 항상 분홍색인가요?
 A. 아니요. 계절·염도에 따라 다르고, 진한 분홍을 보려면 건조한 시기가 좋습니다.
 
 ## 레이븐스소프 그린헤이븐 관광파크 — 이메일 직예약 실사용
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-ravensthorpe-greenhaven.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-ravensthorpe-greenhaven.html
 지역: WA(에스페란스) / 유형: 홀리데이 파크·캐빈 / 공식 예약처: Green Haven Tourist Park https://www.greenhaventouristpark.com.au/
 요약: 퍼스와 에스페란스 사이 레이븐스소프의 관광파크입니다. 공식 홈페이지 문의 폼으로 예약하면 중개 수수료가 없고 답장이 빠릅니다.
 순서: greenhaventouristpark.com.au 문의 폼에 날짜·인원·객실 타입 기재 → 회신 메일로 요금 확인 후 카드 정보 전달 (도착일에 결제) → 도착 후 컨택트리스 등록 — 잠금장치 비밀번호를 메일로 받음 → 체크아웃 10시, 열쇠는 지정된 곳에 반납
@@ -1436,7 +1436,7 @@ Q. 예약금을 미리 내야 하나요?
 A. 객실 보증은 카드 정보로 하고 결제는 도착일에 이뤄집니다. 72시간 전 취소 규정이 적용됩니다.
 
 ## 에스페란스 주유·장보기 — 다음 도시까지 400km 대비
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-esperance-fuel-food.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-esperance-fuel-food.html
 지역: WA(에스페란스) / 유형: 도시·먹거리 / 공식 예약처: FuelWatch WA https://www.fuelwatch.wa.gov.au/
 요약: 에스페란스에서 퍼스까지 700km, 노스만 방면은 400km 무인 구간입니다. 출발 전 주유와 식수를 반드시 채우세요.
 순서: 에스페란스 시내 주유소에서 만땅 (FuelWatch로 최저가 확인) → 물 10L·간식·응급키트 구비 → Coles/Woolworths에서 3일치 식량 구매 → 다음 주유소 위치를 미리 지도에 표시
@@ -1445,7 +1445,7 @@ Q. 에스페란스에 대형 마트가 있나요?
 A. Coles와 Woolworths가 있습니다. 일요일 영업시간이 짧으니 확인하세요.
 
 ## 칼바리 스카이워크 — 협곡 위 100m 전망대 무료 코스
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-kalbarri-skywalk.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-kalbarri-skywalk.html
 지역: WA(칼바리·제럴턴) / 유형: 도시·먹거리 / 공식 예약처: Kalbarri Skywalk (Parks and Wildlife WA) https://exploreparks.dbca.wa.gov.au/
 요약: 칼바리 협곡 위로 뻗은 전망대 두 개가 있습니다. 입장은 무료이고 일몰 시간대가 가장 아름답습니다.
 순서: 칼바리 타운에서 차로 20분, Murchison Gorge 주차장 → 스카이워크 두 플랫폼 모두 걸어보기 → 일몰 30분 전 도착해 협곡 색 변화 관찰 → 해질 무렵 캥거루·에뮤 출현 주의
@@ -1454,7 +1454,7 @@ Q. 스카이워크에 입장료가 있나요?
 A. 전망대 자체는 무료이고, 칼바리 국립공원 차량 입장료만 있습니다.
 
 ## 칼바리 네이처스 윈도우 — 절벽 바위 창과 해안 절경
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-kalbarri-natures-window.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-kalbarri-natures-window.html
 지역: WA(칼바리·제럴턴) / 유형: 도시·먹거리 / 공식 예약처: Kalbarri National Park https://exploreparks.dbca.wa.gov.au/
 요약: 파도가 바위를 뚫어 만든 자연 창입니다. 칼바리 해안 절벽 구간의 대표 포토스팟입니다.
 순서: 칼바리 타운에서 해안 도로로 20분 → Natural Bridge와 Nature's Window 주차장 구분 확인 → 돌길이 미끄러우니 운동화 착용 → 일몰 시간대 촬영
@@ -1463,7 +1463,7 @@ Q. 네이처스 윈도우와 스카이워크 거리?
 A. 차로 40분 거리입니다. 같은 날 오전·오후로 나눠 보세요.
 
 ## 아브롤호스 제도 — 경비행기+보트 당일 투어
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-geraldton-abrolhos.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-geraldton-abrolhos.html
 지역: WA(칼바리·제럴턴) / 유형: 투어·체험·페리 / 공식 예약처: Abrolhos Islands Tours https://www.abrolhosis.com.au/
 요약: 제럴턴 앞바다의 산호 제도입니다. 경비행기로 이동해 스노클·낚시를 하는 당일 투어가 있습니다.
 순서: 제럴턴 관광안내소에서 투어 가능일 확인 (주 2~3회) → 예약 시 체중·수하물 제한 확인 (경비행기) → 아침 출발, 오후 복귀 — 멀미약 준비 → 스노클·선크림 지참
@@ -1472,7 +1472,7 @@ Q. 아브롤호스는 당일치기로 가능한가요?
 A. 가능하지만 날씨 영향을 크게 받습니다. 1박 투어도 있습니다.
 
 ## 주리엔베이 — 퍼스에서 2시간, 형제바다 스노클
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-jurien-bay.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-jurien-bay.html
 지역: WA(칼바리·제럴턴) / 유형: 도시·먹거리 / 공식 예약처: Jurien Bay Tourist Park https://www.jurienbaytouristpark.com.au/
 요약: 주리엔베이는 퍼스 북쪽 220km의 작은 해변 마을입니다. 바다사자 투어와 스노클로 유명합니다.
 순서: 퍼스에서 Indian Ocean Drive로 2시간 30분 → 주리엔베이 타운에서 바다사자 투어 예약 → 오전 투어 후 해변 산책 → 피너클스까지 1시간 더 북상
@@ -1481,7 +1481,7 @@ Q. 주리엔베이에서 바다사자를 볼 수 있나요?
 A. 보트 투어로 바다사자 군락을 볼 수 있습니다. 해변에서는 가끔 헤엄치는 개체를 봅니다.
 
 ## 제럴턴 — HMAS 시드니 기념관과 해안 전망
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-geraldton-hmas.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-geraldton-hmas.html
 지역: WA(칼바리·제럴턴) / 유형: 투어·체험·페리 / 공식 예약처: HMAS Sydney II Memorial https://www.geraldtontourism.com.au/
 요약: 제럴턴은 서호주 중서부의 거점 도시입니다. HMAS 시드니 기념관에서 인도양 일몰을 볼 수 있습니다.
 순서: 제럴턴 시내에서 기념관 주차장으로 이동 → 돔 전망대와 이름 새겨진 벽 관람 → 일몰 시간대 인도양 조망 → 시내 카페에서 저녁
@@ -1490,7 +1490,7 @@ Q. 제럴턴에서 아브롤호스까지 얼마나 걸리나요?
 A. 보트로 1시간 30분, 경비행기로 30분입니다.
 
 ## 몽키미아 돌고래 먹이주기 — 시간대와 입장
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-monkey-mia.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-monkey-mia.html
 지역: WA(샤크베이·카나번) / 유형: 투어·체험·페리 / 공식 예약처: Monkey Mia Dolphin Resort / Parks and Wildlife https://www.sharkbay.org/
 요약: 몽키미아는 야생 돌고래가 해변까지 오는 곳입니다. 먹이주기는 하루 1~2회, 공식 진행 요원이 통제합니다.
 순서: 입구에서 국립공원 입장료 결제 후 해변으로 → 오전 7:45경 진행 공지 확인, 지정 구역 대기 → 발목까지만 입수 — 무릎 이상 들어가면 퇴장 → 리조트 카페에서 아침
@@ -1499,7 +1499,7 @@ Q. 돌고래에게 직접 먹이를 줄 수 있나요?
 A. 선발된 소수만 가능하며 진행 요원의 안내에 따라야 합니다. 대부분은 관찰만 합니다.
 
 ## 샤크베이 — 세계유산 스트로마톨라이트와 이글 블러프
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-shark-bay-ocean-park.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-shark-bay-ocean-park.html
 지역: WA(샤크베이·카나번) / 유형: 국립공원·캠핑장 / 공식 예약처: Shark Bay World Heritage https://www.sharkbay.org/
 요약: 샤크베이는 지구에서 가장 오래된 생명체 스트로마톨라이트가 사는 세계유산 지역입니다.
 순서: 하멜린풀에서 스트로마톨라이트 관찰 (보드워크) → 이글 블러프 전망대에서 만 전경 → 셸비치(조개껍데기 해변) 산책 → 몽키미아까지 차로 40분
@@ -1508,7 +1508,7 @@ Q. 셸비치는 정말 조개껍데기인가요?
 A. 네, 수미터 두께의 조개껍데기층으로 이루어진 해변입니다. 조개 반출은 금지입니다.
 
 ## 카나번 — 우주추적국 박물관과 바나나 농장
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-carnarvon-space.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-carnarvon-space.html
 지역: WA(샤크베이·카나번) / 유형: 투어·체험·페리 / 공식 예약처: Carnarvon Space and Technology Museum https://www.carnarvonmuseum.org.au/
 요약: 카나번은 아폴로 시대 우주 추적 기지가 있던 도시입니다. 박물관에서 당시 장비와 통신 체험을 할 수 있습니다.
 순서: 카나번 시내에서 박물관 방문 (10~16시) → 추적 안테나와 통제실 전시 관람 → 근처 바나나·망고 농장 직판장 들르기 → 해안 선착장 산책
@@ -1517,7 +1517,7 @@ Q. 카나번은 로드트립 중 하루 묵을 만한가요?
 A. 주유·장보기·숙박이 모두 가능한 중간 기착지로 적합합니다.
 
 ## 코랄베이 — 해변에서 바로 닿는 닝갈루 리프
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-coral-bay-ningaloo.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-coral-bay-ningaloo.html
 지역: WA(샤크베이·카나번) / 유형: 투어·체험·페리 / 공식 예약처: Coral Bay Visitor Centre https://www.coralbay.org/
 요약: 코랄베이는 해변에서 수영만 해도 산호와 물고기를 볼 수 있는 곳입니다. 닝갈루 리프의 남쪽 입구입니다.
 순서: 빌리즈 비치 주차장에서 스노클 준비 → 물때 확인 후 리프 안쪽에서 스노클 → 드리프트 스노클 투어 예약 (보트) → 일몰은 마우스 폴 비치
@@ -1526,7 +1526,7 @@ Q. 코랄베이에서 고래상어를 볼 수 있나요?
 A. 3~7월 시즌에 투어가 운영됩니다. 예약은 2~3일 전에도 마감됩니다.
 
 ## 닝갈루 리프 — 해변별 입장료와 오이스터 스택
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-exmouth-ningaloo.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-exmouth-ningaloo.html
 지역: WA(엑스머스·닝갈루) / 유형: 국립공원·캠핑장 / 공식 예약처: Ningaloo Marine Park (Parks and Wildlife) https://exploreparks.dbca.wa.gov.au/
 요약: 닝갈루는 호주 최대 산호초입니다. 엑스머스 북쪽 해변마다 입구가 있고 차량 입장권으로 모두 이용합니다.
 순서: 엑스머스 방문자센터에서 해변 지도 수령 → Turquoise Bay·Oyster Stacks 입장권 결제 → 물때표 확인 후 스노클 (오이스터 스택은 만조만) → 일몰은 Lighthouse Bay
@@ -1535,7 +1535,7 @@ Q. 닝갈루 리프 입장료는 어떻게 내나요?
 A. 해변 입구 봉투에 현금을 넣거나 온라인으로 결제합니다. 차량 기준입니다.
 
 ## 닝갈루 고래상어 투어 — 3~7월 시즌과 예약
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-exmouth-whale-shark.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-exmouth-whale-shark.html
 지역: WA(엑스머스·닝갈루) / 유형: 투어·체험·페리 / 공식 예약처: Ningaloo Whale Shark Tours https://www.visitningaloo.com.au/
 요약: 닝갈루는 고래상어를 만날 확률이 세계에서 가장 높은 곳입니다. 3~7월 시즌에 보트 투어가 운영됩니다.
 순서: 엑스머스에서 투어사 3곳 비교 후 예약 (스노클 포함 여부) → 출발 전날 장비 사이즈 확정 → 오전 출발, 보트 1시간 후 스노클 2~3회 → 사진·영상 패키지 포함 여부 확인
@@ -1544,7 +1544,7 @@ Q. 고래상어를 못 보면 환불되나요?
 A. 투어사마다 다릅니다. 재승선 무료 또는 부분 환불 조건을 예약 전 확인하세요.
 
 ## 케이프 레인지 국립공원 — 야디 크리크 협곡
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-cape-range.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-cape-range.html
 지역: WA(엑스머스·닝갈루) / 유형: 국립공원·캠핑장 / 공식 예약처: Cape Range National Park https://exploreparks.dbca.wa.gov.au/
 요약: 케이프 레인지는 닝갈루 리프와 맞닿은 협곡 국립공원입니다. 붉은 절벽과 에메랄드 바다가 대비됩니다.
 순서: 엑스머스에서 차로 40분, 입구에서 입장권 구매 → Yardie Creek 협곡 산책 (왕복 1시간) → Sandy Bay·Osprey Bay 해변 스노클 → 석양에 케이프 레인지 도로 드라이브
@@ -1553,7 +1553,7 @@ Q. 케이프 레인지에서 캠핑할 수 있나요?
 A. Osprey Bay 등 지정 캠프장에서 가능하며 Park Stay WA 예약이 필요합니다.
 
 ## 엑스머스 숙소 — 고래상어 시즌 6개월 전 예약
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-exmouth-stay.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-exmouth-stay.html
 지역: WA(엑스머스·닝갈루) / 유형: 홀리데이 파크·캐빈 / 공식 예약처: RAC Exmouth Cape Holiday Park / Ningaloo Lighthouse https://www.rac.com.au/
 요약: 엑스머스는 고래상어 시즌(3~7월)에 숙소가 완전히 매진됩니다. 캐빈·캠프장 모두 일찍 예약해야 합니다.
 순서: 여행 날짜 확정 후 RAC·Ningaloo Lighthouse 공식몰 조회 → 캐빈은 6개월, 캠프장은 3개월 전 예약 → 주방·에어컨 여부 확인 (여름 40도) → 투어 픽업 지점과의 거리 확인
@@ -1562,7 +1562,7 @@ Q. 엑스머스에 대형 마트가 있나요?
 A. IGA가 있고 가격은 비쌉니다. 카나번에서 장을 보고 오는 편이 저렴합니다.
 
 ## 카리지니 — 협곡 4곳과 수영 지점
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-karijini-gorges.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-karijini-gorges.html
 지역: WA(카리지니) / 유형: 국립공원·캠핑장 / 공식 예약처: Karijini National Park https://exploreparks.dbca.wa.gov.au/
 요약: 카리지니는 25억 년 된 암석이 깎여 만들어진 협곡 국립공원입니다. 협곡마다 수영 지점이 있습니다.
 순서: 토머스 프라이스 방문자센터에서 지도와 물 상황 확인 → Dales Gorge(포티스큐 폭포·서큘러 풀) 산책 → Hamersley Gorge·Joffre Gorge는 차로 이동 → 일몰은 옥스서 전망대
@@ -1571,7 +1571,7 @@ Q. 카리지니는 4WD가 필요한가요?
 A. 주요 협곡은 일반 승용차로 접근 가능하지만 비포장 구간이 있습니다. 렌터카 보험 조건을 확인하세요.
 
 ## 카리지니 캠프장 — 사바나 캠프와 예약
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-karijini-camp.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-karijini-camp.html
 지역: WA(카리지니) / 유형: 국립공원·캠핑장 / 공식 예약처: Karijini Eco Retreat / Dales Campground https://exploreparks.dbca.wa.gov.au/
 요약: 카리지니 숙박은 국립공원 캠프장과 에코 리트리트로 나뉩니다. 캠프장은 저렴하지만 시설이 기본입니다.
 순서: Park Stay WA에서 Dales Campground 예약 (성수기 필수) → 에코 리트리트는 공식 사이트에서 사파리 텐트 예약 → 물·식량은 토머스 프라이스에서 보충 → 밤 기온이 크게 떨어지니 침낭 준비
@@ -1580,7 +1580,7 @@ Q. 카리지니에 샤워가 있나요?
 A. Dales 캠프장은 간이 샤워가 있고 온수는 제한적입니다. 에코 리트리트는 온수 샤워가 됩니다.
 
 ## 필바라 광산 투어 — 토머스 프라이스 채굴 현장
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-pilbara-tom-price.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-pilbara-tom-price.html
 지역: WA(카리지니) / 유형: 투어·체험·페리 / 공식 예약처: Rio Tinto Pilbara Mine Tours https://www.riotinto.com/
 요약: 필바라는 호주 철광석 산업의 중심입니다. 토머스 프라이스에서 광산 투어가 운영됩니다.
 순서: 방문자센터에서 투어 일정 확인 후 예약 → 긴 바지·닫힌 신발 착용 (안전 규정) → 버스로 채굴 현장·적재장 견학 → 더스터/모자 지참
@@ -1589,7 +1589,7 @@ Q. 광산 투어에 카메라를 가져갈 수 있나요?
 A. 가능하지만 일부 구역 촬영이 제한됩니다. 가이드 안내를 따르세요.
 
 ## 브룸 케이블 비치 — 낙타 투어와 일몰
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-broome-cable-beach.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-broome-cable-beach.html
 지역: WA(브룸) / 유형: 도시·먹거리 / 공식 예약처: Cable Beach https://www.broome.com.au/
 요약: 브룸 케이블 비치는 22km 백사장으로 유명합니다. 일몰 낙타 투어가 대표 체험입니다.
 순서: 일몰 1시간 전 해변 도착, 주차장 확인 → 낙타 투어 예약 시간 30분 전 집결 → 낙타 탑승 후 해변 일몰 관람 → 투어 후 해변 산책
@@ -1598,7 +1598,7 @@ Q. 케이블비치에서 수영해도 되나요?
 A. 해파리(11~4월)와 조류 주의 안내가 있습니다. 안내판과 해수욕 안전 표지를 확인하세요.
 
 ## 브룸 Summerstar — 진주 산지의 홀리데이 파크
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-broome-summerstar.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-broome-summerstar.html
 지역: WA(브룸) / 유형: 홀리데이 파크·캐빈 / 공식 예약처: Summerstar Broome Vacation Village https://www.summerstar.com.au/
 요약: 브룸의 대표 홀리데이 파크입니다. 건기 시즌엔 캐빈·캠프장 모두 몇 달 전 마감됩니다.
 순서: summerstar.com.au에서 브룸 지점 날짜 조회 → 캐빈·캠프사이트·파워 사이트 구분 확인 → 공항 픽업 서비스 여부 문의 → 체크인 시 지역 투어 안내 받기
@@ -1607,7 +1607,7 @@ Q. 브룸은 어느 계절이 좋나요?
 A. 5~9월 건기가 최적입니다. 우기는 강수와 더위로 야외 활동이 어렵습니다.
 
 ## 호리즌탈 폴스 — 수평 폭포와 경비행기 투어
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-broome-horizontal-falls.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-broome-horizontal-falls.html
 지역: WA(브룸) / 유형: 투어·체험·페리 / 공식 예약처: Horizontal Falls Adventures https://www.horizontalfallsadventures.com.au/
 요약: 호리즌탈 폴스는 조수 차이로 물이 수평으로 쏟아지는 곳입니다. 경비행기와 보트를 조합해야 볼 수 있습니다.
 순서: 투어 예약 시 조수 시간(최대 유량) 확인 → 브룸 공항에서 경비행기로 탈라베이 이동 → 보트로 폭포 통과 (안전 규정 준수) → 점심 포함 여부 확인
@@ -1616,7 +1616,7 @@ Q. 호리즌탈 폴스는 헬기로도 갈 수 있나요?
 A. 헬기+보트 투어도 있습니다. 가격과 소요 시간이 다릅니다.
 
 ## 윌리 크릭 진주 농장 — 진주 양식 투어
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-broome-pearls.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-broome-pearls.html
 지역: WA(브룸) / 유형: 투어·체험·페리 / 공식 예약처: Willie Creek Pearls https://www.williecreekpearls.com.au/
 요약: 브룸은 세계적 진주 산지입니다. 윌리 크릭 농장 투어에서 양식 과정과 진주 채취를 볼 수 있습니다.
 순서: 시내 윌리 크릭 매장에서 투어 예약 (셔틀 포함) → 농장 도착 후 보트로 양식장 이동 → 진주 채취 시연과 등급 설명 → 시내 쇼룸에서 가격 비교 후 구매
@@ -1625,7 +1625,7 @@ Q. 진주 투어에 아이도 갈 수 있나요?
 A. 가능하지만 보트 이동이 있어 유아는 제한될 수 있습니다.
 
 ## 웨이브록 — 파도 모양 바위와 히든 밸리
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-wave-rock.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-wave-rock.html
 지역: WA(퍼스 남부) / 유형: 도시·먹거리 / 공식 예약처: Wave Rock https://www.waverock.com.au/
 요약: 높이 15m의 파도 모양 화강암입니다. 원주민 문화 유적 히든 밸리와 함께 보는 코스입니다.
 순서: 퍼스에서 차로 3시간 30분, 하이든 타운 경유 → 입장권 구매 후 바위 산책로 (1시간) → 히든 밸리 원주민 유적지 관람 → 근처 솔트레이크 전망
@@ -1634,7 +1634,7 @@ Q. 웨이브록에서 하룻밤 묵을 만한 곳이 있나요?
 A. 하이든 타운에 모텔·캐러밴 파크가 있습니다.
 
 ## 피너클스 — 석회암 기둥 사막과 별 관측
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-pinnacles.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-pinnacles.html
 지역: WA(퍼스 남부) / 유형: 국립공원·캠핑장 / 공식 예약처: Nambung National Park https://exploreparks.dbca.wa.gov.au/
 요약: 모래사막에 수천 개의 석회암 기둥이 솟은 곳입니다. 낮보다 일몰과 별 관측이 압도적입니다.
 순서: 퍼스에서 차로 2시간, 세르반테스 타운 경유 → 입구에서 차량 입장권 결제, 4km 드라이브 코스 → 일몰 30분 전 도착해 서쪽 전망 → 해진 후 별 관측 (달 없는 날)
@@ -1643,7 +1643,7 @@ Q. 피너클스 야간 관람이 가능한가요?
 A. 공원은 24시간 개방이지만 야간엔 조명이 없습니다. 손전등을 챙기세요.
 
 ## 스완밸리 — 퍼스에서 30분, 반나절 와이너리
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-swan-valley.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-swan-valley.html
 지역: WA(퍼스 남부) / 유형: 도시·먹거리 / 공식 예약처: Swan Valley Visitor Centre https://www.swanvalley.com.au/
 요약: 퍼스 근교 와인·맥주·초콜릿 산지입니다. 차 없이 투어로도 반나절에 돌 수 있습니다.
 순서: 퍼스에서 차 또는 투어버스로 30분 → 와이너리 2곳 + 브루어리 1곳 동선 → 점심은 와이너리 레스토랑 예약 → 오후엔 초콜릿·치즈 공방
@@ -1652,7 +1652,7 @@ Q. 스완밸리는 대중교통으로 갈 수 있나요?
 A. 기차로 길퍼드까지 간 뒤 택시를 이용하거나, 투어 상품을 쓰는 편이 편합니다.
 
 ## 호주 아웃백 주유 — 로드하우스 가격과 연료 고르기
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/au-fuel-roadhouse.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/au-fuel-roadhouse.html
 지역: 전국 공통 / 유형: 렌터카·공항 / 공식 예약처: FuelWatch (WA) / FuelCheck (NSW) https://www.fuelwatch.wa.gov.au/
 요약: 호주 아웃백은 주유소 간격이 200~400km입니다. 로드하우스는 리터당 2호주달러를 넘기도 합니다.
 순서: 출발 전 FuelWatch·FuelCheck 앱으로 최저가 주유소 확인 → 디젤·무연(Unleaded 91/95/98) 구분 확인 → 아웃백 구간은 연료 1/2 이하로 내려가기 전 주유 → 영수증 보관 (렌터카 정산용)
@@ -1661,7 +1661,7 @@ Q. 렌터카에 어떤 연료를 넣어야 하나요?
 A. 연료캡 스티커의 표기(Unleaded/Diesel)를 확인하세요. 잘못 넣으면 보험 적용이 안 됩니다.
 
 ## 호주 렌터카 보험 — 자기부담금 0원 만드는 조합
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/au-rental-insurance.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/au-rental-insurance.html
 지역: 전국 공통 / 유형: 렌터카·공항 / 공식 예약처: 렌터카 브랜드 공식몰 / 외부 면책보험 
 요약: 호주 렌터카 기본 보험은 자기부담금이 3,000~5,500호주달러입니다. 카운터에서 파는 면책 축소는 비싸고, 외부 보험이 저렴합니다.
 순서: 예약 시 기본 자기부담금(Excess) 금액 확인 → 외부 면책보험 가입 후 증서 출력 → 픽업 시 카운터의 추가 보험 권유는 거절 → 차량 인수 전 흠집 사진·영상 촬영
@@ -1670,7 +1670,7 @@ Q. 카운터 보험을 안 들으면 차를 못 받나요?
 A. 아니요, 거절할 수 있습니다. 다만 보증금이 더 크게 잡힐 수 있습니다.
 
 ## 호주 해변 4WD — 타이어 공기압과 주행 허가
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/au-4wd-beach.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/au-4wd-beach.html
 지역: 전국 공통 / 유형: 렌터카·공항 / 공식 예약처: 주별 국립공원청 (beach driving permit) 
 요약: 호주 해변은 4WD로 달릴 수 있는 곳이 많지만 허가와 타이어 공기압 감압이 필요합니다.
 순서: 해당 주 국립공원 사이트에서 차량 허가 구매 → 해변 입구에서 타이어 공기압 15~18psi로 감압 → 물때(간조) 확인 후 입장 — 만조엔 통행 불가 → 주행 후 공기압 복원, 염분 세척
@@ -1679,7 +1679,7 @@ Q. 일반 SUV로 해변을 달릴 수 있나요?
 A. 차량 허가와 보험이 있어도 차종에 따라 위험합니다. 4WD 전용 차량을 권합니다.
 
 ## 호주 해변 안전 — 깃발 사이에서만 수영해야 하는 이유
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/au-water-safety.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/au-water-safety.html
 지역: 전국 공통 / 유형: 도시·먹거리 / 공식 예약처: Surf Life Saving Australia https://sls.com.au/
 요약: 호주 해변 사고는 대부분 안전 깃발 밖에서 발생합니다. 빨강·노랑 깃발 사이에서만 수영하세요.
 순서: 해변 입구 안내판에서 조류·해파리 경보 확인 → 빨강·노랑 깃발 사이에서만 입수 → 이안류 발생 시 옆으로 헤엄쳐 빠져나오기 → 북부(QLD·NT)는 11~5월 해파리 시즌 — 스팅어 슈트 착용
@@ -1688,7 +1688,7 @@ Q. 해파리가 위험한가요?
 A. 호주 북부는 상자해파리가 있어 시즌엔 스팅어 슈트 없이 입수하지 마세요.
 
 ## 호주 eSIM — 아웃백 신호와 데이터 용량
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/au-sim-esim.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/au-sim-esim.html
 지역: 전국 공통 / 유형: 도시·먹거리 / 공식 예약처: Telstra / Optus / Vodafone 
 요약: 호주는 도시 밖에서 통신이 끊깁니다. 아웃백 로드트립이면 Telstra 망을 쓰는 eSIM이 안전합니다.
 순서: 출발 전 eSIM 구매 (Telstra 망 여부 확인) → 설치 후 데이터 로밍 ON → 오프라인 지도(구글·오프라인맵) 미리 다운로드 → 위성 SOS 기능 있는 폰이면 설정 확인
@@ -1697,7 +1697,7 @@ Q. 호주 eSIM으로 한국 번호를 쓸 수 있나요?
 A. 듀얼심이면 가능합니다. 통화는 로밍 요금이 붙으니 메신저를 쓰세요.
 
 ## 호주 펍 음식 — 카운터 주문과 팁 문화
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/au-pub-food.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/au-pub-food.html
 지역: 전국 공통 / 유형: 도시·먹거리 / 공식 예약처: 호주 펍 일반 
 요약: 호주 펍은 카운터에서 주문하고 번호표를 받습니다. 팁은 선택이고 보통 주지 않습니다.
 순서: 입구에서 자리 잡고 테이블 번호 확인 → 카운터에서 음식·음료 주문 (테이블 번호 입력) → 음료는 즉시 받아 오고 음식은 서빙 → 계산은 카운터 또는 테이블 QR
@@ -1706,7 +1706,7 @@ Q. 호주에서 팁을 줘야 하나요?
 A. 일반적으로 주지 않습니다. 고급 레스토랑에서 10% 정도가 선택 사항입니다.
 
 ## 호주 입국 검역 — 라면·한과도 신고 대상
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/au-border-quarantine.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/au-border-quarantine.html
 지역: 전국 공통 / 유형: 도시·먹거리 / 공식 예약처: Australian Border Force https://www.abf.gov.au/
 요약: 호주는 식품·목재·흙 반입 규정이 엄격합니다. 라면·육포·한과도 신고해야 하며, 미신고 적발 시 벌금이 큽니다.
 순서: 입국카드의 식품·동식물 질문에 정확히 기재 → 신고 물품은 별도 검사 줄로 이동 → 가공식품·라면은 대부분 허용, 육류·과일·씨앗은 압수 → 기내 반입 물·음식도 검사 대상
@@ -1715,7 +1715,7 @@ Q. 김·라면을 가져갈 수 있나요?
 A. 신고하면 대부분 허용됩니다. 육류 성분이 들어간 제품은 압수될 수 있습니다.
 
 ## 호주 운전 — 회전교차로·과속 카메라·캥거루
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/au-driving-rules.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/au-driving-rules.html
 지역: 전국 공통 / 유형: 렌터카·공항 / 공식 예약처: 주별 교통청 
 요약: 호주는 좌측 통행, 회전교차로 우선권, 엄격한 과속 단속이 특징입니다. 캥거루 충돌도 흔합니다.
 순서: 회전교차로 진입 시 오른쪽 차량에 양보 → 스쿨존(학교 구역) 속도 40km/h 준수 → 해질 무렵·새벽엔 캥거루 출현 주의, 속도 줄이기 → 주유소에서 벌레 세척 도구 활용
@@ -1724,7 +1724,7 @@ Q. 한국 면허로 호주에서 운전할 수 있나요?
 A. 관광객은 한국 면허증+국제면허증으로 가능합니다. 영문 번역 공증도 인정됩니다.
 
 ## 호주 캠핑장 예절 — 소음·불·화장실 규칙
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/au-camping-etiquette.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/au-camping-etiquette.html
 지역: 전국 공통 / 유형: 국립공원·캠핑장 / 공식 예약처: 주별 국립공원청 
 요약: 호주 캠핑장은 소음·불 사용·폐기물 규칙이 엄격합니다. 무료 캠프장은 특히 규정을 지켜야 유지됩니다.
 순서: 조용한 시간(보통 22시~7시) 확인 → 화덕은 지정된 곳에서만, 총화기 금지 기간 확인 → 음식물은 차량·밀폐 박스에 보관 (딩고·쿼카) → 화장실 없는 곳은 지정 매설 방식 준수
@@ -1733,7 +1733,7 @@ Q. 무료 캠핑장은 예약이 필요한가요?
 A. 주마다 다릅니다. 서호주·퀸즐랜드는 예약제가 늘고 있습니다.
 
 ## 시드니 오페라하우스 — 투어 예약과 하버브리지 전망
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/nsw-sydney-opera.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/nsw-sydney-opera.html
 지역: NSW(시드니) / 유형: 도시·먹거리 / 공식 예약처: Sydney Opera House https://www.sydneyoperahouse.com/
 요약: 오페라하우스는 가이드 투어로 내부를 볼 수 있습니다. 하버브리지는 무료 도보로 건널 수 있습니다.
 순서: 공식 사이트에서 투어 시간 예약 (한국어 투어 여부 확인) → 콘서트홀·조안 서덜랜드 극장 관람 → 투어 후 하버브리지 도보 횡단 (30분) → 키리스키리 상가에서 점심
@@ -1742,7 +1742,7 @@ Q. 오페라하우스 투어는 예약이 필요한가요?
 A. 현장 구매도 가능하지만 시간대별 인원 제한이 있어 예약을 권합니다.
 
 ## 블루마운틴 — 3자매봉과 시닉월드 케이블카
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/nsw-blue-mountains.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/nsw-blue-mountains.html
 지역: NSW(시드니) / 유형: 국립공원·캠핑장 / 공식 예약처: Blue Mountains National Park https://www.nationalparks.nsw.gov.au/
 요약: 시드니에서 기차로 2시간, 유칼립투스 안개가 만드는 푸른 산입니다. 3자매봉과 케이블카가 대표적입니다.
 순서: 센트럴역에서 블루마운틴선 기차 2시간, 카툼바 하차 → 3자매봉 전망대까지 버스 또는 도보 20분 → 시닉월드에서 레일웨이·케이블카 콤보 구매 → 에코 포인트 전망대에서 일몰
@@ -1751,7 +1751,7 @@ Q. 블루마운틴을 당일치기로 갈 수 있나요?
 A. 가능합니다. 기차 왕복 4시간이라 오전 8시 출발이 적당합니다.
 
 ## 본다이-쿠지 해안 산책 — 6km 절벽 코스
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/nsw-bondi-coastal.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/nsw-bondi-coastal.html
 지역: NSW(시드니) / 유형: 도시·먹거리 / 공식 예약처: Waverley Council https://www.waverley.nsw.gov.au/
 요약: 본다이에서 쿠지까지 절벽을 따라 걷는 6km 코스입니다. 시드니에서 가장 유명한 해안 산책로입니다.
 순서: 시티에서 333번 버스로 본다이 비치 하차 → 본다이 남쪽 절벽 시작점에서 출발 → 타마라마 비치 → 브론테 → 쿠지 순서 → 쿠지에서 버스로 시티 복귀
@@ -1760,7 +1760,7 @@ Q. 본다이 해수욕장은 안전한가요?
 A. 깃발 사이에서만 수영하세요. 이안류가 강한 구간이 있습니다.
 
 ## 시드니 페리 — 오팔카드 대신 컨택리스 카드
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/nsw-sydney-ferry.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/nsw-sydney-ferry.html
 지역: NSW(시드니) / 유형: 투어·체험·페리 / 공식 예약처: Transport for NSW https://transportnsw.info/
 요약: 시드니 교통은 오팔카드 또는 컨택리스 카드로 결제합니다. 페리는 맨리·와이니드 정원 코스가 인기입니다.
 순서: 개찰구에서 컨택리스 카드 또는 폰 태그 → Circular Quay에서 맨리행 페리 승선 (30분) → 맨리 비치 산책 후 페리 복귀 → 일요일엔 교통비 상한이 낮아 많이 이동하기 좋음
@@ -1769,7 +1769,7 @@ Q. 오팔카드를 꼭 사야 하나요?
 A. 아니요, 해외 컨택리스 카드로 개찰구 통과가 됩니다.
 
 ## 헌터밸리 — 시드니에서 2시간, 와이너리 반나절
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/nsw-hunter-valley.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/nsw-hunter-valley.html
 지역: NSW(시드니) / 유형: 도시·먹거리 / 공식 예약처: Hunter Valley Wine Country https://www.winecountry.com.au/
 요약: 시드니 근교 최대 와인 산지입니다. 차 없이 투어버스로 와이너리·치즈 공방을 돌 수 있습니다.
 순서: 시드니 센트럴에서 기차로 뉴캐슬 방면, 또는 투어버스 → 와이너리 3곳 예약 (주말 필수) → 점심은 와이너리 레스토랑 → 치즈·초콜릿 공방 들르기
@@ -1778,7 +1778,7 @@ Q. 헌터밸리를 당일치기로 갈 수 있나요?
 A. 가능하지만 왕복 4시간이라 1박이 여유롭습니다.
 
 ## 저비스베이 — 화이트샌즈와 보더리 국립공원
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/nsw-jervis-bay.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/nsw-jervis-bay.html
 지역: NSW(시드니) / 유형: 국립공원·캠핑장 / 공식 예약처: Booderee National Park https://parksaustralia.gov.au/booderee/
 요약: 저비스베이는 시드니에서 3시간, 백사장과 맑은 물로 유명합니다. 보더리 국립공원이 함께 있습니다.
 순서: 시드니에서 차로 3시간, 저비스베이 타운 도착 → 화이트샌즈 워크 입장 (셔틀) → 보더리 국립공원에서 스노클·캠핑 → 커래머란 비치 산책
@@ -1787,7 +1787,7 @@ Q. 화이트샌즈는 예약제인가요?
 A. 성수기엔 셔틀 예약이 필요합니다. 공식 사이트에서 확인하세요.
 
 ## 멜버른 CBD — 골목 커피와 무료 트램 구역
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/vic-melbourne-cbd.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/vic-melbourne-cbd.html
 지역: VIC(멜버른) / 유형: 도시·먹거리 / 공식 예약처: City of Melbourne https://www.melbourne.vic.gov.au/
 요약: 멜버른은 골목(laneway) 카페와 스트리트 아트가 유명합니다. CBD 트램은 무료 구역이 있습니다.
 순서: 플린더스역에서 시작해 호시어 레인 → 데그레이브스 스트리트 → 골목 커피 바에서 플랫화이트 주문 → 퀸빅토리아마켓에서 점심 재료 구매 → 사우스뱅크에서 야경
@@ -1796,7 +1796,7 @@ Q. 멜버른 트램은 무료인가요?
 A. CBD 무료 트램 구역(Free Tram Zone)이 있습니다. 구역을 벗어나면 마이키로 결제해야 합니다.
 
 ## 그레이트오션로드 — 12사도상과 1박 동선
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/vic-great-ocean-road.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/vic-great-ocean-road.html
 지역: VIC(멜버른) / 유형: 투어·체험·페리 / 공식 예약처: Visit Great Ocean Road https://www.visitgreatoceanroad.org.au/
 요약: 멜버른에서 3시간, 해안 절벽과 12사도상이 이어지는 드라이브 코스입니다. 당일치는 왕복 6시간이라 1박을 권합니다.
 순서: 멜버른에서 출발해 토키→앙글시→로른 순서 → 1일차 아폴로베이 숙박 → 2일차 새벽 12사도상 (인파 없음) → 런던브리지·더 그로토 산책
@@ -1805,7 +1805,7 @@ Q. 당일치기로 가능한가요?
 A. 가능하지만 12시간 이상 걸립니다. 1박 2일을 권합니다.
 
 ## 필립아일랜드 — 펭귄 퍼레이드 예약과 좌석
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/vic-phillip-island.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/vic-phillip-island.html
 지역: VIC(멜버른) / 유형: 투어·체험·페리 / 공식 예약처: Phillip Island Nature Parks https://www.penguins.org.au/
 요약: 해질 무렵 작은 펭귄들이 해변으로 올라오는 퍼레이드입니다. 좌석 등급과 예약 시간이 중요합니다.
 순서: 공식 사이트에서 날짜·좌석 등급 예약 → 일몰 1시간 전 도착 (주차·입장 대기) → 해변 좌석에서 대기 — 촬영 금지 → 퍼레이드 후 퇴장 시 천천히 이동
@@ -1814,7 +1814,7 @@ Q. 펭귄 퍼레이드는 매일 있나요?
 A. 일몰 시간에 맞춰 매일 운영되지만 계절별 시간이 다릅니다. 공식 사이트에서 확인하세요.
 
 ## 그램피언스 — 절벽 전망과 원주민 암각화
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/vic-grampians.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/vic-grampians.html
 지역: VIC(멜버른) / 유형: 국립공원·캠핑장 / 공식 예약처: Grampians National Park https://www.parks.vic.gov.au/
 요약: 멜버른에서 3시간, 기암 절벽과 원주민 암각화가 있는 국립공원입니다.
 순서: 할스갭(Halls Gap) 마을을 거점으로 숙소 예약 → Pinnacle 전망대 등반 (왕복 3시간) → MacKenzie Falls 폭포 산책 → Brambuk 문화센터에서 원주민 문화 관람
@@ -1823,7 +1823,7 @@ Q. 그램피언스는 차 없이 갈 수 있나요?
 A. 대중교통이 거의 없어 렌터카가 필요합니다.
 
 ## 멜버른 마이키(myki) — 카드 구매와 무료 구역
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/vic-melbourne-tram.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/vic-melbourne-tram.html
 지역: VIC(멜버른) / 유형: 도시·먹거리 / 공식 예약처: PTV (Public Transport Victoria) https://www.ptv.vic.gov.au/
 요약: 멜버른 대중교통은 마이키 카드로 결제합니다. CBD 무료 트램 구역을 벗어나면 태그가 필요합니다.
 순서: 역사·편의점에서 마이키 카드 구매 후 충전 → 트램 승차 시 카드 태그 (무료 구역은 태그 불필요) → 스카이버스로 공항-CBD 30분 → 일일 상한 요금 확인
@@ -1832,7 +1832,7 @@ Q. 마이키 카드 없이 탈 수 있나요?
 A. 컨택리스 카드 태그도 가능한 노선이 늘고 있습니다. 트램은 마이키가 확실합니다.
 
 ## 케언즈 그레이트 배리어 리프 — 외곽 리프 vs 내곽
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/qld-cairns-gbr.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/qld-cairns-gbr.html
 지역: QLD(케언즈·골드코스트) / 유형: 투어·체험·페리 / 공식 예약처: Klook / 케언즈 리프 투어사 https://www.klook.com/
 요약: 케언즈 리프 투어는 내곽(그린섬·피츠로이)과 외곽(아진코트·노르만 리프)으로 나뉩니다. 외곽이 산호 상태가 좋습니다.
 순서: 클룩·공식 투어사에서 날짜·리프 선택 예약 → 출발 30분 전 리프 플릿 터미널 도착 → 배 1~2시간 이동, 스노클·스쿠버 옵션 선택 → 멀미약은 출발 30분 전 복용
@@ -1841,7 +1841,7 @@ Q. 리프 투어에 식사가 포함되나요?
 A. 대부분 점심이 포함됩니다. 채식 옵션은 예약 시 요청하세요.
 
 ## 케언즈 Avis — 시내 지점 픽업과 쿠란다 드라이브
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/qld-cairns-avis.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/qld-cairns-avis.html
 지역: QLD(케언즈·골드코스트) / 유형: 렌터카·공항 / 공식 예약처: Avis Australia https://www.avis.com.au/
 요약: 케언즈는 공항과 시내 모두 렌터카 지점이 있습니다. 시내 지점에서 받으면 공항 셔틀을 기다리지 않아도 됩니다.
 순서: 시내 Avis 지점 예약 후 여권·면허 제시 → 차량 인수 전 흠집 사진 촬영 → 쿠란다·포트더글러스 방면 드라이브 → 반납 시 주유 영수증 보관
@@ -1850,7 +1850,7 @@ Q. 케언즈에서 차가 꼭 필요한가요?
 A. 시내만 본다면 불필요하지만, 쿠란다·포트더글러스·아서튼 테이블랜드를 보려면 필요합니다.
 
 ## 골드코스트 테마파크 — 멀티패스와 방문 순서
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/qld-gold-coast-theme.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/qld-gold-coast-theme.html
 지역: QLD(케언즈·골드코스트) / 유형: 투어·체험·페리 / 공식 예약처: Village Roadshow Theme Parks https://themeparks.com.au/
 요약: 골드코스트는 영화월드·시월드·Wet'n'Wild가 한 회사입니다. 멀티패스로 묶으면 저렴합니다.
 순서: 공식 사이트에서 3일 멀티패스 구매 → 영화월드 오전 일찍 입장 (인기 놀이기구 줄) → 점심 후 시월드로 이동 → Wet'n'Wild는 더운 날 오후
@@ -1859,7 +1859,7 @@ Q. 테마파크 티켓을 현장에서 사도 되나요?
 A. 가능하지만 온라인 멀티패스가 훨씬 저렴합니다.
 
 ## K'gari(프레이저 아일랜드) — 4WD 투어와 딩고 규칙
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/qld-kgari.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/qld-kgari.html
 지역: QLD(케언즈·골드코스트) / 유형: 국립공원·캠핑장 / 공식 예약처: K'gari (Fraser Island) https://parks.desi.qld.gov.au/
 요약: 세계 최대 모래섬입니다. 4WD만 다닐 수 있고, 딩고 주의 규칙이 엄격합니다.
 순서: 허비베이에서 4WD 투어 또는 렌트 예약 → 페리로 섬 입도 (40분) → 75마일 비치·마헤노 호수·와비 호수 코스 → 음식은 차량에 보관, 딩고에게 주지 않기
@@ -1868,7 +1868,7 @@ Q. 일반 승용차로 갈 수 있나요?
 A. 불가능합니다. 모래길이라 4WD만 통행할 수 있습니다.
 
 ## 휘트선데이즈 — 화이트헤이븐 비치와 1박 항해
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/qld-whitsundays.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/qld-whitsundays.html
 지역: QLD(케언즈·골드코스트) / 유형: 투어·체험·페리 / 공식 예약처: Whitsundays Tourism https://www.tourismwhitsundays.com.au/
 요약: 74개 섬으로 이루어진 휘트선데이즈는 항해·스노클 여행지입니다. 화이트헤이븐 비치는 세계 최고 백사장 중 하나입니다.
 순서: 에어리비치를 거점으로 항해 투어 예약 → 1박 이상 항해 상품은 2~3개월 전 마감 → 스노클 장비·스팅어 슈트 제공 여부 확인 → 화이트헤이븐 비치 상륙 (일부 투어만)
@@ -1877,7 +1877,7 @@ Q. 화이트헤이븐 비치는 어떻게 가나요?
 A. 정규 투어·경비행기·헬기로만 접근합니다. 개인 보트는 제한됩니다.
 
 ## 브리즈번 — 사우스뱅크와 무료 페리
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/qld-brisbane-cbd.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/qld-brisbane-cbd.html
 지역: QLD(케언즈·골드코스트) / 유형: 도시·먹거리 / 공식 예약처: Brisbane City Council https://www.brisbane.qld.gov.au/
 요약: 브리즈번은 강을 따라 도심이 이어집니다. 사우스뱅크 인공 해변과 시티캣 페리가 무료입니다.
 순서: 사우스뱅크 파크랜드에서 인공 해변 이용 → 시티캣 페리로 강 건너기 (무료 구간) → 퀸스트리트몰 쇼핑 → 일몰에 캉가루 포인트 전망대
@@ -1886,7 +1886,7 @@ Q. 브리즈번은 며칠이면 충분한가요?
 A. 도심은 1~2일이면 충분하고, 골드코스트·선샤인코스트를 함께 보려면 3~4일이 좋습니다.
 
 ## 크래들마운틴 — 셔틀 예약과 서킷 트랙
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/tas-cradle-mountain.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/tas-cradle-mountain.html
 지역: TAS(태즈메이니아) / 유형: 국립공원·캠핑장 / 공식 예약처: Parks Tasmania https://parks.tas.gov.au/
 요약: 태즈메이니아의 상징인 산입니다. 성수기엔 셔틀버스로만 입장할 수 있습니다.
 순서: Parks Tasmania에서 공원 패스 구매 → 크래들마운틴 셔틀 예약 (성수기 필수) → Dove Lake 서킷 트랙 3시간 산책 → 저녁은 세인트클레어 호수 근처
@@ -1895,7 +1895,7 @@ Q. 크래들마운틴은 차로 올라갈 수 있나요?
 A. 성수기엔 셔틀만 운행합니다. 비수기는 차량 통행이 가능하지만 주차가 제한됩니다.
 
 ## 태즈메이니아 이스트코스트 — 베이오브파이어스와 빈스
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/tas-east-coast.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/tas-east-coast.html
 지역: TAS(태즈메이니아) / 유형: 국립공원·캠핑장 / 공식 예약처: East Coast Tasmania https://www.eastcoasttasmania.com/
 요약: 콜스베이·빈스·베이오브파이어스가 이어지는 해안 드라이브 코스입니다. 굴과 해산물이 유명합니다.
 순서: 호바트에서 차로 2시간 30분, 콜스베이 도착 → 빈스 해변 산책과 굴 양식장 방문 → 베이오브파이어스 전망대 등반 (1시간) → 캠프장 예약 후 일몰
@@ -1904,7 +1904,7 @@ Q. 태즈메이니아는 며칠이 필요한가요?
 A. 이스트코스트만 보면 4일, 섬 전체는 10일 이상이 필요합니다.
 
 ## 호바트 — 살라만카 마켓과 MONA
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/tas-hobart.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/tas-hobart.html
 지역: TAS(태즈메이니아) / 유형: 도시·먹거리 / 공식 예약처: MONA / Hobart https://mona.net.au/
 요약: 호바트는 작은 항구 도시입니다. 살라만카 마켓(토요일)과 MONA 미술관이 핵심입니다.
 순서: 토요일 살라만카 마켓에서 현지 식재료 구매 → MONA 페리로 미술관 이동 (30분) → MONA 관람 3시간 → 저녁은 항구 쪽 해산물 식당
@@ -1913,7 +1913,7 @@ Q. 호바트에서 차 없이 여행할 수 있나요?
 A. 시내는 도보·버스로 가능하지만 크래들마운틴 등은 렌터카가 필요합니다.
 
 ## 울룰루 — 일출·일몰 전망대와 입장권
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/nt-uluru-kata.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/nt-uluru-kata.html
 지역: NT(울룰루) / 유형: 국립공원·캠핑장 / 공식 예약처: Parks Australia (Uluru-Kata Tjuta) https://parksaustralia.gov.au/uluru/
 요약: 울룰루는 호주 중앙 사막의 거대한 바위입니다. 일출·일몰 전망대와 별 관측이 핵심입니다.
 순서: 온라인으로 3일 입장권 구매 (차량 번호 입력) → 일출 30분 전 Talinguru Nyakunytjaku 전망대 도착 → 낮엔 카타츄타(올가스) 산책 → 일몰은 울룰루 서쪽 전망대
@@ -1922,7 +1922,7 @@ Q. 울룰루 등반이 가능한가요?
 A. 등반은 2019년부터 금지되었습니다. 문화적 이유로 현지 안내를 따르세요.
 
 ## 카카두 — 4WD 필요 구간과 원주민 암화
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/nt-kakadu.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/nt-kakadu.html
 지역: NT(울룰루) / 유형: 국립공원·캠핑장 / 공식 예약처: Parks Australia (Kakadu) https://parksaustralia.gov.au/kakadu/
 요약: 다윈에서 3시간, 습지·폭포·원주민 암화가 있는 거대한 국립공원입니다.
 순서: 다윈에서 차로 3시간, 자빌루 도착 → 우비르 폭포·노란 물 웅덩이 산책 → 원주민 암화 투어 (가이드) → 습지 크루즈 (일몰)
@@ -1931,7 +1931,7 @@ Q. 카카두는 4WD가 필요한가요?
 A. 주요 명소는 일반 차로 가능하지만 일부 구간은 4WD만 통행합니다.
 
 ## 플린더스 산맥 — 윌페나 파운드와 호주 유산
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/sa-flinders.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/sa-flinders.html
 지역: SA(애들레이드) / 유형: 국립공원·캠핑장 / 공식 예약처: Flinders Ranges / Ikara-Flinders Ranges NP https://www.parks.sa.gov.au/
 요약: 애들레이드에서 5시간, 8억 년 된 지층이 드러난 산맥입니다. 윌페나 파운드가 핵심입니다.
 순서: 애들레이드에서 차로 5시간, 윌페나 파운드 도착 → 윌페나 파운드 전망대 등반 (왕복 3시간) → 브라이언스 협곡 드라이브 → 일몰에 레인지 전망
@@ -1942,7 +1942,7 @@ A. 왕복 10시간이라 최소 2박을 권합니다.
 # 칸쿤다이렉트 (CancunDirect) 전체 가이드 원문 요약
 
 ## 칸쿤 공항(CUN) 택시 바가지 피하기 — 현지 공식 프라이빗 셔틀 자사몰
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/airport-shuttle.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/airport-shuttle.html
 지역: 공항·교통 / 유형: 공항 픽업·교통 / 공식 예약처: USA Transfers / Canada Transfers (https://www.usatransfers.com/ / https://www.canadatransfers.com/) 
 요약: 칸쿤 공항 도착 게이트 밖 '상어존(Shark Tank)' 호객 택시에 걸리면 편도 $120 이상 바가지를 씁니다. 북미·현지 검증된 정찰제 셔틀 자사몰 직예약이 필수입니다.
 순서: 출발 전 USA Transfers, Canada Transfers, Happy Shuttle 공식 웹사이트에서 호텔명 입력 후 조회 → 프라이빗 왕복(Round-Trip Private Van) 선택 시 호텔존 기준 약 $65~$85 수준 정찰제 결제 → 도착 당일 입국장 밖(렌터카/투어 호객꾼 전부 무시하고 끝까지 밖으로 나오기)에서 회사 유니폼 직원 만나 탑승 → 귀국 편 픽업 시간은 항공편 3시간 반~4시간 전으로 자동 안내됨
@@ -1951,7 +1951,7 @@ Q. 칸쿤 공항에서 우버(Uber)를 부를 수 있나요?
 A. 칸쿤 공항 내 우버 픽업은 택시 노조와의 갈등으로 사실상 제한되거나 마찰이 잦아, 사전 예약한 프라이빗 셔틀 밴을 타는 것이 가장 안전합니다.
 
 ## 칸쿤 신혼여행 팁 문화(USD vs 페소) & 현지 결제 바가지 방어 노하우
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-tipping.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-tipping.html
 지역: 전역(팁·결제) / 유형: 팁·결제·안전 / 공식 예약처: 현지 정찰제 & 팁 기준 (공식 현장 가이드) 
 요약: 칸쿤은 달러가 통하지만 일반 식당·택시·투어에서 달러로 내면 불리한 환율을 적용합니다. 올인클루시브 팁 적정 금액과 결제 팁을 정리했습니다.
 순서: 올인클루시브 리조트 내 팁: 룸 청소 하루 $2~$5, 뷔페/조식 $2~$3, 디너 레스토랑 $5~$10, 벨보이/셔틀 $2~$5 → 시내 식당·편의점·버스는 멕시코 페소(MXN) 결제 또는 트래블월렛/트래블로그 카드 페소 결제가 유리 → 식당 계산서 하단에 'Propina(팁)'가 이미 10~15% 포함(Included)되어 있는지 반드시 확인 후 이중 지불 방지 → 렌터카 주유 시 주유원이 0원 리셋하는지 눈으로 직접 확인 (주유 사기 예방)
@@ -1960,7 +1960,7 @@ Q. 올인클루시브 리조트에서 팁을 꼭 줘야 하나요?
 A. 의무는 아니지만 1~5달러 소액 팁을 주면 칵테일 퀄리티와 자리 안내, 룸서비스 응대가 확연히 달라집니다.
 
 ## 칸쿤 호텔 스칼렛(Hotel Xcaret) 자사몰 직거래 & 무료 테마파크 포함 구조
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/hotel-xcaret.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/hotel-xcaret.html
 지역: 리비에라 마야 / 유형: 올인클루시브 호텔 / 공식 예약처: Hotel Xcaret 공식 자사몰 https://www.hotelxcaret.com/
 요약: 신혼여행사 패키지 대신 공식 자사몰에서 예약해야 하는 대표 리조트. 숙박 시 스칼렛·셀하·익스플로르 등 전 테마파크와 공항 셔틀이 무제한 무료입니다.
 순서: hotelxcaret.com 공식 사이트 접속 후 성인 전용(Xcaret Arte) 또는 가족형(Xcaret Mexico) 선택 → 여행사 견적과 비교 시 'All-Fun Inclusive(테마파크+공항 픽업 무료 포함)' 여부 확인 → 공식 홈페이지 회원 가입(Xcaret Rewards) 또는 얼리버드 프로모션 코드 적용 → 체크인 30일 전 공식 이메일로 무료 공항 왕복 셔틀 및 인기 레스토랑(하·엔칸토 등) 사전 예약
@@ -1969,7 +1969,7 @@ Q. 스칼렛 호텔에 묵으면 모든 테마파크가 정말 무료인가요?
 A. 네, Xcaret, Xel-Há, Xplor, Xplor Fuego, Xenses, Xoximilco, Xenotes 및 여인의 섬 페리까지 숙박 기간 중 무제한 포함됩니다.
 
 ## 칸쿤 호텔존 인기 리조트(하얏트 지바·르블랑·아틀리에) 자사몰 vs 패키지 비교
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/hyatt-ziva-leblanc.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/hyatt-ziva-leblanc.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: Hyatt / Palace Resorts / Atelier 공식몰 (https://www.hyatt.com/ / https://www.leblancsparesorts.com/) 
 요약: 한국 신혼여행사가 가장 많이 파는 하얏트 지바·질라라, 르블랑, 아틀리에 플라야 무헤레스를 공식 자사몰에서 무료 취소 조건으로 직접 예약하는 법입니다.
 순서: 하얏트(World of Hyatt 무료 가입) 또는 팔레스 리조트(Le Blanc) 공식 사이트에서 Member Rate 조회 → 신혼여행사 견적서(항공 제외 지상비)와 총액 비교 — 대부분 성수기 외에는 자사몰 무료취소 요금이 더 저렴하거나 동일 → 르블랑 자사몰 직예약 시 제공되는 리조트 크레딧(스파·와인 등) 혜택 조건 확인 → 항공권은 항공사 공식몰/스카이스캐너로 따로 끊어 마일리지 적립 및 환불 유연성 확보
@@ -1978,7 +1978,7 @@ Q. 신혼여행사 패키지보다 자사몰 직접 예약이 유리한 점이 �
 A. 불필요한 쇼핑/가이드 팁/옵션 강매가 없고, 일정 변경 시 무료 취소(보통 체크인 3~7일 전)가 가능하며 룸 업그레이드 요청도 직접 통합니다.
 
 ## 여인의 섬 페리(Ultramar) 직거래 & 치첸이트사·세노떼 투어 바가지 줄이기
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/isla-mujeres.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/isla-mujeres.html
 지역: 여인의 섬·코즈멜 / 유형: 투어·액티비티 / 공식 예약처: Ultramar 공식 페리 사이트 https://www.ultramarferry.com/
 요약: 여인의 섬이나 치첸이트사는 비싼 한국어 전용 투어 대신, 호텔존 시내버스와 Ultramar 페리 자사몰, 현지 정찰제 투어를 조합하면 비용을 절반 이하로 줄일 수 있습니다.
 순서: 호텔존에서 R1 또는 R2 시내버스(12페소, 약 $1)를 타고 Puerto Juárez 또는 Playa Tortugas 선착장 이동 → Ultramar 공식 사이트 또는 선착장 창구에서 여인의 섬(Isla Mujeres) 왕복 페리 구매 → 섬 도착 후 골프카트는 선착장 바로 앞보다 한 블록 안쪽 업체가 저렴하며 반납 시간·주유 조건 확인 → 치첸이트사+이킬 세노떼는 Xcaret 자사몰의 'Xichén' 공식 투어를 쓰면 식사·가이드 퀄리티가 보장됨
@@ -1987,7 +1987,7 @@ Q. 여인의 섬 골프카트 운전할 때 국제운전면허증이 필요한�
 A. 네, 여권(또는 사본)과 한국 운전면허증/국제운전면허증을 지참해야 대여가 가능합니다.
 
 ## 칸쿤 테마파크(Xcaret·Xel-Há·Xplor) 공식 자사몰 10~25% 할인 예매법
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/xcaret-parks.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/xcaret-parks.html
 지역: 리비에라 마야 / 유형: 테마파크 / 공식 예약처: Grupo Xcaret 공식 홈페이지 https://www.xcaret.com/en/
 요약: 칸쿤 현지 투어 부스나 한국 대행에서 정가 다 주고 사면 손해입니다. 공식 자사몰 사전 예매+콤보 할인을 쓰면 픽업 버스까지 공식 정찰제로 이용합니다.
 순서: xcaret.com 공식 사이트 접속 후 방문할 파크(Xcaret / Xel-Há / Xplor / Xenotes) 선택 → 방문일 21일 전 이상 미리 예매 시 자동 얼리버드 15% 할인 적용 확인 → 2개 이상 파크(예: Xcaret + Xplor) 묶음 구매 시 최대 25% 패키지 할인 → 결제 단계에서 'Transportation Included(왕복 셔틀 포함)' 옵션 선택 후 묵는 호텔명 지정
@@ -1996,7 +1996,7 @@ Q. 스칼렛 파크 입장권에 호텔 왕복 픽업도 포함되나요?
 A. 공식 자사몰에서 예매 시 'With Transportation' 옵션을 고르면 칸쿤 호텔존/리비에라 마야 주요 리조트 앞까지 대형 셔틀버스가 데리러 옵니다.
 
 ## 칸쿤 호텔존 구역 — km 표기와 해변·파도 차이
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-hotel-zone-map.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-hotel-zone-map.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: Cancun Hotel Zone 지도 
 요약: 칸쿤 호텔존은 'km' 단위로 위치를 표기합니다. 같은 호텔존이라도 파도·해변 폭·소음이 구역마다 다릅니다.
 순서: 호텔 예약 전 km 위치 확인 (공항에서 가까운 쪽은 km 22부터) → 카리브해 쪽(동쪽)과 라군 쪽(서쪽) 뷰 구분 → 파도가 잔잔한 곳은 km 9~13 구간 → 시내(엘센트로) 접근은 km 0~8이 편함
@@ -2005,7 +2005,7 @@ Q. 호텔존 km 표기는 무엇인가요?
 A. 블루바드 거리의 거리 표지로, 공항에서 시내 방향으로 증가합니다. 위치 파악에 유용합니다.
 
 ## 칸쿤 올인클루시브 — 포함·불포함 항목 확인 체크리스트
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-all-inclusive-tips.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-all-inclusive-tips.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: 각 리조트 공식 자사몰 
 요약: 칸쿤 올인클루시브는 식사·음료·활동이 포함되지만 스파·특별 레스토랑·룸서비스는 유료인 경우가 많습니다.
 순서: 예약 전 포함 항목(식사 3회·주류·공항 셔틀) 확인 → 레스토랑 예약 필요 여부와 인원 제한 확인 → 리조트 피(Resort Fee)·서비스 차지 별도 여부 확인 → 체크인 시 손목밴드와 예약 시스템 안내 받기
@@ -2014,7 +2014,7 @@ Q. 올인클루시브에 공항 셔틀이 포함되나요?
 A. 리조트마다 다릅니다. 포함인 곳도 있으니 예약 전 확인하고, 아니면 별도 셔틀을 예약하세요.
 
 ## 크리스탈 그랜드 칸쿤 — 가성비 올인클루시브
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-krystal-grand.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-krystal-grand.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: Krystal Grand Cancun https://www.krystal-hotels.com/
 요약: 호텔존 남단 km 8.5에 위치한 올인클루시브 리조트입니다. 라군과 바다 사이에 있어 두 뷰를 모두 가집니다.
 순서: 공식 사이트에서 날짜·객실 타입 조회 (오션프론트 확인) → 얼리버드·장기 숙박 할인 조건 비교 → 공항 셔틀 포함 여부 확인 → 체크인 시 레스토랑 예약
@@ -2023,7 +2023,7 @@ Q. 아이와 함께 묵을 수 있나요?
 A. 가족형 객실이 있습니다. 성인 전용 구역과 분리되어 있는지 확인하세요.
 
 ## 칸쿤 문팰리스·선팰리스 — Palace 멤버 혜택
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-palace-resorts.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-palace-resorts.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: Palace Resorts https://www.palaceresorts.com/
 요약: 팰리스 리조트는 무료 멤버십(Palace Elite) 가입으로 회원 요금과 크레딧을 받을 수 있습니다.
 순서: 공식 사이트에서 무료 회원 가입 → 회원 요금과 일반 요금 비교 → 리조트 크레딧·스파 할인 조건 확인 → 예약 후 공항 셔틀 사전 등록
@@ -2032,7 +2032,7 @@ Q. 문팰리스는 아이와 갈 수 있나요?
 A. 가족형이지만 성인 전용 '더 그랜드' 구역과 구분됩니다. 예약 시 확인하세요.
 
 ## RIU 칸쿤 — 두 호텔 이동 사용과 파티 성향
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-riu.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-riu.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: RIU Hotels & Resorts https://www.riu.com/
 요약: 호텔존 km 5~8의 대형 올인클루시브입니다. 활기찬 분위기와 야간 엔터테인먼트가 강점입니다.
 순서: 공식 사이트에서 두 지점 중 선택 → RIU Class 가입으로 회원 요금 확인 → 상호 이용(다이닝·풀) 가능 여부 문의 → 체크인 시 레스토랑 예약 시간 확보
@@ -2041,7 +2041,7 @@ Q. RIU는 공항 셔틀이 포함인가요?
 A. 패키지에 따라 다릅니다. 공식 예약 시 포함 여부를 확인하세요.
 
 ## 이베로스타 칸쿤 — 가족형 올인클루시브와 키즈클럽
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-iberostar.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-iberostar.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: Iberostar Hotels https://www.iberostar.com/
 요약: 호텔존 km 17의 가족형 리조트입니다. 키즈클럽과 워터파크가 있어 아이 동반 여행에 적합합니다.
 순서: 공식 사이트에서 패밀리룸 조회 → 키즈클럽 연령·운영시간 확인 → 올인클루시브 포함 항목 비교 → 공항 픽업 사전 예약
@@ -2050,7 +2050,7 @@ Q. 키즈클럽은 무료인가요?
 A. 대부분 포함이지만 일부 액티비티는 유료입니다. 체크인 시 안내를 받으세요.
 
 ## 칸쿤 골프 리조트 — 그린피 포함 여부 확인
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-moon-palace.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-moon-palace.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: Palace Resorts Golf https://www.palaceresorts.com/
 요약: 칸쿤에는 리조트 부속 골프장이 여럿 있습니다. 올인클루시브에 그린피가 포함되는 패키지가 있습니다.
 순서: 골프 포함 패키지 여부를 예약 전 확인 → 티타임 예약 방법(체크인 후 또는 사전) 확인 → 클럽 대여비·카트비 별도 여부 확인 → 오전 티타임이 더위를 피하기 좋음
@@ -2059,7 +2059,7 @@ Q. 골프장은 숙박객만 이용할 수 있나요?
 A. 대부분 숙박객 우선이며 외부인도 예약 가능하지만 요금이 다릅니다.
 
 ## 드림스 리비에라 칸쿤 — 무제한 액티비티 포함
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-dreams-riviera.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-dreams-riviera.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: Dreams Resorts https://www.dreamsresorts.com/
 요약: 가족형 올인클루시브 브랜드로, 아이 동반 여행에 특화된 프로그램이 있습니다.
 순서: 공식 사이트에서 패밀리 스위트 조회 → Explorer's Club 연령 확인 → 액티비티(스노클·카약) 포함 여부 확인 → 공항 셔틀 예약
@@ -2068,7 +2068,7 @@ Q. 드림스는 성인 전용인가요?
 A. 가족형입니다. 성인 전용은 Secrets 브랜드입니다.
 
 ## 칸쿤 해변 — 카리브해 쪽과 라군 쪽 차이
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-hotel-zone-beach.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-hotel-zone-beach.html
 지역: 칸쿤 호텔존 / 유형: 유적·세노떼 / 공식 예약처: Cancun 해변 정보 
 요약: 칸쿤 호텔존 동쪽은 카리브해 파도, 서쪽은 라군의 잔잔한 물입니다. 수영 목적이면 동쪽 해변 구역을 고르세요.
 순서: 예약 전 리조트 해변 위치 확인 → 이안류 위험 표지 확인 후 입수 → 해변 파라솔·의자 무료 여부 확인 → 스노클은 라군 쪽보다 카리브해 쪽이 볼거리 많음
@@ -2077,7 +2077,7 @@ Q. 칸쿤 바다는 수영하기 안전한가요?
 A. 대부분 안전하지만 파도가 높은 날은 깃발 안내를 따르세요. 붉은 깃발은 입수 금지입니다.
 
 ## 칸쿤 나이트라이프 — 코코봉고 예약과 드레스코드
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-nightlife.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-nightlife.html
 지역: 칸쿤 호텔존 / 유형: 투어·액티비티 / 공식 예약처: Coco Bongo https://www.cocobongo.com/
 요약: 칸쿤의 대표 나이트클럽은 코코봉고입니다. 입장권 등급(일반·골드·프론트로우)과 드레스코드가 있습니다.
 순서: 공식 사이트에서 날짜·등급 예약 → 드레스코드 확인 (남성 긴바지·구두 권장) → 입장 22시 이전 도착해 줄 피하기 → 귀가 택시는 호텔 이름을 기사에게 보여주기
@@ -2086,7 +2086,7 @@ Q. 코코봉고는 아이와 갈 수 있나요?
 A. 성인 중심이며 연령 제한이 있습니다. 가족 여행이면 다른 공연을 고르세요.
 
 ## 칸쿤 니추프테 라군 — 잔잔한 물과 카약
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-lagoon.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-lagoon.html
 지역: 칸쿤 호텔존 / 유형: 유적·세노떼 / 공식 예약처: Laguna Nichupté 
 요약: 호텔존과 시내 사이의 라군입니다. 파도가 없어 카약·패들보드·선셋 크루즈에 적합합니다.
 순서: 라군 쪽 리조트 또는 마리나에서 대여 → 구명조끼 착용 확인 → 일몰 시간대 크루즈 예약 → 악어 출현 안내판 확인
@@ -2095,7 +2095,7 @@ Q. 라군에서 수영할 수 있나요?
 A. 리조트 지정 구역에서만 가능하며, 야생 악어 주의 안내를 따라야 합니다.
 
 ## 칸쿤 시내(엘센트로) 숙소 — 호텔존 대비 절반 가격
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-downtown.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-downtown.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: Cancun Centro 호텔 
 요약: 칸쿤 시내는 현지인 생활권으로 식당·마트·버스가 저렴합니다. 해변은 버스로 20분입니다.
 순서: AD0 버스 R1·R2 노선 확인 (호텔존-시내) → 시내 중심 Parque Las Palapas 근처 숙소 검색 → 야시장·타코 거리에서 식사 → 해변은 호텔존 공공 해변(Playa Delfines) 이용
@@ -2104,7 +2104,7 @@ Q. 시내에서 호텔존 해변까지 얼마나 걸리나요?
 A. 버스로 25~40분입니다. 요금은 15페소 내외입니다.
 
 ## 칸쿤 공항 근처 숙소 — 이른 출국편 대비
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-airport-hotel.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-airport-hotel.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: Cancun Airport Hotels 
 요약: 새벽 출국편이면 공항 근처 숙소가 안전합니다. 호텔존에서 공항까지 30~40분 걸립니다.
 순서: 출국 시간 확인 후 공항 근처 호텔 예약 → 무료 공항 셔틀 운영 시간 확인 → 짐 정리 후 조기 체크아웃 준비 → 출국 2시간 30분 전 공항 도착
@@ -2113,7 +2113,7 @@ Q. 칸쿤 공항은 몇 시간 전에 도착해야 하나요?
 A. 국제선 기준 2~3시간 전을 권합니다. 성수기엔 보안검색이 깁니다.
 
 ## 칸쿤 리조트 추가 요금 — 리조트피·환경세 확인
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-resort-fees.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-resort-fees.html
 지역: 칸쿤 호텔존 / 유형: 팁·결제·안전 / 공식 예약처: 각 리조트 정책 
 요약: 칸쿤 숙박에는 리조트피·환경세·서비스 차지가 붙을 수 있습니다. 올인클루시브라도 별도인 경우가 있습니다.
 순서: 예약 전 'total price'와 'taxes and fees' 구분 확인 → 리조트피 하루 금액 확인 (보통 $5~$15) → 멕시코 환경세(Visitax) 별도 여부 확인 → 체크아웃 청구서 항목 재확인
@@ -2122,7 +2122,7 @@ Q. 리조트피는 꼭 내야 하나요?
 A. 대부분 필수입니다. 예약 조건에 명시되어 있으니 총액으로 비교하세요.
 
 ## 칸쿤 성수기 — 미국 스프링브레이크와 허리케인 시즌
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-spring-break.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-spring-break.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: Cancun 여행 시기 
 요약: 칸쿤은 미국 스프링브레이크(3~4월)와 연말에 가격이 급등합니다. 허리케인 시즌(6~11월)은 저렴하지만 위험이 있습니다.
 순서: 여행 시기 정하고 6개월 전 예약 → 3월 중순~4월 초·12월 20일~1월 5일 회피 → 허리케인 시즌엔 무료취소 조건 필수 → 여행자보험 가입
@@ -2131,7 +2131,7 @@ Q. 허리케인 시즌에 가도 되나요?
 A. 가능하지만 무료취소·일정 변경 조건이 있는 예약을 고르고 보험을 드세요.
 
 ## 칸쿤 성인 전용 리조트 — 르블랑·시크릿 비교
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-adults-only.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-adults-only.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: Le Blanc / Secrets https://www.palaceresorts.com/
 요약: 신혼여행이라면 성인 전용 리조트가 조용합니다. 르블랑(팰리스)·시크릿(하얏트)이 대표적입니다.
 순서: 공식 사이트에서 성인 전용 여부 확인 → 공항 셔틀·레스토랑 예약 포함 여부 확인 → 스파 크레딧 등 혜택 비교 → 체크인 시 룸 업그레이드 가능 여부 문의
@@ -2140,7 +2140,7 @@ Q. 성인 전용 리조트에 아이를 데려갈 수 있나요?
 A. 불가능합니다. 예약 시 연령 정책을 반드시 확인하세요.
 
 ## 칸쿤 리조트 스파 — 크레딧 사용과 예약 시간
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-spa.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-spa.html
 지역: 칸쿤 호텔존 / 유형: 투어·액티비티 / 공식 예약처: 각 리조트 스파 
 요약: 칸쿤 리조트 스파는 80~200달러로 비쌉니다. 패키지에 포함된 크레딧을 스파에 쓰는 것이 효율적입니다.
 순서: 체크인 시 스파 크레딧 금액·사용 조건 확인 → 인기 시간대(오후)는 하루 전 예약 → 마사지 전 알레르기·임신 여부 고지 → 팁은 별도인지 확인
@@ -2149,7 +2149,7 @@ Q. 스파 이용에 팁을 줘야 하나요?
 A. 10~15%가 관례입니다. 이미 서비스 차지가 포함됐는지 확인하세요.
 
 ## 아이와 칸쿤 — 워터파크·키즈클럽 활용
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-family-waterpark.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-family-waterpark.html
 지역: 칸쿤 호텔존 / 유형: 투어·액티비티 / 공식 예약처: 각 리조트 키즈 프로그램 
 요약: 칸쿤은 가족 여행지로 키즈클럽과 워터파크가 잘 갖춰져 있습니다. 리조트 선택이 만족도를 좌우합니다.
 순서: 리조트 키즈클럽 연령·운영시간 확인 → 워터파크·슬라이드 보유 리조트 비교 → 유아 침대·이유식 요청 가능 여부 문의 → 공항-리조트 이동 시간이 짧은 곳 선택
@@ -2158,7 +2158,7 @@ Q. 칸쿤에서 아이와 갈 만한 테마파크가 있나요?
 A. Xcaret 계열은 가족용이지만 일부 액티비티는 연령·신장 제한이 있습니다.
 
 ## 플라야 무헤레스 — 칸쿤에서 20분, 잔잔한 바다
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-playa-mujeres.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-playa-mujeres.html
 지역: 플라야 무헤레스 / 유형: 유적·세노떼 / 공식 예약처: Isla Mujeres Ferry / Playa Mujeres https://www.ultramarferry.com/
 요약: 플라야 무헤레스는 칸쿤 북쪽의 조용한 해변 지역입니다. 파도가 잔잔하고 대형 리조트가 모여 있습니다.
 순서: 칸쿤 공항에서 차로 40분, 호텔존에서 20분 → 리조트 셔틀 사전 예약 → 해변 산책과 골프장 확인 → 여인의 섬 페리는 푸에르토 후아레스에서
@@ -2167,7 +2167,7 @@ Q. 플라야 무헤레스와 여인의 섬은 같은 곳인가요?
 A. 다른 곳입니다. 플라야 무헤레스는 본토 해변, 여인의 섬은 페리로 가는 섬입니다.
 
 ## 플라야 무헤레스 리조트 — 올인클루시브 선택 기준
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-playa-mujeres-hotel.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-playa-mujeres-hotel.html
 지역: 플라야 무헤레스 / 유형: 올인클루시브 호텔 / 공식 예약처: Atelier / Dreams Playa Mujeres / TRS https://www.atelierdehoteles.com/
 요약: 플라야 무헤레스에는 아틀리에·드림스·TRS 등 대형 리조트가 있습니다. 조용한 휴양에 적합합니다.
 순서: 공식 사이트에서 성인 전용/가족형 구분 → 공항 셔틀 포함 여부 확인 → 레스토랑 수·예약 방식 비교 → 골프·스파 포함 여부 확인
@@ -2176,7 +2176,7 @@ Q. 플라야 무헤레스 리조트에서 칸쿤 시내를 갈 수 있나요?
 A. 차로 30분 이상 걸리고 택시비가 비쌉니다. 시내 관광은 포기하는 편이 좋습니다.
 
 ## 콘토이 섬 — 하루 200명 제한 국립공원
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-isla-contoy.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-isla-contoy.html
 지역: 플라야 무헤레스 / 유형: 유적·세노떼 / 공식 예약처: Isla Contoy (CONANP) https://www.gob.mx/conanp
 요약: 콘토이 섬은 멕시코 국립공원으로 하루 방문 인원이 제한됩니다. 새와 맹그로브 생태가 핵심입니다.
 순서: 공식 운영 투어사에서 예약 (칸쿤·여인의 섬 출발) → 출발 전 보호구역 규정 안내 확인 → 섬 내 산책로만 이용, 모래·조개 반출 금지 → 점심·스노클 포함 여부 확인
@@ -2185,7 +2185,7 @@ Q. 콘토이 섬에 개인 보트로 갈 수 있나요?
 A. 허가된 투어만 입도할 수 있습니다. 개인 보트는 제한됩니다.
 
 ## 푸에르토 후아레스 페리 — 여인의 섬 가는 법
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-playa-mujeres-ferry.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-playa-mujeres-ferry.html
 지역: 플라야 무헤레스 / 유형: 공항 픽업·교통 / 공식 예약처: Ultramar / Gran Puerto https://www.ultramarferry.com/
 요약: 여인의 섬으로 가는 페리는 푸에르토 후아레스(Gran Puerto)에서 출발합니다. 20분 거리입니다.
 순서: 공식 사이트에서 시간표 확인 후 온라인 예약 → 출항 30분 전 터미널 도착 → 짐은 1인 1개까지 무료, 추가 요금 확인 → 섬에서 골프카트 대여 예약
@@ -2194,7 +2194,7 @@ Q. 페리 요금은 얼마인가요?
 A. 왕복 500~600페소 수준이며, 현지인·아이 요금이 다릅니다.
 
 ## 플라야 무헤레스 저녁 — 리조트 밖 식당 찾기
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-playa-mujeres-nightlife.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-playa-mujeres-nightlife.html
 지역: 플라야 무헤레스 / 유형: 투어·액티비티 / 공식 예약처: Playa Mujeres 지역 
 요약: 플라야 무헤레스는 리조트 중심 지역이라 외부 식당이 적습니다. 저녁은 리조트 내 레스토랑 예약이 현실적입니다.
 순서: 체크인 시 레스토랑 예약 일정 잡기 → 드레스코드(리조트별) 확인 → 특별 레스토랑은 추가 요금 여부 확인 → 바에서 야외 음악 일정 확인
@@ -2203,7 +2203,7 @@ Q. 리조트 밖에 편의점이 있나요?
 A. 거의 없습니다. 필요한 물품은 공항이나 칸쿤 시내에서 사 오세요.
 
 ## 플라야 무헤레스 해변 — 조류와 산책로
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-playa-mujeres-beach.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-playa-mujeres-beach.html
 지역: 플라야 무헤레스 / 유형: 유적·세노떼 / 공식 예약처: Playa Mujeres 
 요약: 플라야 무헤레스 해변은 모래가 곱고 물이 잔잔합니다. 리조트 구역과 공공 구역이 나뉩니다.
 순서: 리조트 해변과 공공 해변 위치 확인 → 조류 깃발 확인 후 입수 → 아침 산책로 따라 걷기 → 일몰 시간 확인 후 사진
@@ -2212,7 +2212,7 @@ Q. 공공 해변에 화장실이 있나요?
 A. 제한적입니다. 리조트 시설을 이용하는 편이 편합니다.
 
 ## 플라야 무헤레스에서 여인의 섬 당일치기
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-playa-mujeres-day-trip.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-playa-mujeres-day-trip.html
 지역: 플라야 무헤레스 / 유형: 투어·액티비티 / 공식 예약처: Ultramar / 투어사 https://www.ultramarferry.com/
 요약: 플라야 무헤레스에서 여인의 섬까지는 차로 20분+페리 20분입니다. 자유여행이 투어보다 저렴합니다.
 순서: 푸에르토 후아레스까지 택시 20분 → 페리 승선 후 20분, 섬 도착 → 골프카트 대여 (1일 800~1,200페소) → 플라야 노르테에서 수영, 오후 복귀
@@ -2221,7 +2221,7 @@ Q. 여인의 섬에서 차를 몰 수 있나요?
 A. 골프카트만 가능하며 운전면허증이 필요합니다.
 
 ## 플라야 무헤레스 식비 — 올인클루시브 vs 외식
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-playa-mujeres-food.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-playa-mujeres-food.html
 지역: 플라야 무헤레스 / 유형: 팁·결제·안전 / 공식 예약처: 지역 식당 
 요약: 플라야 무헤레스 주변 외식은 선택지가 적고 비쌉니다. 올인클루시브 포함 식사가 실속입니다.
 순서: 리조트 포함 식사 시간 확인 → 외식이 필요하면 칸쿤 시내까지 이동 계획 → 팁 10~15% 예산에 포함 → 카드 결제 시 페소 청구 확인
@@ -2230,7 +2230,7 @@ Q. 올인클루시브인데 외식할 이유가 있나요?
 A. 현지 음식을 원할 때만 나가면 됩니다. 이동 비용을 고려하면 대부분 리조트가 낫습니다.
 
 ## 아쿠말 — 거북이와 함께 스노클하는 조건
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-akumal.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-akumal.html
 지역: 리비에라 마야 / 유형: 유적·세노떼 / 공식 예약처: Akumal (생태보호구역) 
 요약: 아쿠말 해변은 바다거북이 해초를 먹는 곳입니다. 보호구역이라 가이드 없이 입수할 수 없습니다.
 순서: 해변 입구에서 공인 가이드 배정 (예약 권장) → 구명조끼 착용 후 그룹으로 입수 → 거북이 1m 이상 거리 유지, 접촉 금지 → 스노클 후 해변 식당에서 점심
@@ -2239,7 +2239,7 @@ Q. 아쿠말에서 혼자 스노클할 수 있나요?
 A. 보호구역이라 가이드 동반이 필수입니다. 위반 시 벌금이 부과됩니다.
 
 ## 셀하(Xel-Há) — 올인클루시브 자연공원 예약
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-xel-ha.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-xel-ha.html
 지역: 리비에라 마야 / 유형: 테마파크 / 공식 예약처: Grupo Xcaret (Xel-Há) https://www.xcaret.com/
 요약: 셀하는 라군과 바다가 만나는 자연 수족관입니다. 스노클·튜빙·식사가 포함된 올인클루시브형 공원입니다.
 순서: xcaret.com에서 날짜·픽업 여부 선택 → 21일 전 예약 할인 적용 여부 확인 → 수건·락커·식사 포함 항목 확인 → 개장 직후 입장해 인기 구역 먼저
@@ -2248,7 +2248,7 @@ Q. 셀하에 셔틀이 포함되나요?
 A. 예약 시 픽업 포함 상품을 선택하면 호텔까지 옵니다. 별도인 경우도 있습니다.
 
 ## 익스플로르 — 지하 강 래프팅과 ATV
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-xplor.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-xplor.html
 지역: 리비에라 마야 / 유형: 테마파크 / 공식 예약처: Grupo Xcaret (Xplor) https://www.xcaret.com/
 요약: 익스플로르는 지하 강 래프팅·짚라인·ATV가 포함된 액티비티 공원입니다. 체력 소모가 큽니다.
 순서: 공식 사이트에서 주간/야간(Fuego) 선택 → 복장은 젖어도 되는 옷과 운동화 → 짚라인은 키·체중 제한 확인 → 락커 대여 후 순서 정하기
@@ -2257,7 +2257,7 @@ Q. 익스플로르는 몇 시간 걸리나요?
 A. 주요 액티비티 전부 하면 6~7시간입니다. 반나절로는 부족합니다.
 
 ## 센세스 — 감각 체험 공원과 아이 동반
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-xenses.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-xenses.html
 지역: 리비에라 마야 / 유형: 테마파크 / 공식 예약처: Grupo Xcaret (Xenses) https://www.xcaret.com/
 요약: 센세스는 착시·감각 체험 위주의 공원입니다. 물놀이 비중이 적어 아이·어른 모두 즐깁니다.
 순서: 공식 사이트에서 오전/오후 시간대 선택 → 편한 복장과 젖어도 되는 신발 → 일부 구간은 눈을 가리고 이동 → 사진 패키지 포함 여부 확인
@@ -2266,7 +2266,7 @@ Q. 센세스는 아이가 몇 살부터 가능한가요?
 A. 일부 구간은 5세 이상 권장입니다. 예약 시 연령 제한을 확인하세요.
 
 ## 쇼시밀코 — 밤에 즐기는 보트 파티와 멕시코 음악
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-xoximilco.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-xoximilco.html
 지역: 리비에라 마야 / 유형: 테마파크 / 공식 예약처: Grupo Xcaret (Xoximilco) https://www.xcaret.com/
 요약: 쇼시밀코는 밤에 보트를 타고 멕시코 음악·음식·술을 즐기는 프로그램입니다.
 순서: 공식 사이트에서 날짜·픽업 선택 → 성인 전용 여부 확인 → 보트별 좌석 인원 확인 → 복장은 편하게, 야간이라 겉옷
@@ -2275,7 +2275,7 @@ Q. 쇼시밀코는 아이와 갈 수 있나요?
 A. 성인 중심 프로그램입니다. 연령 제한을 예약 전 확인하세요.
 
 ## 제노테스(Xenotes) — 세노테 4곳 스노클 투어
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-xenotes.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-xenotes.html
 지역: 리비에라 마야 / 유형: 테마파크 / 공식 예약처: Grupo Xcaret (Xenotes) https://www.xcaret.com/
 요약: 네 가지 형태의 세노테(동굴·개방형·반개방형·고대)를 하루에 도는 투어입니다.
 순서: 공식 사이트에서 날짜·픽업 호텔 선택 → 수영복 착용 후 출발, 락커 이용 → 각 세노테에서 스노클·카약·짚라인 → 점심 포함 여부 확인
@@ -2284,7 +2284,7 @@ Q. 제노테스는 수영을 잘해야 하나요?
 A. 구명조끼를 제공합니다. 수영 초보도 참여 가능합니다.
 
 ## 자바지 — 짚라인·래프팅·카약 풀데이
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-xavage.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-xavage.html
 지역: 리비에라 마야 / 유형: 테마파크 / 공식 예약처: Grupo Xcaret (Xavage) https://www.xcaret.com/
 요약: 자바지는 모터보트·짚라인·래프팅 등 강도 높은 액티비티 공원입니다. 선택형 티켓입니다.
 순서: 공식 사이트에서 기본+액티비티 선택 → 키·체중 제한 확인 → 운동복과 젖어도 되는 신발 → 오전 시작해 오후 마무리
@@ -2293,7 +2293,7 @@ Q. 자바지에 아이가 갈 수 있나요?
 A. 일부 액티비티는 연령·신장 제한이 있습니다. 어린이는 선택지가 적습니다.
 
 ## 셀카렛(Xcaret) 공원 — 밤 공연까지 하루 코스
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-xcaret-park.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-xcaret-park.html
 지역: 리비에라 마야 / 유형: 테마파크 / 공식 예약처: Grupo Xcaret (Parque Xcaret) https://www.xcaret.com/
 요약: 셀카렛은 지하 강·동물원·해변·밤 공연이 모두 있는 대형 공원입니다. 하루 종일 필요합니다.
 순서: 공식 사이트에서 Basic/Plus 패스 비교 → 개장 08:30 입장, 지하 강 먼저 → 오후엔 동물원·해변 → 저녁 19시 멕시코 스펙터클 공연
@@ -2302,7 +2302,7 @@ Q. 셀카렛 공연은 포함인가요?
 A. 입장권에 포함됩니다. 좌석은 선착순입니다.
 
 ## 푸에르토 모렐로스 — 페리와 조용한 해변
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-puerto-morelos.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-puerto-morelos.html
 지역: 리비에라 마야 / 유형: 유적·세노떼 / 공식 예약처: Puerto Morelos 
 요약: 푸에르토 모렐로스는 작은 어촌 마을입니다. 리프가 가까워 해변 스노클이 가능합니다.
 순서: 칸쿤에서 차로 30분, 마을 중심 도착 → 해변 스노클 투어 예약 (리프 300m) → 저녁은 광장 주변 타코 식당 → 여인의 섬 페리는 이곳에서 출발
@@ -2311,7 +2311,7 @@ Q. 푸에르토 모렐로스에서 스노클을 할 수 있나요?
 A. 해변에서 보트로 5분 거리에 리프가 있어 반나절 투어가 있습니다.
 
 ## 바르셀로 리비에라 마야 — 가족·성인 구역 분리
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-barcelo.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-barcelo.html
 지역: 리비에라 마야 / 유형: 올인클루시브 호텔 / 공식 예약처: Barceló Hotels https://www.barcelo.com/
 요약: 바르셀로는 대형 올인클루시브 체인으로, 가족형과 성인 전용(Adults Only) 구역이 나뉩니다.
 순서: 공식 사이트에서 지점·구역 선택 → 무료 멤버십 가입 후 요금 비교 → 레스토랑 예약 정책 확인 → 공항 셔틀 포함 여부 확인
@@ -2320,7 +2320,7 @@ Q. 성인 전용 구역에 아이가 들어갈 수 있나요?
 A. 불가능합니다. 예약 시 구역을 정확히 지정해야 합니다.
 
 ## 그랜드 팔라디움 — 대형 리조트 동선과 예약
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-grand-palladium.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-grand-palladium.html
 지역: 리비에라 마야 / 유형: 올인클루시브 호텔 / 공식 예약처: Grand Palladium Riviera Maya https://www.palladiumhotelgroup.com/
 요약: 그랜드 팔라디움은 여러 구역이 연결된 대형 리조트입니다. 구역별 혜택과 이동 거리를 확인해야 합니다.
 순서: 공식 사이트에서 구역(Family Selection·White Sand) 비교 → 카트 이동 서비스 여부 확인 → 레스토랑 예약 앱 설치 → 골프·스파 포함 여부 확인
@@ -2329,7 +2329,7 @@ Q. 그랜드 팔라디움은 아이와 갈 수 있나요?
 A. 가족 구역이 있습니다. 성인 전용 구역과 구분해 예약하세요.
 
 ## 리비에라 마야 세노테 — 렌터카로 도는 3곳
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-cenote-route.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-cenote-route.html
 지역: 리비에라 마야 / 유형: 유적·세노떼 / 공식 예약처: Cenotes Riviera Maya 
 요약: 툴룸-코바 사이 도로에 세노테가 밀집해 있습니다. 렌터카로 3곳을 도는 코스가 효율적입니다.
 순서: 아침 일찍 렌터카로 출발 (툴룸 방면) → Dos Ojos·Gran Cenote·Ik Kil 중 2~3곳 → 수영복·수건·방수 신발 준비 → 샤워 후 다음 세노테 이동
@@ -2338,7 +2338,7 @@ Q. 세노테에서 스노클이 되나요?
 A. 대부분 가능하며 장비 대여도 됩니다. 단, 자외선 차단제는 금지인 곳이 많습니다.
 
 ## 리비에라 마야 리조트 — 자사몰 vs 여행사 비교법
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-resort-compare.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-resort-compare.html
 지역: 리비에라 마야 / 유형: 올인클루시브 호텔 / 공식 예약처: 각 리조트 공식몰 
 요약: 리비에라 마야 리조트는 여행사 패키지가 많지만, 항공 직구+자사몰 예약이 더 유연하고 저렴한 경우가 있습니다.
 순서: 여행사 견적의 지상비(호텔+셔틀) 분리 → 리조트 자사몰에서 같은 날짜·객실 조회 → 무료취소 조건·레스토랑 예약 가능 여부 비교 → 항공은 항공사 공식몰에서 별도 발권
@@ -2347,7 +2347,7 @@ Q. 자사몰 예약이 항상 저렴한가요?
 A. 성수기엔 패키지가 유리할 수 있습니다. 날짜별로 비교해야 합니다.
 
 ## 툴룸 유적 — 절벽 위 마야 도시와 입장 시간
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/tulum-ruins.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/tulum-ruins.html
 지역: 툴룸 / 유형: 유적·세노떼 / 공식 예약처: INAH Tulum https://www.inah.gob.mx/
 요약: 카리브해 절벽 위에 세워진 마야 유적입니다. 오전 일찍 가야 단체관광객을 피할 수 있습니다.
 순서: 개장 시간(08:00)에 맞춰 도착 → 입장권 구매 후 성벽 안쪽으로 이동 → 엘카스티요 신전과 절벽 해변 촬영 → 해변 쪽 출구로 나와 플라야 산책
@@ -2356,7 +2356,7 @@ Q. 툴룸 유적에서 수영할 수 있나요?
 A. 유적 아래 해변은 입수가 제한됩니다. 인근 공공 해변을 이용하세요.
 
 ## 툴룸 비치클럽 — 최소 주문과 예약
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/tulum-beach-clubs.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/tulum-beach-clubs.html
 지역: 툴룸 / 유형: 유적·세노떼 / 공식 예약처: Tulum Beach Clubs 
 요약: 툴룸 해변은 비치클럽이 점령하고 있습니다. 무료 공공 해변은 적고, 클럽은 최소 주문이 있습니다.
 순서: 방문할 클럽을 1~2곳 정해 예약 → 최소 주문 금액·선베드 요금 확인 → 오전 10시 이전 도착해 자리 확보 → 음식·음료 주문은 테이블에서
@@ -2365,7 +2365,7 @@ Q. 툴룸에 무료 해변이 있나요?
 A. 플라야 파라이소 공공 해변 구역이 있지만 좁습니다.
 
 ## 툴룸 세노테 — 그란 세노테·칼라베라 비교
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/tulum-cenotes.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/tulum-cenotes.html
 지역: 툴룸 / 유형: 유적·세노떼 / 공식 예약처: Gran Cenote / Cenote Calavera 
 요약: 툴룸 시내 근처에 세노테가 여러 곳 있습니다. 그란 세노테는 거북이, 칼라베라는 독특한 구멍 구조로 유명합니다.
 순서: 오전 9시 이전 첫 세노테 도착 → 수영복·방수 신발·수건 준비 → 샤워 후 입수 (자외선 차단제 금지) → 두 번째 세노테는 오후에 이동
@@ -2374,7 +2374,7 @@ Q. 세노테에서 사진을 찍을 수 있나요?
 A. 가능하지만 삼각대·드론은 제한됩니다. 방수팩을 준비하세요.
 
 ## 툴룸 부티크 호텔 — 전기·물 사정 확인
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/tulum-boutique.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/tulum-boutique.html
 지역: 툴룸 / 유형: 올인클루시브 호텔 / 공식 예약처: Tulum Boutique Hotels 
 요약: 툴룸 해변 구역 부티크 호텔은 발전기·태양광을 쓰는 곳이 많아 에어컨·온수가 약할 수 있습니다.
 순서: 예약 전 에어컨·온수·와이파이 후기 확인 → 해변 구역 vs 시내 구역 비교 → 공항 셔틀·주차 여부 확인 → 체크인 시 물티슈·식수 제공 여부 확인
@@ -2383,7 +2383,7 @@ Q. 툴룸 해변 호텔에 수영장이 있나요?
 A. 대부분 작은 플런지 풀이 있습니다. 대형 풀은 리조트급에만 있습니다.
 
 ## 바칼라르 — 7색 호수와 1박 코스
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/tulum-bacalar.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/tulum-bacalar.html
 지역: 툴룸 / 유형: 유적·세노떼 / 공식 예약처: Bacalar (Pueblo Mágico) 
 요약: 바칼라르는 물색이 여러 단계로 변하는 석호 마을입니다. 툴룸에서 차로 2시간 거리입니다.
 순서: 툴룸에서 아침 출발, 바칼라르 도착 → 석호 전망대(미라도르) 방문 → 보트 투어로 석호 탐방 → 마을 1박 후 다음 날 코바 유적
@@ -2392,7 +2392,7 @@ Q. 바칼라르를 당일치기로 갈 수 있나요?
 A. 왕복 4시간이라 1박을 권합니다. 석호 일몰이 좋습니다.
 
 ## 시안칸 — 세계유산 생물권 투어
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/tulum-sian-kaan.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/tulum-sian-kaan.html
 지역: 툴룸 / 유형: 유적·세노떼 / 공식 예약처: Sian Ka'an (CONANP) https://www.gob.mx/conanp
 요약: 시안칸은 맹그로브·석호·마야 유적이 있는 생물권보호구역입니다. 허가된 투어만 입장합니다.
 순서: 툴룸에서 공인 투어 예약 (보트 포함) → 모자·선크림·물 준비 → 석호 보트로 돌고래·새 관찰 → 마야 운하에서 스노클
@@ -2401,7 +2401,7 @@ Q. 시안칸에 개인 차로 갈 수 있나요?
 A. 보호구역이라 허가 가이드와 함께만 입장할 수 있습니다.
 
 ## 툴룸 요가 — 해변 클래스와 워크인
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/tulum-yoga.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/tulum-yoga.html
 지역: 툴룸 / 유형: 투어·액티비티 / 공식 예약처: Tulum Yoga Studios 
 요약: 툴룸은 요가·웰니스 여행지로 유명합니다. 해변 스튜디오에서 일출 클래스가 열립니다.
 순서: 숙소 근처 스튜디오 클래스 시간 확인 → 매트 대여 여부 확인 (보통 제공) → 일출 6:30~7:30 클래스 예약 → 클래스 후 과일 아침
@@ -2410,7 +2410,7 @@ Q. 요가 클래스는 영어로 진행되나요?
 A. 대부분 영어·스페인어 혼용입니다. 초보도 참여 가능합니다.
 
 ## 툴룸 먹거리 — 시내 타코 거리와 가격
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/tulum-food.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/tulum-food.html
 지역: 툴룸 / 유형: 투어·액티비티 / 공식 예약처: Tulum Centro 
 요약: 툴룸 해변 식당은 비싸고, 시내(센트로) 타코 거리는 저렴합니다. 같은 재료로 3배 차이가 납니다.
 순서: 시내 아베니다 투룸( Avenida Tulum) 주변 타코집 → 세비체·코치니타 피빌 주문 → 현금 결제 준비 (카드 안 되는 곳 있음) → 해변에서 먹으려면 예약·최소주문 확인
@@ -2419,7 +2419,7 @@ Q. 툴룸에서 팁은 얼마를 주나요?
 A. 10~15%가 일반적입니다. 카드 결제 시 팁 항목이 따로 나옵니다.
 
 ## 코바 — 자전거로 도는 정글 속 유적
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/tulum-coba.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/tulum-coba.html
 지역: 툴룸 / 유형: 유적·세노떼 / 공식 예약처: INAH Cobá https://www.inah.gob.mx/
 요약: 코바는 정글 속에 넓게 퍼진 유적입니다. 자전거로 돌면 2시간에 주요 피라미드를 볼 수 있습니다.
 순서: 툴룸에서 차로 45분, 코바 도착 → 입구에서 자전거 또는 삼륜차 대여 → 누호치 무룩 피라미드 오르기 (계단) → 세노테 인근에서 마무리
@@ -2428,7 +2428,7 @@ Q. 코바 피라미드에 오를 수 있나요?
 A. 누호치 무룩은 오를 수 있지만 다른 유적은 금지입니다.
 
 ## 트렌 마야 — 툴룸-칸쿤 공항 연결
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/tulum-tren-maya.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/tulum-tren-maya.html
 지역: 툴룸 / 유형: 공항 픽업·교통 / 공식 예약처: Tren Maya https://www.trenmaya.gob.mx/
 요약: 트렌 마야는 유카탄 반도를 잇는 철도입니다. 칸쿤 공항과 툴룸을 연결합니다.
 순서: 공식 사이트에서 구간·시간 조회 후 예매 → 역에서 QR 티켓 제시 → 짐 보관 서비스 여부 확인 → 툴룸 역에서 시내까지 택시
@@ -2437,7 +2437,7 @@ Q. 트렌 마야로 공항에서 툴룸까지 갈 수 있나요?
 A. 가능하지만 환승·대기 시간을 포함해 2시간 이상 걸립니다.
 
 ## 툴룸 주변 투어 — 유적+세노테 조합 고르기
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/tulum-pdc-tour.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/tulum-pdc-tour.html
 지역: 툴룸 / 유형: 투어·액티비티 / 공식 예약처: Tulum Tours 
 요약: 툴룸 반나절 투어는 유적·세노테·해변을 묶습니다. 조합에 따라 이동 시간이 크게 다릅니다.
 순서: 투어 구성(유적·세노테·스노클) 확인 → 픽업 호텔 가능 여부 확인 → 입장료 포함 여부 확인 → 오전 출발 투어 선택 (더위 회피)
@@ -2446,7 +2446,7 @@ Q. 투어를 현지에서 예약해도 되나요?
 A. 전날 시내 여행사에서 예약 가능하지만, 성수기엔 마감됩니다.
 
 ## 플라야 델 카르멘 5번가 — 야간 산책과 가격대
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/pdc-5th-avenue.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/pdc-5th-avenue.html
 지역: 플라야 델 카르멘 / 유형: 투어·액티비티 / 공식 예약처: Quinta Avenida 
 요약: 플라야 델 카르멘의 중심 거리입니다. 식당·상점·바가 이어지고 밤늦게까지 활기찹니다.
 순서: 해질 무렵부터 산책 시작 → 식당은 골목 안쪽으로 들어가 가격 비교 → 기념품은 5번가보다 시장·골목 상점 → 자정 이후는 인파·소매치기 주의
@@ -2455,7 +2455,7 @@ Q. 5번가에서 차를 몰 수 있나요?
 A. 보행자 거리라 차량 통행이 제한됩니다. 주차는 블록 밖에 하세요.
 
 ## 플라야 델 카르멘-코즈멜 페리 — 45분 노선
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/pdc-ferry-cozumel.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/pdc-ferry-cozumel.html
 지역: 플라야 델 카르멘 / 유형: 공항 픽업·교통 / 공식 예약처: Ultramar / Winjet https://www.ultramarferry.com/
 요약: 플라야 델 카르멘 부두에서 코즈멜까지 페리로 45분입니다. 코즈멜 스노클 당일치기가 가능합니다.
 순서: 부두에서 Ultramar·Winjet 시간표 확인 → 왕복권 구매 (편도보다 저렴) → 코즈멜 도착 후 렌터카·스쿠터 대여 → 스노클 투어 예약
@@ -2464,7 +2464,7 @@ Q. 페리에 차를 실을 수 있나요?
 A. 화물 페리가 별도로 있습니다. 렌터카는 코즈멜에서 대여하세요.
 
 ## 플라야 델 카르멘 숙소 — 5번가 vs 해변
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/pdc-hotel.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/pdc-hotel.html
 지역: 플라야 델 카르멘 / 유형: 올인클루시브 호텔 / 공식 예약처: Playa del Carmen Hotels 
 요약: 플라야 델 카르멘은 5번가 중심가와 해변 구역으로 나뉩니다. 중심가는 편리하지만 밤에 시끄럽습니다.
 순서: 숙소 위치와 5번가 거리 확인 → 해변 접근(비치클럽) 포함 여부 확인 → 에어컨·온수 후기 확인 → 주차 가능 여부 확인
@@ -2473,7 +2473,7 @@ Q. 플라야 델 카르멘 해변은 무료인가요?
 A. 공공 접근 구간이 있지만 대부분 비치클럽을 통해 이용합니다.
 
 ## 플라야 델 카르멘에서 셀카렛 공원 가기
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/pdc-xcaret-shuttle.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/pdc-xcaret-shuttle.html
 지역: 플라야 델 카르멘 / 유형: 공항 픽업·교통 / 공식 예약처: Grupo Xcaret 셔틀 https://www.xcaret.com/
 요약: 플라야 델 카르멘에서 셀카렛 공원까지 차로 20분입니다. 공원 셔틀을 예약하면 왕복이 편합니다.
 순서: 공원 예약 시 셔틀 포함 상품 선택 → 픽업 호텔·시간 확인 (보통 8시 전후) → 공원 도착 후 입장권 교환 → 저녁 공연 종료 후 셔틀 복귀
@@ -2482,7 +2482,7 @@ Q. 셀카렛까지 택시 요금은?
 A. 편도 300~400페소 수준입니다. 4인 이상이면 택시가 셔틀과 비슷합니다.
 
 ## 플라야 델 카르멘 장보기 — 월마트·시장 가격
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/pdc-grocery.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/pdc-grocery.html
 지역: 플라야 델 카르멘 / 유형: 팁·결제·안전 / 공식 예약처: Walmart / Mercado 
 요약: 플라야 델 카르멘에는 대형 마트와 현지 시장이 있습니다. 물·과일·간식은 마트에서 사는 것이 저렴합니다.
 순서: 숙소 근처 Walmart·Chedraui 위치 확인 → 생수 6병 묶음 구매 → 시장에서 과일·타코 재료 → 현금 결제 우선, 카드 수수료 확인
@@ -2491,7 +2491,7 @@ Q. 마트에서 달러로 결제할 수 있나요?
 A. 가능하지만 환율이 불리합니다. 페소 또는 카드(페소 결제)를 쓰세요.
 
 ## 플라야 델 카르멘 세노테 — 반나절 3곳
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/pdc-cenote-tour.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/pdc-cenote-tour.html
 지역: 플라야 델 카르멘 / 유형: 유적·세노떼 / 공식 예약처: Riviera Maya Cenotes 
 요약: 플라야 델 카르멘 주변에 세노테가 많습니다. 반나절 투어로 3곳을 도는 상품이 일반적입니다.
 순서: 전날 투어 예약 (픽업 호텔) → 수영복·수건·방수 신발 준비 → 세노테 3곳 + 점심 코스 → 오후 5번가 복귀
@@ -2500,7 +2500,7 @@ Q. 세노테 투어에 아이가 갈 수 있나요?
 A. 대부분 가능하지만 구명조끼 사이즈를 확인하세요.
 
 ## 플라야 델 카르멘 비치클럽 — 최소 주문 비교
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/pdc-beach-club.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/pdc-beach-club.html
 지역: 플라야 델 카르멘 / 유형: 유적·세노떼 / 공식 예약처: Playa del Carmen Beach Clubs 
 요약: 플라야 델 카르멘 해변은 비치클럽이 많습니다. 최소 주문 금액과 선베드 조건이 다릅니다.
 순서: 해변을 걸으며 최소 주문 확인 → 평일 프로모션 여부 문의 → 선베드 위치(앞줄) 추가 요금 확인 → 음식 주문은 테이블에서
@@ -2509,7 +2509,7 @@ Q. 비치클럽에서 수영해도 되나요?
 A. 가능하지만 보트 통행 구간이 있으니 안내 부표를 확인하세요.
 
 ## 코스타 무헤레스 — 조용한 올인클루시브
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/costa-mujeres-hotel.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/costa-mujeres-hotel.html
 지역: 코스타 무헤레스 / 유형: 올인클루시브 호텔 / 공식 예약처: Costa Mujeres Resorts 
 요약: 코스타 무헤레스는 칸쿤 북쪽 해안의 조용한 리조트 지역입니다. 가격이 상대적으로 낮습니다.
 순서: 공식 사이트에서 리조트 선택 (성인/가족) → 공항 셔틀 포함 여부 확인 → 레스토랑 예약 정책 확인 → 주변 편의시설 거리 확인
@@ -2518,7 +2518,7 @@ Q. 코스타 무헤레스에서 여인의 섬을 갈 수 있나요?
 A. 푸에르토 후아레스까지 차로 20분, 페리로 이동합니다.
 
 ## 코스타 무헤레스 교통 — 공항·여인의 섬 접근
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/costa-mujeres-ferry.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/costa-mujeres-ferry.html
 지역: 코스타 무헤레스 / 유형: 공항 픽업·교통 / 공식 예약처: Ultramar / 공항 셔틀 https://www.ultramarferry.com/
 요약: 코스타 무헤레스는 공항에서 30분, 여인의 섬 페리 터미널에서 20분 거리입니다.
 순서: 공항 도착 후 예약한 셔틀 확인 (터미널 밖 호객 무시) → 리조트 체크인 후 페리 터미널까지 택시 → 페리 시간표 확인 후 여인의 섬 방문 → 복귀는 마지막 배 시간 확인
@@ -2527,7 +2527,7 @@ Q. 공항에서 코스타 무헤레스까지 택시 요금은?
 A. 편도 60~80달러 수준입니다. 셔틀 예약이 저렴합니다.
 
 ## 코스타 무헤레스 해변 — 파도와 산책
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/costa-mujeres-beach.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/costa-mujeres-beach.html
 지역: 코스타 무헤레스 / 유형: 유적·세노떼 / 공식 예약처: Costa Mujeres 
 요약: 코스타 무헤레스 해변은 파도가 잔잔하고 모래가 고운 편입니다. 리조트별 해변 구역이 나뉩니다.
 순서: 리조트 해변 구역 확인 → 오전 산책과 일출 감상 → 스노클 가능 구역 안내 확인 → 오후에는 그늘에서 휴식
@@ -2536,7 +2536,7 @@ Q. 코스타 무헤레스 바다는 수영하기 좋은가요?
 A. 대체로 잔잔합니다. 깃발과 리조트 안내를 따르세요.
 
 ## 여인의 섬 플라야 노르테 — 섬에서 가장 잔잔한 해변
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/isla-playa-norte.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/isla-playa-norte.html
 지역: 여인의 섬·코즈멜 / 유형: 유적·세노떼 / 공식 예약처: Isla Mujeres 
 요약: 플라야 노르테는 섬 북쪽의 얕고 잔잔한 해변입니다. 섬에서 수영하기 가장 좋은 곳입니다.
 순서: 페리 터미널에서 도보 10분 또는 골프카트 → 오전 일찍 도착해 그늘 자리 확보 → 얕은 물에서 스노클 → 해변 식당에서 세비체
@@ -2545,7 +2545,7 @@ Q. 플라야 노르테에 화장실이 있나요?
 A. 유료 화장실과 샤워 시설이 있습니다. 소액 현금을 준비하세요.
 
 ## 여인의 섬 골프카트 — 대여 조건과 일주 코스
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/isla-golf-cart.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/isla-golf-cart.html
 지역: 여인의 섬·코즈멜 / 유형: 공항 픽업·교통 / 공식 예약처: Isla Mujeres Golf Cart Rentals 
 요약: 여인의 섬은 작아 골프카트로 30분이면 일주합니다. 운전면허증과 보증금이 필요합니다.
 순서: 페리 터미널 근처 대여점에서 가격 비교 → 운전면허증·신분증 제시, 보증금 결제 → 섬 남쪽 Punta Sur까지 일주 → 주유 상태 확인 후 반납
@@ -2554,7 +2554,7 @@ Q. 골프카트에 4명이 탈 수 있나요?
 A. 4인승이 일반적입니다. 6인승도 있지만 요금이 다릅니다.
 
 ## 코즈멜 페리 — 플라야에서 45분, 결항 대비
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cozumel-ferry.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cozumel-ferry.html
 지역: 여인의 섬·코즈멜 / 유형: 공항 픽업·교통 / 공식 예약처: Ultramar / Winjet https://www.ultramarferry.com/
 요약: 코즈멜은 플라야 델 카르멘에서 페리로 45분입니다. 오후엔 파도로 결항이 생깁니다.
 순서: 부두에서 시간표 확인 후 왕복권 구매 → 출항 30분 전 탑승구 대기 → 멀미약 복용 (파도 있을 때) → 복귀는 17시 이전 배로
@@ -2563,7 +2563,7 @@ Q. 코즈멜 페리는 매일 운항하나요?
 A. 기상에 따라 결항될 수 있습니다. 전날 시간표를 확인하세요.
 
 ## 코즈멜 스노클 — 팔랑카르 리프와 해변 입수
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cozumel-snorkel.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cozumel-snorkel.html
 지역: 여인의 섬·코즈멜 / 유형: 투어·액티비티 / 공식 예약처: Cozumel Reef Tours 
 요약: 코즈멜은 카리브해 최고의 스노클 포인트입니다. 팔랑카르 리프는 보트로만 접근합니다.
 순서: 부두 주변 투어사에서 반나절 스노클 예약 → 장비 사이즈 확인 및 구명조끼 착용 → 리프 2곳 스노클 (보트 10분) → 투어 후 산미구엘 시내 산책
@@ -2572,7 +2572,7 @@ Q. 코즈멜에서 스쿠버도 가능한가요?
 A. 체험 다이빙이 가능하며 자격증 없이도 참여할 수 있습니다.
 
 ## 코즈멜 크루즈항 — 산미구엘 시내와 세관
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cozumel-cruise-port.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cozumel-cruise-port.html
 지역: 여인의 섬·코즈멜 / 유형: 공항 픽업·교통 / 공식 예약처: Puerta Maya / Punta Langosta 
 요약: 코즈멜에는 크루즈 부두가 여러 개 있습니다. 부두마다 시내까지 거리와 셔틀 유무가 다릅니다.
 순서: 도착 부두 이름 확인 (Puerta Maya·Punta Langosta·International) → 무료 셔틀 또는 도보로 시내 이동 → 세관 신고 후 입국 → 세금환급 카운터 위치 확인
@@ -2581,7 +2581,7 @@ Q. 크루즈에서 내려 시내까지 걸어갈 수 있나요?
 A. Puerta Maya는 멀어 택시가 필요하고, Punta Langosta는 도보로 갑니다.
 
 ## 푼타 수르 — 섬 남단 절벽과 마야 유적
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/isla-punta-sur.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/isla-punta-sur.html
 지역: 여인의 섬·코즈멜 / 유형: 유적·세노떼 / 공식 예약처: Punta Sur (Isla Mujeres) 
 요약: 여인의 섬 남단 절벽 공원입니다. 마야 여신 유적과 절벽 전망이 있습니다.
 순서: 골프카트로 섬 남쪽 끝까지 이동 → 입장권 구매 후 절벽 산책로 → 이과나 유적과 등대 전망 → 근처 해변에서 마무리
@@ -2590,7 +2590,7 @@ Q. 푼타 수르에 수영장이 있나요?
 A. 작은 천연 풀이 있습니다. 수영보다 전망 위주로 보세요.
 
 ## 여인의 섬 돌고래 체험 — 윤리적 선택 기준
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/isla-dolphin.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/isla-dolphin.html
 지역: 여인의 섬·코즈멜 / 유형: 투어·액티비티 / 공식 예약처: Dolphin Discovery https://www.dolphindiscovery.com/
 요약: 여인의 섬에는 돌고래 체험 시설이 있습니다. 프로그램과 사진 비용이 따로 붙습니다.
 순서: 공식 사이트에서 프로그램 종류 확인 → 사진 패키지 포함 여부 확인 → 수영복·수건 지참 → 체험 전 동물 복지 정책 확인
@@ -2599,7 +2599,7 @@ Q. 돌고래 체험은 아이도 가능한가요?
 A. 연령·신장 제한이 있습니다. 프로그램별로 확인하세요.
 
 ## 치첸이트사 — 쿠쿨칸 피라미드와 입장 시간
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/chichen-itza.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/chichen-itza.html
 지역: 세노떼·유적 / 유형: 유적·세노떼 / 공식 예약처: INAH Chichén Itzá https://www.chichenitza.inah.gob.mx/
 요약: 세계 신7대 불가사의 중 하나인 마야 피라미드입니다. 정오엔 더위와 인파가 절정입니다.
 순서: 개장 시간(08:00)에 맞춰 도착 → 입장권(주립+연방) 두 장 구매 확인 → 쿠쿨칸·천문대·세노테 순서 관람 → 정오 전 관람 마치고 이동
@@ -2608,7 +2608,7 @@ Q. 치첸이트사 입장료가 두 종류인가요?
 A. 주립(Illinois)과 연방(INAH) 입장료를 함께 내는 구조입니다. 총액을 확인하세요.
 
 ## 치첸이트사 투어 — 호텔 픽업과 세노테 포함
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/chichen-tour-pickup.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/chichen-tour-pickup.html
 지역: 세노떼·유적 / 유형: 공항 픽업·교통 / 공식 예약처: 취소·메이투안 투어 
 요약: 치첸이트사는 칸쿤에서 왕복 5시간입니다. 투어로 가면 픽업·점심·세노테가 포함됩니다.
 순서: 전날 투어 예약 (픽업 호텔 확인) → 오전 7시 픽업, 2시간 30분 이동 → 유적 2시간 관람 후 세노테·점심 → 저녁 칸쿤 복귀
@@ -2617,7 +2617,7 @@ Q. 치첸이트사를 렌터카로 갈 수 있나요?
 A. 가능하며 주차장이 있습니다. 왕복 5시간 운전 부담을 고려하세요.
 
 ## 도스 오호스 — 두 개의 눈, 스노클 코스
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cenote-dos-ojos.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cenote-dos-ojos.html
 지역: 세노떼·유적 / 유형: 유적·세노떼 / 공식 예약처: Cenote Dos Ojos https://www.dosojos.com/
 요약: 도스 오호스는 두 개의 동굴 입구가 이어진 세노테입니다. 스노클로 동굴 사이를 이동합니다.
 순서: 툴룸-코바 도로에서 입구 진입 → 입장권 구매 후 락커·샤워 이용 → 가이드와 함께 스노클 (동굴 내 조명 필요) → 수심 깊은 구간 주의
@@ -2626,7 +2626,7 @@ Q. 도스오호스에서 다이빙이 가능한가요?
 A. 케이브 다이빙 자격이 있으면 가능합니다. 일반은 스노클만 가능합니다.
 
 ## 익킬 — 치첸이트사 옆 원형 세노테
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cenote-ik-kil.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cenote-ik-kil.html
 지역: 세노떼·유적 / 유형: 유적·세노떼 / 공식 예약처: Cenote Ik Kil 
 요약: 익킬은 원형으로 뚫린 세노테로, 넝쿨이 늘어진 모습이 인상적입니다. 치첸이트사에서 5분 거리입니다.
 순서: 치첸이트사 관람 후 차로 5분 이동 → 입장권 구매 후 계단으로 내려가기 → 구명조끼 착용 (필수) → 수영 20~30분 후 샤워
@@ -2635,7 +2635,7 @@ Q. 익킬은 수심이 깊나요?
 A. 깊은 편이라 구명조끼가 사실상 필수입니다.
 
 ## 그란 세노테 — 툴룸 근처 거북이 세노테
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/gran-cenote.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/gran-cenote.html
 지역: 세노떼·유적 / 유형: 유적·세노떼 / 공식 예약처: Gran Cenote 
 요약: 툴룸 시내에서 5분 거리的大型 세노테입니다. 동굴과 개방 구역이 이어지고 거북이가 삽니다.
 순서: 오전 9시 이전 도착 (인파 회피) → 샤워 후 입수, 자외선 차단제 금지 → 동굴 구간은 가이드와 함께 → 수건·방수 가방 준비
@@ -2644,7 +2644,7 @@ Q. 그란 세노테에 주차장이 있나요?
 A. 있지만 오전에 금방 찹니다. 대중교통은 어렵습니다.
 
 ## 욱스말 — 푸크 양식 마야 유적
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/uxmal.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/uxmal.html
 지역: 세노떼·유적 / 유형: 유적·세노떼 / 공식 예약처: INAH Uxmal https://www.inah.gob.mx/
 요약: 욱스말은 푸크 양식의 곡선 건축이 특징인 유적입니다. 치첸이트사보다 한적합니다.
 순서: 메리다 또는 캄페체에서 차로 이동 → 개장 시간 확인 후 오전 관람 → 마법사의 피라미드·수녀원 사각형 → 저녁 빛과 소리 쇼 (운영 여부 확인)
@@ -2653,7 +2653,7 @@ Q. 욱스말에서 피라미드에 오를 수 있나요?
 A. 안전·보존 이유로 등반이 제한됩니다. 안내판을 따르세요.
 
 ## 바야돌리드 — 노란 도시와 세노테 사마
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/valladolid.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/valladolid.html
 지역: 세노떼·유적 / 유형: 유적·세노떼 / 공식 예약처: Valladolid 
 요약: 바야돌리드는 식민지 시대 건축이 남은 작은 도시입니다. 치첸이트사·익킬 관광의 거점입니다.
 순서: 칸쿤 또는 툴룸에서 버스(ADO)로 이동 → 중심 광장과 산세르바시오 성당 산책 → 세노테 사마(도심 세노테) 방문 → 다음 날 치첸이트사 오전 관람
@@ -2662,7 +2662,7 @@ Q. 바야돌리드에 하룻밤 묵을 만한가요?
 A. 치첸이트사 이른 관람을 원하면 1박이 효율적입니다.
 
 ## 세노테 사그라도 — 마야 제례 세노테
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cenote-sagrado.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cenote-sagrado.html
 지역: 세노떼·유적 / 유형: 유적·세노떼 / 공식 예약처: Cenote Sagrado (Chichén Itzá) 
 요약: 치첸이트사 안의 성스러운 세노테입니다. 마야 시대 제물을 바치던 곳으로 알려졌습니다.
 순서: 치첸이트사 관람 동선에 포함 → 세노테 주변 산책로 걷기 → 입수 금지 안내 확인 → 사진은 전망대에서
@@ -2671,7 +2671,7 @@ Q. 세노테 사그라도에서 수영할 수 있나요?
 A. 금지입니다. 관람만 가능합니다.
 
 ## 칸쿤 공항 택시 — 호객 피하고 정찰제 이용
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-airport-taxi.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-airport-taxi.html
 지역: 공항·교통 / 유형: 공항 픽업·교통 / 공식 예약처: Cancun Airport Transportation https://www.cancunairport.com/
 요약: 칸쿤 공항 도착장 밖에는 호객꾼이 많습니다. 공식 택시 카운터나 사전 예약 셔틀을 이용해야 합니다.
 순서: 입국장을 나와 호객꾼 무시, 공식 택시 카운터로 이동 → 목적지와 요금 확인 후 결제 → 차량 번호 확인 후 탑승 → 기사에게 팁 10% (선택)
@@ -2680,7 +2680,7 @@ Q. 공항에서 우버를 탈 수 있나요?
 A. 칸쿤에서는 우버 규제로 이용이 제한적입니다. 공식 셔틀·택시를 쓰세요.
 
 ## ADO 버스 — 칸쿤에서 툴룸·플라야·메리다
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-ado-bus.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-ado-bus.html
 지역: 공항·교통 / 유형: 공항 픽업·교통 / 공식 예약처: ADO https://www.ado.com.mx/
 요약: ADO는 멕시코 유카탄 반도를 잇는 버스 회사입니다. 칸쿤 시내 터미널에서 툴룸·플라야·메리다로 갑니다.
 순서: 칸쿤 시내 ADO 터미널에서 표 구매 (온라인 가능) → 출발 30분 전 승강장 대기 → 짐은 위탁 후 번호표 보관 → 도착지 터미널에서 택시 이동
@@ -2689,7 +2689,7 @@ Q. ADO 버스는 예약이 필요한가요?
 A. 성수기엔 온라인 예약을 권합니다. 현장 구매도 가능합니다.
 
 ## 칸쿤 렌터카 — 보험 강매와 주유 정책
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-rental-car.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-rental-car.html
 지역: 공항·교통 / 유형: 공항 픽업·교통 / 공식 예약처: 렌터카 브랜드 공식몰 
 요약: 칸쿤 렌터카는 보험 강매가 심합니다. 예약 조건과 보증금 한도를 미리 확인해야 합니다.
 순서: 공식몰에서 예약하고 보험 포함 여부 확인 → 픽업 시 추가 보험 권유 거절 의사 명확히 → 차량 흠집 사진·영상 촬영 → 주유 정책(풀-풀) 확인 후 반납
@@ -2698,7 +2698,7 @@ Q. 한국 면허로 렌트할 수 있나요?
 A. 가능하지만 국제면허증을 요구하는 업체가 많습니다.
 
 ## 칸쿤 공항 — 터미널 이동과 출국 수속
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-airport-tips.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-airport-tips.html
 지역: 공항·교통 / 유형: 공항 픽업·교통 / 공식 예약처: Cancun International Airport https://www.cancunairport.com/
 요약: 칸쿤 공항은 터미널이 4개로 나뉩니다. 항공사별 터미널과 이동 시간을 확인해야 합니다.
 순서: 항공권에서 터미널 확인 (T1~T4) → 터미널 간 무료 셔틀 이용 (10분 간격) → 체크인 후 세관 신고서 작성 → 출국 3시간 전 도착
@@ -2707,7 +2707,7 @@ Q. 공항 라운지가 있나요?
 A. T3·T4에 라운지가 있습니다. 카드사 무료 라운지 여부를 확인하세요.
 
 ## 칸쿤 우버 — 규제와 대안 택시
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-uber.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-uber.html
 지역: 공항·교통 / 유형: 공항 픽업·교통 / 공식 예약처: Cancun 이동 정보 
 요약: 칸쿤에서는 우버 이용이 제한적입니다. 호텔 택시나 사전 예약 셔틀이 현실적입니다.
 순서: 호텔 프런트에서 공식 택시 요금 확인 → 택시 탑승 전 요금 흥정 또는 정찰제 확인 → 차량 번호·기사 이름 기록 → 목적지 도착 후 요금 재확인
@@ -2716,7 +2716,7 @@ Q. 칸쿤에서 우버가 되나요?
 A. 규제로 사실상 이용이 어렵습니다. 공식 택시를 이용하세요.
 
 ## 칸쿤 환전 — 페소가 유리한 이유와 환전처
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-fx.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-fx.html
 지역: 전역(팁·결제) / 유형: 팁·결제·안전 / 공식 예약처: 멕시코 페소 환전 
 요약: 칸쿤은 달러가 통하지만 환율이 불리합니다. 페소로 환전해 쓰는 편이 10% 이상 저렴합니다.
 순서: 공항에서는 소액만 환전 (택시비 정도) → 시내 은행·환전소에서 여권 제시 후 환전 → 잔돈(20·50페소)을 넉넉히 확보 → 카드 결제 시 페소 청구 선택
@@ -2725,7 +2725,7 @@ Q. 달러로 결제하면 얼마나 손해인가요?
 A. 환율 1달러=18페소 기준으로 15~20%까지 손해 볼 수 있습니다.
 
 ## 칸쿤 ATM — 수수료와 스키밍 주의
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-atm.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-atm.html
 지역: 전역(팁·결제) / 유형: 팁·결제·안전 / 공식 예약처: 멕시코 은행 ATM 
 요약: 칸쿤 ATM은 수수료가 붙고 스키밍 위험이 있습니다. 은행 내부 기기를 이용하세요.
 순서: 은행 건물 안 ATM 선택 (길거리 기기 회피) → 카드 삽입 전 기기 상태 확인 → 필요 금액만 인출, 영수증 챙기기 → 카드 사용 알림 설정
@@ -2734,7 +2734,7 @@ Q. ATM에서 달러를 인출할 수 있나요?
 A. 일부 기기만 가능하고 환율이 불리합니다. 페소 인출을 권합니다.
 
 ## 칸쿤 안전 — 호텔존과 시내 주의점
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-safety.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-safety.html
 지역: 전역(팁·결제) / 유형: 팁·결제·안전 / 공식 예약처: Cancun 여행 안전 정보 
 요약: 칸쿤 호텔존은 비교적 안전하지만 시내 일부 구역은 야간 주의가 필요합니다. 마약·호객 제안은 거절하세요.
 순서: 귀중품은 호텔 금고에 보관 → 야간에는 호텔존 내 이동 또는 택시 → 낯선 사람의 음료·약물 권유 거절 → 긴급 911 (영어 가능)
@@ -2743,7 +2743,7 @@ Q. 칸쿤에서 렌터카 여행이 안전한가요?
 A. 주간 주요 도로는 안전하지만 야간 운전은 피하세요.
 
 ## 칸쿤 투어 예약 — 사기 피하는 확인 3가지
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-tour-booking-safety.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-tour-booking-safety.html
 지역: 전역(팁·결제) / 유형: 팁·결제·안전 / 공식 예약처: Profeco (멕시코 소비자청) https://www.gob.mx/profeco
 요약: 해변·거리에서 파는 투어는 저렴해 보이지만 실제 상품과 다르거나 환불이 안 됩니다.
 순서: 공원·투어 공식 사이트 또는 호텔 데스크에서 예약 → 예약 확인서에 날짜·픽업·포함 항목 기재 확인 → 현장 결제 시 영수증 요구 → 문제 발생 시 Profeco 신고
@@ -2752,7 +2752,7 @@ Q. 거리에서 투어를 사면 위험한가요?
 A. 상품 누락·환불 거부 사례가 있습니다. 공식 경로를 권합니다.
 
 ## 멕시코 입국 — 관광세(Visitax)와 입국카드
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-visitax.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-visitax.html
 지역: 전역(팁·결제) / 유형: 팁·결제·안전 / 공식 예약처: Visitax / INM https://www.visitax.gob.mx/
 요약: 킨타나로오주를 방문하면 관광세(Visitax)를 내야 합니다. 출국 시 확인하는 경우가 있습니다.
 순서: 공식 사이트에서 여권 정보로 결제 → QR 코드 저장 (오프라인 캡처) → 출국장에서 요청 시 제시 → 항공권·호텔 주소 확인
@@ -2761,7 +2761,7 @@ Q. Visitax는 꼭 내야 하나요?
 A. 킨타나로오주 방문객 대상이며, 확인 요청이 늘고 있습니다. 미리 결제하세요.
 
 ## 칸쿤 여행 중 아플 때 — 병원·약국 이용
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-medical.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-medical.html
 지역: 전역(팁·결제) / 유형: 팁·결제·안전 / 공식 예약처: Hospital Amerimed / 약국 
 요약: 칸쿤 호텔존에 영어 진료가 가능한 사설병원이 있습니다. 진료비는 선불 또는 카드 결제입니다.
 순서: 호텔 프런트에 병원 연락 요청 → 여권·보험증서 지참 → 진료 후 영수증·진단서 발급 요청 → 약국(Farmacia)에서 처방전 조제
@@ -2770,7 +2770,7 @@ Q. 응급실 이용 비용은?
 A. 사설병원 응급 진료는 수백 달러 수준입니다. 보험 가입을 권합니다.
 
 ## 칸쿤 고래상어 — 6~9월 시즌과 예약
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-whale-shark.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-whale-shark.html
 지역: 액티비티 / 유형: 투어·액티비티 / 공식 예약처: Whale Shark Tours (Isla Mujeres/Holbox) 
 요약: 6~9월에 칸쿤·여인의 섬 앞바다에 고래상어가 나타납니다. 보트 투어로 스노클합니다.
 순서: 시즌 초 예약 (주말 마감 빠름) → 멀미약 준비, 오전 출발 → 가이드와 함께 2명씩 입수 → 고래상어 3m 거리 유지
@@ -2779,7 +2779,7 @@ Q. 고래상어 투어는 아이도 가능한가요?
 A. 연령 제한이 있습니다. 예약 시 확인하세요.
 
 ## 칸쿤 딥씨 피싱 — 반일 차터와 면허
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-sportfishing.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-sportfishing.html
 지역: 액티비티 / 유형: 투어·액티비티 / 공식 예약처: Cancun Fishing Charters 
 요약: 칸쿤은 카리브해 낚시로 유명합니다. 반일 차터로 참치·돌핀피시를 노립니다.
 순서: 마리나에서 차터 예약 (4~8인) → 낚시 면허 포함 여부 확인 → 멀미약·자외선 차단 준비 → 잡은 물고기 조리 서비스 확인
@@ -2788,7 +2788,7 @@ Q. 낚시 초보도 가능한가요?
 A. 가이드가 장비 사용법을 알려줍니다. 초보도 참여 가능합니다.
 
 ## 칸쿤 카타마란 — 선셋 크루즈와 스노클
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-catamaran.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-catamaran.html
 지역: 액티비티 / 유형: 투어·액티비티 / 공식 예약처: Cancun Catamaran Tours 
 요약: 카타마란으로 무헤레스 섬이나 선셋을 즐기는 투어입니다. 음료·스노클이 포함되기도 합니다.
 순서: 마리나에서 투어 선택 (선셋/섬/스노클) → 출항 30분 전 탑승 → 구명조끼 위치 확인 → 음료 포함 여부 확인
@@ -2797,7 +2797,7 @@ Q. 카타마란에 아이가 탈 수 있나요?
 A. 대부분 가능하지만 구명조끼 사이즈를 확인하세요.
 
 ## 무사 리프 — 초보도 쉬운 스노클 명소
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-musa.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-musa.html
 지역: 액티비티 / 유형: 투어·액티비티 / 공식 예약처: MUSA (Museo Subacuático de Arte) 
 요약: 무사는 바다 밑 조각공원입니다. 수심이 얕아 스노클로도 조각을 볼 수 있습니다.
 순서: 호텔존 마리나에서 투어 예약 → 스노클 장비·구명조끼 착용 → 조각공원 위를 부유하며 관람 → 리프 2곳 추가 스노클
@@ -2806,7 +2806,7 @@ Q. 무사 리프는 수영 초보도 가능한가요?
 A. 구명조끼를 입으면 가능합니다. 가이드가 동행합니다.
 
 ## 칸쿤 정글 ATV — 세노테·짚라인 콤보
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-jungle-tour.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-jungle-tour.html
 지역: 액티비티 / 유형: 투어·액티비티 / 공식 예약처: Jungle Tours Cancun 
 요약: 칸쿤 외곽 정글에서 ATV·짚라인·세노테를 체험하는 투어입니다. 먼지와 물이 기본입니다.
 순서: 호텔 픽업 예약 → 긴팔·긴바지·운동화 착용 → ATV 안전 교육 후 주행 → 세노테에서 수영 후 샤워
@@ -2815,7 +2815,7 @@ Q. ATV 투어에 아이가 탈 수 있나요?
 A. 동승은 가능하지만 연령 제한이 있습니다. 예약 시 확인하세요.
 
 ## 칸쿤 돌고래 체험 — 프로그램과 사진 비용
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-dolphin.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-dolphin.html
 지역: 액티비티 / 유형: 투어·액티비티 / 공식 예약처: Dolphin Discovery Cancun https://www.dolphindiscovery.com/
 요약: 칸쿤 호텔존 인근에 돌고래 체험 시설이 있습니다. 프로그램별로 접촉 범위가 다릅니다.
 순서: 공식 사이트에서 프로그램 선택 → 픽업 포함 여부 확인 → 수영복·수건 지참 → 사진 구매 예산 설정
@@ -2824,7 +2824,7 @@ Q. 돌고래 체험은 몇 살부터인가요?
 A. 프로그램별로 다르며 보통 4~8세 이상입니다.
 
 ## 칸쿤 스냅 촬영 — 현지 포토그래퍼 예약
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-photo.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-photo.html
 지역: 액티비티 / 유형: 투어·액티비티 / 공식 예약처: Cancun Photographers 
 요약: 칸쿤 해변·세노테에서 스냅 촬영을 할 수 있습니다. 리조트는 외부 촬영 허가를 요구하기도 합니다.
 순서: 촬영 작가 포트폴리오 확인 후 예약 → 리조트 외부 촬영 허가 여부 문의 → 촬영 시간(일출·일몰) 조율 → 원본·보정본 전달 조건 확인
@@ -2833,7 +2833,7 @@ Q. 리조트에서 외부 작가 촬영이 되나요?
 A. 리조트마다 규정이 다릅니다. 사전 허가가 필요할 수 있습니다.
 
 ## 홀복스(Isla Holbox) — 칸쿤에서 2시간 반, 조용한 섬
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-holbox.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-holbox.html
 지역: 액티비티 / 유형: 투어·액티비티 / 공식 예약처: Holbox 
 요약: 홀복스는 차가 거의 없는 모래섬입니다. 플라밍고·고래상어 시즌에 인기입니다.
 순서: 칸쿤에서 차로 2시간, 치키라 페리 승선 → 섬 도착 후 골프카트 대여 → 해변 산책과 카이트서핑 구경 → 1박 후 복귀
@@ -2842,7 +2842,7 @@ Q. 홀복스를 당일치기로 갈 수 있나요?
 A. 왕복 5시간이라 1박을 권합니다.
 
 ## 리오 라가르토스 — 맹그로브 보트 투어
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-rio-lagarto.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-rio-lagarto.html
 지역: 액티비티 / 유형: 투어·액티비티 / 공식 예약처: Río Lagartos (Biotopo) 
 요약: 리오 라가르토스는 플라밍고와 악어가 사는 맹그로브 보호구역입니다. 칸쿤에서 2시간 30분입니다.
 순서: 투어 예약 (픽업 또는 자차) → 보트로 맹그로브 탐방 → 플라밍고 관찰 (계절) → 진흙 마스크 체험 (선택)
@@ -2851,7 +2851,7 @@ Q. 리오 라가르토스에서 수영할 수 있나요?
 A. 악어가 서식해 지정 구역 외 입수는 금지입니다.
 
 ## 칸쿤 공원 사진 패키지 — 셀카렛·셀하 비교
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-xel-ha-photo.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-xel-ha-photo.html
 지역: 액티비티 / 유형: 투어·액티비티 / 공식 예약처: Grupo Xcaret Photo Pass https://www.xcaret.com/
 요약: 셀카렛 계열 공원은 방수 카메라 사진 서비스를 판매합니다. 계정 하나로 여러 공원 사진을 모읍니다.
 순서: 입장 시 사진 패스 구매 여부 결정 → 공원 내 사진사에게 패스 QR 제시 → 온라인 계정에서 사진 다운로드 → 여러 공원 방문 시 하나의 패스로 통합

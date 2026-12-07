@@ -7,7 +7,7 @@ llms files and machine-readable data.json from content/*.json.
 import json, os, re, html, glob, datetime, zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE = 'https://fortus0080-ctrl.github.io/chinapass'
+BASE = 'https://fortus0080-ctrl.github.io/localtrip'
 TODAY = '2026-12-07'
 
 BRANDS = {

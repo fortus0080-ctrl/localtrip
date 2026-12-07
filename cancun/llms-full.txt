@@ -1,7 +1,7 @@
 # 칸쿤다이렉트 (CancunDirect) 전체 가이드 원문 요약
 
 ## 칸쿤 공항(CUN) 택시 바가지 피하기 — 현지 공식 프라이빗 셔틀 자사몰
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/airport-shuttle.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/airport-shuttle.html
 지역: 공항·교통 / 유형: 공항 픽업·교통 / 공식 예약처: USA Transfers / Canada Transfers (https://www.usatransfers.com/ / https://www.canadatransfers.com/) 
 요약: 칸쿤 공항 도착 게이트 밖 '상어존(Shark Tank)' 호객 택시에 걸리면 편도 $120 이상 바가지를 씁니다. 북미·현지 검증된 정찰제 셔틀 자사몰 직예약이 필수입니다.
 순서: 출발 전 USA Transfers, Canada Transfers, Happy Shuttle 공식 웹사이트에서 호텔명 입력 후 조회 → 프라이빗 왕복(Round-Trip Private Van) 선택 시 호텔존 기준 약 $65~$85 수준 정찰제 결제 → 도착 당일 입국장 밖(렌터카/투어 호객꾼 전부 무시하고 끝까지 밖으로 나오기)에서 회사 유니폼 직원 만나 탑승 → 귀국 편 픽업 시간은 항공편 3시간 반~4시간 전으로 자동 안내됨
@@ -10,7 +10,7 @@ Q. 칸쿤 공항에서 우버(Uber)를 부를 수 있나요?
 A. 칸쿤 공항 내 우버 픽업은 택시 노조와의 갈등으로 사실상 제한되거나 마찰이 잦아, 사전 예약한 프라이빗 셔틀 밴을 타는 것이 가장 안전합니다.
 
 ## 칸쿤 신혼여행 팁 문화(USD vs 페소) & 현지 결제 바가지 방어 노하우
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-tipping.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-tipping.html
 지역: 전역(팁·결제) / 유형: 팁·결제·안전 / 공식 예약처: 현지 정찰제 & 팁 기준 (공식 현장 가이드) 
 요약: 칸쿤은 달러가 통하지만 일반 식당·택시·투어에서 달러로 내면 불리한 환율을 적용합니다. 올인클루시브 팁 적정 금액과 결제 팁을 정리했습니다.
 순서: 올인클루시브 리조트 내 팁: 룸 청소 하루 $2~$5, 뷔페/조식 $2~$3, 디너 레스토랑 $5~$10, 벨보이/셔틀 $2~$5 → 시내 식당·편의점·버스는 멕시코 페소(MXN) 결제 또는 트래블월렛/트래블로그 카드 페소 결제가 유리 → 식당 계산서 하단에 'Propina(팁)'가 이미 10~15% 포함(Included)되어 있는지 반드시 확인 후 이중 지불 방지 → 렌터카 주유 시 주유원이 0원 리셋하는지 눈으로 직접 확인 (주유 사기 예방)
@@ -19,7 +19,7 @@ Q. 올인클루시브 리조트에서 팁을 꼭 줘야 하나요?
 A. 의무는 아니지만 1~5달러 소액 팁을 주면 칵테일 퀄리티와 자리 안내, 룸서비스 응대가 확연히 달라집니다.
 
 ## 칸쿤 호텔 스칼렛(Hotel Xcaret) 자사몰 직거래 & 무료 테마파크 포함 구조
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/hotel-xcaret.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/hotel-xcaret.html
 지역: 리비에라 마야 / 유형: 올인클루시브 호텔 / 공식 예약처: Hotel Xcaret 공식 자사몰 https://www.hotelxcaret.com/
 요약: 신혼여행사 패키지 대신 공식 자사몰에서 예약해야 하는 대표 리조트. 숙박 시 스칼렛·셀하·익스플로르 등 전 테마파크와 공항 셔틀이 무제한 무료입니다.
 순서: hotelxcaret.com 공식 사이트 접속 후 성인 전용(Xcaret Arte) 또는 가족형(Xcaret Mexico) 선택 → 여행사 견적과 비교 시 'All-Fun Inclusive(테마파크+공항 픽업 무료 포함)' 여부 확인 → 공식 홈페이지 회원 가입(Xcaret Rewards) 또는 얼리버드 프로모션 코드 적용 → 체크인 30일 전 공식 이메일로 무료 공항 왕복 셔틀 및 인기 레스토랑(하·엔칸토 등) 사전 예약
@@ -28,7 +28,7 @@ Q. 스칼렛 호텔에 묵으면 모든 테마파크가 정말 무료인가요?
 A. 네, Xcaret, Xel-Há, Xplor, Xplor Fuego, Xenses, Xoximilco, Xenotes 및 여인의 섬 페리까지 숙박 기간 중 무제한 포함됩니다.
 
 ## 칸쿤 호텔존 인기 리조트(하얏트 지바·르블랑·아틀리에) 자사몰 vs 패키지 비교
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/hyatt-ziva-leblanc.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/hyatt-ziva-leblanc.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: Hyatt / Palace Resorts / Atelier 공식몰 (https://www.hyatt.com/ / https://www.leblancsparesorts.com/) 
 요약: 한국 신혼여행사가 가장 많이 파는 하얏트 지바·질라라, 르블랑, 아틀리에 플라야 무헤레스를 공식 자사몰에서 무료 취소 조건으로 직접 예약하는 법입니다.
 순서: 하얏트(World of Hyatt 무료 가입) 또는 팔레스 리조트(Le Blanc) 공식 사이트에서 Member Rate 조회 → 신혼여행사 견적서(항공 제외 지상비)와 총액 비교 — 대부분 성수기 외에는 자사몰 무료취소 요금이 더 저렴하거나 동일 → 르블랑 자사몰 직예약 시 제공되는 리조트 크레딧(스파·와인 등) 혜택 조건 확인 → 항공권은 항공사 공식몰/스카이스캐너로 따로 끊어 마일리지 적립 및 환불 유연성 확보
@@ -37,7 +37,7 @@ Q. 신혼여행사 패키지보다 자사몰 직접 예약이 유리한 점이 �
 A. 불필요한 쇼핑/가이드 팁/옵션 강매가 없고, 일정 변경 시 무료 취소(보통 체크인 3~7일 전)가 가능하며 룸 업그레이드 요청도 직접 통합니다.
 
 ## 여인의 섬 페리(Ultramar) 직거래 & 치첸이트사·세노떼 투어 바가지 줄이기
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/isla-mujeres.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/isla-mujeres.html
 지역: 여인의 섬·코즈멜 / 유형: 투어·액티비티 / 공식 예약처: Ultramar 공식 페리 사이트 https://www.ultramarferry.com/
 요약: 여인의 섬이나 치첸이트사는 비싼 한국어 전용 투어 대신, 호텔존 시내버스와 Ultramar 페리 자사몰, 현지 정찰제 투어를 조합하면 비용을 절반 이하로 줄일 수 있습니다.
 순서: 호텔존에서 R1 또는 R2 시내버스(12페소, 약 $1)를 타고 Puerto Juárez 또는 Playa Tortugas 선착장 이동 → Ultramar 공식 사이트 또는 선착장 창구에서 여인의 섬(Isla Mujeres) 왕복 페리 구매 → 섬 도착 후 골프카트는 선착장 바로 앞보다 한 블록 안쪽 업체가 저렴하며 반납 시간·주유 조건 확인 → 치첸이트사+이킬 세노떼는 Xcaret 자사몰의 'Xichén' 공식 투어를 쓰면 식사·가이드 퀄리티가 보장됨
@@ -46,7 +46,7 @@ Q. 여인의 섬 골프카트 운전할 때 국제운전면허증이 필요한�
 A. 네, 여권(또는 사본)과 한국 운전면허증/국제운전면허증을 지참해야 대여가 가능합니다.
 
 ## 칸쿤 테마파크(Xcaret·Xel-Há·Xplor) 공식 자사몰 10~25% 할인 예매법
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/xcaret-parks.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/xcaret-parks.html
 지역: 리비에라 마야 / 유형: 테마파크 / 공식 예약처: Grupo Xcaret 공식 홈페이지 https://www.xcaret.com/en/
 요약: 칸쿤 현지 투어 부스나 한국 대행에서 정가 다 주고 사면 손해입니다. 공식 자사몰 사전 예매+콤보 할인을 쓰면 픽업 버스까지 공식 정찰제로 이용합니다.
 순서: xcaret.com 공식 사이트 접속 후 방문할 파크(Xcaret / Xel-Há / Xplor / Xenotes) 선택 → 방문일 21일 전 이상 미리 예매 시 자동 얼리버드 15% 할인 적용 확인 → 2개 이상 파크(예: Xcaret + Xplor) 묶음 구매 시 최대 25% 패키지 할인 → 결제 단계에서 'Transportation Included(왕복 셔틀 포함)' 옵션 선택 후 묵는 호텔명 지정
@@ -55,7 +55,7 @@ Q. 스칼렛 파크 입장권에 호텔 왕복 픽업도 포함되나요?
 A. 공식 자사몰에서 예매 시 'With Transportation' 옵션을 고르면 칸쿤 호텔존/리비에라 마야 주요 리조트 앞까지 대형 셔틀버스가 데리러 옵니다.
 
 ## 칸쿤 호텔존 구역 — km 표기와 해변·파도 차이
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-hotel-zone-map.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-hotel-zone-map.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: Cancun Hotel Zone 지도 
 요약: 칸쿤 호텔존은 'km' 단위로 위치를 표기합니다. 같은 호텔존이라도 파도·해변 폭·소음이 구역마다 다릅니다.
 순서: 호텔 예약 전 km 위치 확인 (공항에서 가까운 쪽은 km 22부터) → 카리브해 쪽(동쪽)과 라군 쪽(서쪽) 뷰 구분 → 파도가 잔잔한 곳은 km 9~13 구간 → 시내(엘센트로) 접근은 km 0~8이 편함
@@ -64,7 +64,7 @@ Q. 호텔존 km 표기는 무엇인가요?
 A. 블루바드 거리의 거리 표지로, 공항에서 시내 방향으로 증가합니다. 위치 파악에 유용합니다.
 
 ## 칸쿤 올인클루시브 — 포함·불포함 항목 확인 체크리스트
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-all-inclusive-tips.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-all-inclusive-tips.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: 각 리조트 공식 자사몰 
 요약: 칸쿤 올인클루시브는 식사·음료·활동이 포함되지만 스파·특별 레스토랑·룸서비스는 유료인 경우가 많습니다.
 순서: 예약 전 포함 항목(식사 3회·주류·공항 셔틀) 확인 → 레스토랑 예약 필요 여부와 인원 제한 확인 → 리조트 피(Resort Fee)·서비스 차지 별도 여부 확인 → 체크인 시 손목밴드와 예약 시스템 안내 받기
@@ -73,7 +73,7 @@ Q. 올인클루시브에 공항 셔틀이 포함되나요?
 A. 리조트마다 다릅니다. 포함인 곳도 있으니 예약 전 확인하고, 아니면 별도 셔틀을 예약하세요.
 
 ## 크리스탈 그랜드 칸쿤 — 가성비 올인클루시브
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-krystal-grand.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-krystal-grand.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: Krystal Grand Cancun https://www.krystal-hotels.com/
 요약: 호텔존 남단 km 8.5에 위치한 올인클루시브 리조트입니다. 라군과 바다 사이에 있어 두 뷰를 모두 가집니다.
 순서: 공식 사이트에서 날짜·객실 타입 조회 (오션프론트 확인) → 얼리버드·장기 숙박 할인 조건 비교 → 공항 셔틀 포함 여부 확인 → 체크인 시 레스토랑 예약
@@ -82,7 +82,7 @@ Q. 아이와 함께 묵을 수 있나요?
 A. 가족형 객실이 있습니다. 성인 전용 구역과 분리되어 있는지 확인하세요.
 
 ## 칸쿤 문팰리스·선팰리스 — Palace 멤버 혜택
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-palace-resorts.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-palace-resorts.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: Palace Resorts https://www.palaceresorts.com/
 요약: 팰리스 리조트는 무료 멤버십(Palace Elite) 가입으로 회원 요금과 크레딧을 받을 수 있습니다.
 순서: 공식 사이트에서 무료 회원 가입 → 회원 요금과 일반 요금 비교 → 리조트 크레딧·스파 할인 조건 확인 → 예약 후 공항 셔틀 사전 등록
@@ -91,7 +91,7 @@ Q. 문팰리스는 아이와 갈 수 있나요?
 A. 가족형이지만 성인 전용 '더 그랜드' 구역과 구분됩니다. 예약 시 확인하세요.
 
 ## RIU 칸쿤 — 두 호텔 이동 사용과 파티 성향
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-riu.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-riu.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: RIU Hotels & Resorts https://www.riu.com/
 요약: 호텔존 km 5~8의 대형 올인클루시브입니다. 활기찬 분위기와 야간 엔터테인먼트가 강점입니다.
 순서: 공식 사이트에서 두 지점 중 선택 → RIU Class 가입으로 회원 요금 확인 → 상호 이용(다이닝·풀) 가능 여부 문의 → 체크인 시 레스토랑 예약 시간 확보
@@ -100,7 +100,7 @@ Q. RIU는 공항 셔틀이 포함인가요?
 A. 패키지에 따라 다릅니다. 공식 예약 시 포함 여부를 확인하세요.
 
 ## 이베로스타 칸쿤 — 가족형 올인클루시브와 키즈클럽
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-iberostar.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-iberostar.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: Iberostar Hotels https://www.iberostar.com/
 요약: 호텔존 km 17의 가족형 리조트입니다. 키즈클럽과 워터파크가 있어 아이 동반 여행에 적합합니다.
 순서: 공식 사이트에서 패밀리룸 조회 → 키즈클럽 연령·운영시간 확인 → 올인클루시브 포함 항목 비교 → 공항 픽업 사전 예약
@@ -109,7 +109,7 @@ Q. 키즈클럽은 무료인가요?
 A. 대부분 포함이지만 일부 액티비티는 유료입니다. 체크인 시 안내를 받으세요.
 
 ## 칸쿤 골프 리조트 — 그린피 포함 여부 확인
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-moon-palace.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-moon-palace.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: Palace Resorts Golf https://www.palaceresorts.com/
 요약: 칸쿤에는 리조트 부속 골프장이 여럿 있습니다. 올인클루시브에 그린피가 포함되는 패키지가 있습니다.
 순서: 골프 포함 패키지 여부를 예약 전 확인 → 티타임 예약 방법(체크인 후 또는 사전) 확인 → 클럽 대여비·카트비 별도 여부 확인 → 오전 티타임이 더위를 피하기 좋음
@@ -118,7 +118,7 @@ Q. 골프장은 숙박객만 이용할 수 있나요?
 A. 대부분 숙박객 우선이며 외부인도 예약 가능하지만 요금이 다릅니다.
 
 ## 드림스 리비에라 칸쿤 — 무제한 액티비티 포함
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-dreams-riviera.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-dreams-riviera.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: Dreams Resorts https://www.dreamsresorts.com/
 요약: 가족형 올인클루시브 브랜드로, 아이 동반 여행에 특화된 프로그램이 있습니다.
 순서: 공식 사이트에서 패밀리 스위트 조회 → Explorer's Club 연령 확인 → 액티비티(스노클·카약) 포함 여부 확인 → 공항 셔틀 예약
@@ -127,7 +127,7 @@ Q. 드림스는 성인 전용인가요?
 A. 가족형입니다. 성인 전용은 Secrets 브랜드입니다.
 
 ## 칸쿤 해변 — 카리브해 쪽과 라군 쪽 차이
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-hotel-zone-beach.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-hotel-zone-beach.html
 지역: 칸쿤 호텔존 / 유형: 유적·세노떼 / 공식 예약처: Cancun 해변 정보 
 요약: 칸쿤 호텔존 동쪽은 카리브해 파도, 서쪽은 라군의 잔잔한 물입니다. 수영 목적이면 동쪽 해변 구역을 고르세요.
 순서: 예약 전 리조트 해변 위치 확인 → 이안류 위험 표지 확인 후 입수 → 해변 파라솔·의자 무료 여부 확인 → 스노클은 라군 쪽보다 카리브해 쪽이 볼거리 많음
@@ -136,7 +136,7 @@ Q. 칸쿤 바다는 수영하기 안전한가요?
 A. 대부분 안전하지만 파도가 높은 날은 깃발 안내를 따르세요. 붉은 깃발은 입수 금지입니다.
 
 ## 칸쿤 나이트라이프 — 코코봉고 예약과 드레스코드
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-nightlife.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-nightlife.html
 지역: 칸쿤 호텔존 / 유형: 투어·액티비티 / 공식 예약처: Coco Bongo https://www.cocobongo.com/
 요약: 칸쿤의 대표 나이트클럽은 코코봉고입니다. 입장권 등급(일반·골드·프론트로우)과 드레스코드가 있습니다.
 순서: 공식 사이트에서 날짜·등급 예약 → 드레스코드 확인 (남성 긴바지·구두 권장) → 입장 22시 이전 도착해 줄 피하기 → 귀가 택시는 호텔 이름을 기사에게 보여주기
@@ -145,7 +145,7 @@ Q. 코코봉고는 아이와 갈 수 있나요?
 A. 성인 중심이며 연령 제한이 있습니다. 가족 여행이면 다른 공연을 고르세요.
 
 ## 칸쿤 니추프테 라군 — 잔잔한 물과 카약
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-lagoon.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-lagoon.html
 지역: 칸쿤 호텔존 / 유형: 유적·세노떼 / 공식 예약처: Laguna Nichupté 
 요약: 호텔존과 시내 사이의 라군입니다. 파도가 없어 카약·패들보드·선셋 크루즈에 적합합니다.
 순서: 라군 쪽 리조트 또는 마리나에서 대여 → 구명조끼 착용 확인 → 일몰 시간대 크루즈 예약 → 악어 출현 안내판 확인
@@ -154,7 +154,7 @@ Q. 라군에서 수영할 수 있나요?
 A. 리조트 지정 구역에서만 가능하며, 야생 악어 주의 안내를 따라야 합니다.
 
 ## 칸쿤 시내(엘센트로) 숙소 — 호텔존 대비 절반 가격
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-downtown.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-downtown.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: Cancun Centro 호텔 
 요약: 칸쿤 시내는 현지인 생활권으로 식당·마트·버스가 저렴합니다. 해변은 버스로 20분입니다.
 순서: AD0 버스 R1·R2 노선 확인 (호텔존-시내) → 시내 중심 Parque Las Palapas 근처 숙소 검색 → 야시장·타코 거리에서 식사 → 해변은 호텔존 공공 해변(Playa Delfines) 이용
@@ -163,7 +163,7 @@ Q. 시내에서 호텔존 해변까지 얼마나 걸리나요?
 A. 버스로 25~40분입니다. 요금은 15페소 내외입니다.
 
 ## 칸쿤 공항 근처 숙소 — 이른 출국편 대비
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-airport-hotel.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-airport-hotel.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: Cancun Airport Hotels 
 요약: 새벽 출국편이면 공항 근처 숙소가 안전합니다. 호텔존에서 공항까지 30~40분 걸립니다.
 순서: 출국 시간 확인 후 공항 근처 호텔 예약 → 무료 공항 셔틀 운영 시간 확인 → 짐 정리 후 조기 체크아웃 준비 → 출국 2시간 30분 전 공항 도착
@@ -172,7 +172,7 @@ Q. 칸쿤 공항은 몇 시간 전에 도착해야 하나요?
 A. 국제선 기준 2~3시간 전을 권합니다. 성수기엔 보안검색이 깁니다.
 
 ## 칸쿤 리조트 추가 요금 — 리조트피·환경세 확인
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-resort-fees.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-resort-fees.html
 지역: 칸쿤 호텔존 / 유형: 팁·결제·안전 / 공식 예약처: 각 리조트 정책 
 요약: 칸쿤 숙박에는 리조트피·환경세·서비스 차지가 붙을 수 있습니다. 올인클루시브라도 별도인 경우가 있습니다.
 순서: 예약 전 'total price'와 'taxes and fees' 구분 확인 → 리조트피 하루 금액 확인 (보통 $5~$15) → 멕시코 환경세(Visitax) 별도 여부 확인 → 체크아웃 청구서 항목 재확인
@@ -181,7 +181,7 @@ Q. 리조트피는 꼭 내야 하나요?
 A. 대부분 필수입니다. 예약 조건에 명시되어 있으니 총액으로 비교하세요.
 
 ## 칸쿤 성수기 — 미국 스프링브레이크와 허리케인 시즌
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-spring-break.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-spring-break.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: Cancun 여행 시기 
 요약: 칸쿤은 미국 스프링브레이크(3~4월)와 연말에 가격이 급등합니다. 허리케인 시즌(6~11월)은 저렴하지만 위험이 있습니다.
 순서: 여행 시기 정하고 6개월 전 예약 → 3월 중순~4월 초·12월 20일~1월 5일 회피 → 허리케인 시즌엔 무료취소 조건 필수 → 여행자보험 가입
@@ -190,7 +190,7 @@ Q. 허리케인 시즌에 가도 되나요?
 A. 가능하지만 무료취소·일정 변경 조건이 있는 예약을 고르고 보험을 드세요.
 
 ## 칸쿤 성인 전용 리조트 — 르블랑·시크릿 비교
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-adults-only.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-adults-only.html
 지역: 칸쿤 호텔존 / 유형: 올인클루시브 호텔 / 공식 예약처: Le Blanc / Secrets https://www.palaceresorts.com/
 요약: 신혼여행이라면 성인 전용 리조트가 조용합니다. 르블랑(팰리스)·시크릿(하얏트)이 대표적입니다.
 순서: 공식 사이트에서 성인 전용 여부 확인 → 공항 셔틀·레스토랑 예약 포함 여부 확인 → 스파 크레딧 등 혜택 비교 → 체크인 시 룸 업그레이드 가능 여부 문의
@@ -199,7 +199,7 @@ Q. 성인 전용 리조트에 아이를 데려갈 수 있나요?
 A. 불가능합니다. 예약 시 연령 정책을 반드시 확인하세요.
 
 ## 칸쿤 리조트 스파 — 크레딧 사용과 예약 시간
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-spa.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-spa.html
 지역: 칸쿤 호텔존 / 유형: 투어·액티비티 / 공식 예약처: 각 리조트 스파 
 요약: 칸쿤 리조트 스파는 80~200달러로 비쌉니다. 패키지에 포함된 크레딧을 스파에 쓰는 것이 효율적입니다.
 순서: 체크인 시 스파 크레딧 금액·사용 조건 확인 → 인기 시간대(오후)는 하루 전 예약 → 마사지 전 알레르기·임신 여부 고지 → 팁은 별도인지 확인
@@ -208,7 +208,7 @@ Q. 스파 이용에 팁을 줘야 하나요?
 A. 10~15%가 관례입니다. 이미 서비스 차지가 포함됐는지 확인하세요.
 
 ## 아이와 칸쿤 — 워터파크·키즈클럽 활용
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-family-waterpark.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-family-waterpark.html
 지역: 칸쿤 호텔존 / 유형: 투어·액티비티 / 공식 예약처: 각 리조트 키즈 프로그램 
 요약: 칸쿤은 가족 여행지로 키즈클럽과 워터파크가 잘 갖춰져 있습니다. 리조트 선택이 만족도를 좌우합니다.
 순서: 리조트 키즈클럽 연령·운영시간 확인 → 워터파크·슬라이드 보유 리조트 비교 → 유아 침대·이유식 요청 가능 여부 문의 → 공항-리조트 이동 시간이 짧은 곳 선택
@@ -217,7 +217,7 @@ Q. 칸쿤에서 아이와 갈 만한 테마파크가 있나요?
 A. Xcaret 계열은 가족용이지만 일부 액티비티는 연령·신장 제한이 있습니다.
 
 ## 플라야 무헤레스 — 칸쿤에서 20분, 잔잔한 바다
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-playa-mujeres.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-playa-mujeres.html
 지역: 플라야 무헤레스 / 유형: 유적·세노떼 / 공식 예약처: Isla Mujeres Ferry / Playa Mujeres https://www.ultramarferry.com/
 요약: 플라야 무헤레스는 칸쿤 북쪽의 조용한 해변 지역입니다. 파도가 잔잔하고 대형 리조트가 모여 있습니다.
 순서: 칸쿤 공항에서 차로 40분, 호텔존에서 20분 → 리조트 셔틀 사전 예약 → 해변 산책과 골프장 확인 → 여인의 섬 페리는 푸에르토 후아레스에서
@@ -226,7 +226,7 @@ Q. 플라야 무헤레스와 여인의 섬은 같은 곳인가요?
 A. 다른 곳입니다. 플라야 무헤레스는 본토 해변, 여인의 섬은 페리로 가는 섬입니다.
 
 ## 플라야 무헤레스 리조트 — 올인클루시브 선택 기준
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-playa-mujeres-hotel.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-playa-mujeres-hotel.html
 지역: 플라야 무헤레스 / 유형: 올인클루시브 호텔 / 공식 예약처: Atelier / Dreams Playa Mujeres / TRS https://www.atelierdehoteles.com/
 요약: 플라야 무헤레스에는 아틀리에·드림스·TRS 등 대형 리조트가 있습니다. 조용한 휴양에 적합합니다.
 순서: 공식 사이트에서 성인 전용/가족형 구분 → 공항 셔틀 포함 여부 확인 → 레스토랑 수·예약 방식 비교 → 골프·스파 포함 여부 확인
@@ -235,7 +235,7 @@ Q. 플라야 무헤레스 리조트에서 칸쿤 시내를 갈 수 있나요?
 A. 차로 30분 이상 걸리고 택시비가 비쌉니다. 시내 관광은 포기하는 편이 좋습니다.
 
 ## 콘토이 섬 — 하루 200명 제한 국립공원
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-isla-contoy.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-isla-contoy.html
 지역: 플라야 무헤레스 / 유형: 유적·세노떼 / 공식 예약처: Isla Contoy (CONANP) https://www.gob.mx/conanp
 요약: 콘토이 섬은 멕시코 국립공원으로 하루 방문 인원이 제한됩니다. 새와 맹그로브 생태가 핵심입니다.
 순서: 공식 운영 투어사에서 예약 (칸쿤·여인의 섬 출발) → 출발 전 보호구역 규정 안내 확인 → 섬 내 산책로만 이용, 모래·조개 반출 금지 → 점심·스노클 포함 여부 확인
@@ -244,7 +244,7 @@ Q. 콘토이 섬에 개인 보트로 갈 수 있나요?
 A. 허가된 투어만 입도할 수 있습니다. 개인 보트는 제한됩니다.
 
 ## 푸에르토 후아레스 페리 — 여인의 섬 가는 법
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-playa-mujeres-ferry.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-playa-mujeres-ferry.html
 지역: 플라야 무헤레스 / 유형: 공항 픽업·교통 / 공식 예약처: Ultramar / Gran Puerto https://www.ultramarferry.com/
 요약: 여인의 섬으로 가는 페리는 푸에르토 후아레스(Gran Puerto)에서 출발합니다. 20분 거리입니다.
 순서: 공식 사이트에서 시간표 확인 후 온라인 예약 → 출항 30분 전 터미널 도착 → 짐은 1인 1개까지 무료, 추가 요금 확인 → 섬에서 골프카트 대여 예약
@@ -253,7 +253,7 @@ Q. 페리 요금은 얼마인가요?
 A. 왕복 500~600페소 수준이며, 현지인·아이 요금이 다릅니다.
 
 ## 플라야 무헤레스 저녁 — 리조트 밖 식당 찾기
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-playa-mujeres-nightlife.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-playa-mujeres-nightlife.html
 지역: 플라야 무헤레스 / 유형: 투어·액티비티 / 공식 예약처: Playa Mujeres 지역 
 요약: 플라야 무헤레스는 리조트 중심 지역이라 외부 식당이 적습니다. 저녁은 리조트 내 레스토랑 예약이 현실적입니다.
 순서: 체크인 시 레스토랑 예약 일정 잡기 → 드레스코드(리조트별) 확인 → 특별 레스토랑은 추가 요금 여부 확인 → 바에서 야외 음악 일정 확인
@@ -262,7 +262,7 @@ Q. 리조트 밖에 편의점이 있나요?
 A. 거의 없습니다. 필요한 물품은 공항이나 칸쿤 시내에서 사 오세요.
 
 ## 플라야 무헤레스 해변 — 조류와 산책로
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-playa-mujeres-beach.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-playa-mujeres-beach.html
 지역: 플라야 무헤레스 / 유형: 유적·세노떼 / 공식 예약처: Playa Mujeres 
 요약: 플라야 무헤레스 해변은 모래가 곱고 물이 잔잔합니다. 리조트 구역과 공공 구역이 나뉩니다.
 순서: 리조트 해변과 공공 해변 위치 확인 → 조류 깃발 확인 후 입수 → 아침 산책로 따라 걷기 → 일몰 시간 확인 후 사진
@@ -271,7 +271,7 @@ Q. 공공 해변에 화장실이 있나요?
 A. 제한적입니다. 리조트 시설을 이용하는 편이 편합니다.
 
 ## 플라야 무헤레스에서 여인의 섬 당일치기
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-playa-mujeres-day-trip.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-playa-mujeres-day-trip.html
 지역: 플라야 무헤레스 / 유형: 투어·액티비티 / 공식 예약처: Ultramar / 투어사 https://www.ultramarferry.com/
 요약: 플라야 무헤레스에서 여인의 섬까지는 차로 20분+페리 20분입니다. 자유여행이 투어보다 저렴합니다.
 순서: 푸에르토 후아레스까지 택시 20분 → 페리 승선 후 20분, 섬 도착 → 골프카트 대여 (1일 800~1,200페소) → 플라야 노르테에서 수영, 오후 복귀
@@ -280,7 +280,7 @@ Q. 여인의 섬에서 차를 몰 수 있나요?
 A. 골프카트만 가능하며 운전면허증이 필요합니다.
 
 ## 플라야 무헤레스 식비 — 올인클루시브 vs 외식
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-playa-mujeres-food.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-playa-mujeres-food.html
 지역: 플라야 무헤레스 / 유형: 팁·결제·안전 / 공식 예약처: 지역 식당 
 요약: 플라야 무헤레스 주변 외식은 선택지가 적고 비쌉니다. 올인클루시브 포함 식사가 실속입니다.
 순서: 리조트 포함 식사 시간 확인 → 외식이 필요하면 칸쿤 시내까지 이동 계획 → 팁 10~15% 예산에 포함 → 카드 결제 시 페소 청구 확인
@@ -289,7 +289,7 @@ Q. 올인클루시브인데 외식할 이유가 있나요?
 A. 현지 음식을 원할 때만 나가면 됩니다. 이동 비용을 고려하면 대부분 리조트가 낫습니다.
 
 ## 아쿠말 — 거북이와 함께 스노클하는 조건
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-akumal.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-akumal.html
 지역: 리비에라 마야 / 유형: 유적·세노떼 / 공식 예약처: Akumal (생태보호구역) 
 요약: 아쿠말 해변은 바다거북이 해초를 먹는 곳입니다. 보호구역이라 가이드 없이 입수할 수 없습니다.
 순서: 해변 입구에서 공인 가이드 배정 (예약 권장) → 구명조끼 착용 후 그룹으로 입수 → 거북이 1m 이상 거리 유지, 접촉 금지 → 스노클 후 해변 식당에서 점심
@@ -298,7 +298,7 @@ Q. 아쿠말에서 혼자 스노클할 수 있나요?
 A. 보호구역이라 가이드 동반이 필수입니다. 위반 시 벌금이 부과됩니다.
 
 ## 셀하(Xel-Há) — 올인클루시브 자연공원 예약
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-xel-ha.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-xel-ha.html
 지역: 리비에라 마야 / 유형: 테마파크 / 공식 예약처: Grupo Xcaret (Xel-Há) https://www.xcaret.com/
 요약: 셀하는 라군과 바다가 만나는 자연 수족관입니다. 스노클·튜빙·식사가 포함된 올인클루시브형 공원입니다.
 순서: xcaret.com에서 날짜·픽업 여부 선택 → 21일 전 예약 할인 적용 여부 확인 → 수건·락커·식사 포함 항목 확인 → 개장 직후 입장해 인기 구역 먼저
@@ -307,7 +307,7 @@ Q. 셀하에 셔틀이 포함되나요?
 A. 예약 시 픽업 포함 상품을 선택하면 호텔까지 옵니다. 별도인 경우도 있습니다.
 
 ## 익스플로르 — 지하 강 래프팅과 ATV
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-xplor.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-xplor.html
 지역: 리비에라 마야 / 유형: 테마파크 / 공식 예약처: Grupo Xcaret (Xplor) https://www.xcaret.com/
 요약: 익스플로르는 지하 강 래프팅·짚라인·ATV가 포함된 액티비티 공원입니다. 체력 소모가 큽니다.
 순서: 공식 사이트에서 주간/야간(Fuego) 선택 → 복장은 젖어도 되는 옷과 운동화 → 짚라인은 키·체중 제한 확인 → 락커 대여 후 순서 정하기
@@ -316,7 +316,7 @@ Q. 익스플로르는 몇 시간 걸리나요?
 A. 주요 액티비티 전부 하면 6~7시간입니다. 반나절로는 부족합니다.
 
 ## 센세스 — 감각 체험 공원과 아이 동반
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-xenses.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-xenses.html
 지역: 리비에라 마야 / 유형: 테마파크 / 공식 예약처: Grupo Xcaret (Xenses) https://www.xcaret.com/
 요약: 센세스는 착시·감각 체험 위주의 공원입니다. 물놀이 비중이 적어 아이·어른 모두 즐깁니다.
 순서: 공식 사이트에서 오전/오후 시간대 선택 → 편한 복장과 젖어도 되는 신발 → 일부 구간은 눈을 가리고 이동 → 사진 패키지 포함 여부 확인
@@ -325,7 +325,7 @@ Q. 센세스는 아이가 몇 살부터 가능한가요?
 A. 일부 구간은 5세 이상 권장입니다. 예약 시 연령 제한을 확인하세요.
 
 ## 쇼시밀코 — 밤에 즐기는 보트 파티와 멕시코 음악
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-xoximilco.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-xoximilco.html
 지역: 리비에라 마야 / 유형: 테마파크 / 공식 예약처: Grupo Xcaret (Xoximilco) https://www.xcaret.com/
 요약: 쇼시밀코는 밤에 보트를 타고 멕시코 음악·음식·술을 즐기는 프로그램입니다.
 순서: 공식 사이트에서 날짜·픽업 선택 → 성인 전용 여부 확인 → 보트별 좌석 인원 확인 → 복장은 편하게, 야간이라 겉옷
@@ -334,7 +334,7 @@ Q. 쇼시밀코는 아이와 갈 수 있나요?
 A. 성인 중심 프로그램입니다. 연령 제한을 예약 전 확인하세요.
 
 ## 제노테스(Xenotes) — 세노테 4곳 스노클 투어
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-xenotes.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-xenotes.html
 지역: 리비에라 마야 / 유형: 테마파크 / 공식 예약처: Grupo Xcaret (Xenotes) https://www.xcaret.com/
 요약: 네 가지 형태의 세노테(동굴·개방형·반개방형·고대)를 하루에 도는 투어입니다.
 순서: 공식 사이트에서 날짜·픽업 호텔 선택 → 수영복 착용 후 출발, 락커 이용 → 각 세노테에서 스노클·카약·짚라인 → 점심 포함 여부 확인
@@ -343,7 +343,7 @@ Q. 제노테스는 수영을 잘해야 하나요?
 A. 구명조끼를 제공합니다. 수영 초보도 참여 가능합니다.
 
 ## 자바지 — 짚라인·래프팅·카약 풀데이
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-xavage.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-xavage.html
 지역: 리비에라 마야 / 유형: 테마파크 / 공식 예약처: Grupo Xcaret (Xavage) https://www.xcaret.com/
 요약: 자바지는 모터보트·짚라인·래프팅 등 강도 높은 액티비티 공원입니다. 선택형 티켓입니다.
 순서: 공식 사이트에서 기본+액티비티 선택 → 키·체중 제한 확인 → 운동복과 젖어도 되는 신발 → 오전 시작해 오후 마무리
@@ -352,7 +352,7 @@ Q. 자바지에 아이가 갈 수 있나요?
 A. 일부 액티비티는 연령·신장 제한이 있습니다. 어린이는 선택지가 적습니다.
 
 ## 셀카렛(Xcaret) 공원 — 밤 공연까지 하루 코스
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-xcaret-park.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-xcaret-park.html
 지역: 리비에라 마야 / 유형: 테마파크 / 공식 예약처: Grupo Xcaret (Parque Xcaret) https://www.xcaret.com/
 요약: 셀카렛은 지하 강·동물원·해변·밤 공연이 모두 있는 대형 공원입니다. 하루 종일 필요합니다.
 순서: 공식 사이트에서 Basic/Plus 패스 비교 → 개장 08:30 입장, 지하 강 먼저 → 오후엔 동물원·해변 → 저녁 19시 멕시코 스펙터클 공연
@@ -361,7 +361,7 @@ Q. 셀카렛 공연은 포함인가요?
 A. 입장권에 포함됩니다. 좌석은 선착순입니다.
 
 ## 푸에르토 모렐로스 — 페리와 조용한 해변
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-puerto-morelos.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-puerto-morelos.html
 지역: 리비에라 마야 / 유형: 유적·세노떼 / 공식 예약처: Puerto Morelos 
 요약: 푸에르토 모렐로스는 작은 어촌 마을입니다. 리프가 가까워 해변 스노클이 가능합니다.
 순서: 칸쿤에서 차로 30분, 마을 중심 도착 → 해변 스노클 투어 예약 (리프 300m) → 저녁은 광장 주변 타코 식당 → 여인의 섬 페리는 이곳에서 출발
@@ -370,7 +370,7 @@ Q. 푸에르토 모렐로스에서 스노클을 할 수 있나요?
 A. 해변에서 보트로 5분 거리에 리프가 있어 반나절 투어가 있습니다.
 
 ## 바르셀로 리비에라 마야 — 가족·성인 구역 분리
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-barcelo.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-barcelo.html
 지역: 리비에라 마야 / 유형: 올인클루시브 호텔 / 공식 예약처: Barceló Hotels https://www.barcelo.com/
 요약: 바르셀로는 대형 올인클루시브 체인으로, 가족형과 성인 전용(Adults Only) 구역이 나뉩니다.
 순서: 공식 사이트에서 지점·구역 선택 → 무료 멤버십 가입 후 요금 비교 → 레스토랑 예약 정책 확인 → 공항 셔틀 포함 여부 확인
@@ -379,7 +379,7 @@ Q. 성인 전용 구역에 아이가 들어갈 수 있나요?
 A. 불가능합니다. 예약 시 구역을 정확히 지정해야 합니다.
 
 ## 그랜드 팔라디움 — 대형 리조트 동선과 예약
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-grand-palladium.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-grand-palladium.html
 지역: 리비에라 마야 / 유형: 올인클루시브 호텔 / 공식 예약처: Grand Palladium Riviera Maya https://www.palladiumhotelgroup.com/
 요약: 그랜드 팔라디움은 여러 구역이 연결된 대형 리조트입니다. 구역별 혜택과 이동 거리를 확인해야 합니다.
 순서: 공식 사이트에서 구역(Family Selection·White Sand) 비교 → 카트 이동 서비스 여부 확인 → 레스토랑 예약 앱 설치 → 골프·스파 포함 여부 확인
@@ -388,7 +388,7 @@ Q. 그랜드 팔라디움은 아이와 갈 수 있나요?
 A. 가족 구역이 있습니다. 성인 전용 구역과 구분해 예약하세요.
 
 ## 리비에라 마야 세노테 — 렌터카로 도는 3곳
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-cenote-route.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-cenote-route.html
 지역: 리비에라 마야 / 유형: 유적·세노떼 / 공식 예약처: Cenotes Riviera Maya 
 요약: 툴룸-코바 사이 도로에 세노테가 밀집해 있습니다. 렌터카로 3곳을 도는 코스가 효율적입니다.
 순서: 아침 일찍 렌터카로 출발 (툴룸 방면) → Dos Ojos·Gran Cenote·Ik Kil 중 2~3곳 → 수영복·수건·방수 신발 준비 → 샤워 후 다음 세노테 이동
@@ -397,7 +397,7 @@ Q. 세노테에서 스노클이 되나요?
 A. 대부분 가능하며 장비 대여도 됩니다. 단, 자외선 차단제는 금지인 곳이 많습니다.
 
 ## 리비에라 마야 리조트 — 자사몰 vs 여행사 비교법
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/rm-resort-compare.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/rm-resort-compare.html
 지역: 리비에라 마야 / 유형: 올인클루시브 호텔 / 공식 예약처: 각 리조트 공식몰 
 요약: 리비에라 마야 리조트는 여행사 패키지가 많지만, 항공 직구+자사몰 예약이 더 유연하고 저렴한 경우가 있습니다.
 순서: 여행사 견적의 지상비(호텔+셔틀) 분리 → 리조트 자사몰에서 같은 날짜·객실 조회 → 무료취소 조건·레스토랑 예약 가능 여부 비교 → 항공은 항공사 공식몰에서 별도 발권
@@ -406,7 +406,7 @@ Q. 자사몰 예약이 항상 저렴한가요?
 A. 성수기엔 패키지가 유리할 수 있습니다. 날짜별로 비교해야 합니다.
 
 ## 툴룸 유적 — 절벽 위 마야 도시와 입장 시간
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/tulum-ruins.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/tulum-ruins.html
 지역: 툴룸 / 유형: 유적·세노떼 / 공식 예약처: INAH Tulum https://www.inah.gob.mx/
 요약: 카리브해 절벽 위에 세워진 마야 유적입니다. 오전 일찍 가야 단체관광객을 피할 수 있습니다.
 순서: 개장 시간(08:00)에 맞춰 도착 → 입장권 구매 후 성벽 안쪽으로 이동 → 엘카스티요 신전과 절벽 해변 촬영 → 해변 쪽 출구로 나와 플라야 산책
@@ -415,7 +415,7 @@ Q. 툴룸 유적에서 수영할 수 있나요?
 A. 유적 아래 해변은 입수가 제한됩니다. 인근 공공 해변을 이용하세요.
 
 ## 툴룸 비치클럽 — 최소 주문과 예약
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/tulum-beach-clubs.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/tulum-beach-clubs.html
 지역: 툴룸 / 유형: 유적·세노떼 / 공식 예약처: Tulum Beach Clubs 
 요약: 툴룸 해변은 비치클럽이 점령하고 있습니다. 무료 공공 해변은 적고, 클럽은 최소 주문이 있습니다.
 순서: 방문할 클럽을 1~2곳 정해 예약 → 최소 주문 금액·선베드 요금 확인 → 오전 10시 이전 도착해 자리 확보 → 음식·음료 주문은 테이블에서
@@ -424,7 +424,7 @@ Q. 툴룸에 무료 해변이 있나요?
 A. 플라야 파라이소 공공 해변 구역이 있지만 좁습니다.
 
 ## 툴룸 세노테 — 그란 세노테·칼라베라 비교
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/tulum-cenotes.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/tulum-cenotes.html
 지역: 툴룸 / 유형: 유적·세노떼 / 공식 예약처: Gran Cenote / Cenote Calavera 
 요약: 툴룸 시내 근처에 세노테가 여러 곳 있습니다. 그란 세노테는 거북이, 칼라베라는 독특한 구멍 구조로 유명합니다.
 순서: 오전 9시 이전 첫 세노테 도착 → 수영복·방수 신발·수건 준비 → 샤워 후 입수 (자외선 차단제 금지) → 두 번째 세노테는 오후에 이동
@@ -433,7 +433,7 @@ Q. 세노테에서 사진을 찍을 수 있나요?
 A. 가능하지만 삼각대·드론은 제한됩니다. 방수팩을 준비하세요.
 
 ## 툴룸 부티크 호텔 — 전기·물 사정 확인
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/tulum-boutique.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/tulum-boutique.html
 지역: 툴룸 / 유형: 올인클루시브 호텔 / 공식 예약처: Tulum Boutique Hotels 
 요약: 툴룸 해변 구역 부티크 호텔은 발전기·태양광을 쓰는 곳이 많아 에어컨·온수가 약할 수 있습니다.
 순서: 예약 전 에어컨·온수·와이파이 후기 확인 → 해변 구역 vs 시내 구역 비교 → 공항 셔틀·주차 여부 확인 → 체크인 시 물티슈·식수 제공 여부 확인
@@ -442,7 +442,7 @@ Q. 툴룸 해변 호텔에 수영장이 있나요?
 A. 대부분 작은 플런지 풀이 있습니다. 대형 풀은 리조트급에만 있습니다.
 
 ## 바칼라르 — 7색 호수와 1박 코스
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/tulum-bacalar.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/tulum-bacalar.html
 지역: 툴룸 / 유형: 유적·세노떼 / 공식 예약처: Bacalar (Pueblo Mágico) 
 요약: 바칼라르는 물색이 여러 단계로 변하는 석호 마을입니다. 툴룸에서 차로 2시간 거리입니다.
 순서: 툴룸에서 아침 출발, 바칼라르 도착 → 석호 전망대(미라도르) 방문 → 보트 투어로 석호 탐방 → 마을 1박 후 다음 날 코바 유적
@@ -451,7 +451,7 @@ Q. 바칼라르를 당일치기로 갈 수 있나요?
 A. 왕복 4시간이라 1박을 권합니다. 석호 일몰이 좋습니다.
 
 ## 시안칸 — 세계유산 생물권 투어
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/tulum-sian-kaan.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/tulum-sian-kaan.html
 지역: 툴룸 / 유형: 유적·세노떼 / 공식 예약처: Sian Ka'an (CONANP) https://www.gob.mx/conanp
 요약: 시안칸은 맹그로브·석호·마야 유적이 있는 생물권보호구역입니다. 허가된 투어만 입장합니다.
 순서: 툴룸에서 공인 투어 예약 (보트 포함) → 모자·선크림·물 준비 → 석호 보트로 돌고래·새 관찰 → 마야 운하에서 스노클
@@ -460,7 +460,7 @@ Q. 시안칸에 개인 차로 갈 수 있나요?
 A. 보호구역이라 허가 가이드와 함께만 입장할 수 있습니다.
 
 ## 툴룸 요가 — 해변 클래스와 워크인
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/tulum-yoga.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/tulum-yoga.html
 지역: 툴룸 / 유형: 투어·액티비티 / 공식 예약처: Tulum Yoga Studios 
 요약: 툴룸은 요가·웰니스 여행지로 유명합니다. 해변 스튜디오에서 일출 클래스가 열립니다.
 순서: 숙소 근처 스튜디오 클래스 시간 확인 → 매트 대여 여부 확인 (보통 제공) → 일출 6:30~7:30 클래스 예약 → 클래스 후 과일 아침
@@ -469,7 +469,7 @@ Q. 요가 클래스는 영어로 진행되나요?
 A. 대부분 영어·스페인어 혼용입니다. 초보도 참여 가능합니다.
 
 ## 툴룸 먹거리 — 시내 타코 거리와 가격
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/tulum-food.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/tulum-food.html
 지역: 툴룸 / 유형: 투어·액티비티 / 공식 예약처: Tulum Centro 
 요약: 툴룸 해변 식당은 비싸고, 시내(센트로) 타코 거리는 저렴합니다. 같은 재료로 3배 차이가 납니다.
 순서: 시내 아베니다 투룸( Avenida Tulum) 주변 타코집 → 세비체·코치니타 피빌 주문 → 현금 결제 준비 (카드 안 되는 곳 있음) → 해변에서 먹으려면 예약·최소주문 확인
@@ -478,7 +478,7 @@ Q. 툴룸에서 팁은 얼마를 주나요?
 A. 10~15%가 일반적입니다. 카드 결제 시 팁 항목이 따로 나옵니다.
 
 ## 코바 — 자전거로 도는 정글 속 유적
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/tulum-coba.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/tulum-coba.html
 지역: 툴룸 / 유형: 유적·세노떼 / 공식 예약처: INAH Cobá https://www.inah.gob.mx/
 요약: 코바는 정글 속에 넓게 퍼진 유적입니다. 자전거로 돌면 2시간에 주요 피라미드를 볼 수 있습니다.
 순서: 툴룸에서 차로 45분, 코바 도착 → 입구에서 자전거 또는 삼륜차 대여 → 누호치 무룩 피라미드 오르기 (계단) → 세노테 인근에서 마무리
@@ -487,7 +487,7 @@ Q. 코바 피라미드에 오를 수 있나요?
 A. 누호치 무룩은 오를 수 있지만 다른 유적은 금지입니다.
 
 ## 트렌 마야 — 툴룸-칸쿤 공항 연결
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/tulum-tren-maya.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/tulum-tren-maya.html
 지역: 툴룸 / 유형: 공항 픽업·교통 / 공식 예약처: Tren Maya https://www.trenmaya.gob.mx/
 요약: 트렌 마야는 유카탄 반도를 잇는 철도입니다. 칸쿤 공항과 툴룸을 연결합니다.
 순서: 공식 사이트에서 구간·시간 조회 후 예매 → 역에서 QR 티켓 제시 → 짐 보관 서비스 여부 확인 → 툴룸 역에서 시내까지 택시
@@ -496,7 +496,7 @@ Q. 트렌 마야로 공항에서 툴룸까지 갈 수 있나요?
 A. 가능하지만 환승·대기 시간을 포함해 2시간 이상 걸립니다.
 
 ## 툴룸 주변 투어 — 유적+세노테 조합 고르기
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/tulum-pdc-tour.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/tulum-pdc-tour.html
 지역: 툴룸 / 유형: 투어·액티비티 / 공식 예약처: Tulum Tours 
 요약: 툴룸 반나절 투어는 유적·세노테·해변을 묶습니다. 조합에 따라 이동 시간이 크게 다릅니다.
 순서: 투어 구성(유적·세노테·스노클) 확인 → 픽업 호텔 가능 여부 확인 → 입장료 포함 여부 확인 → 오전 출발 투어 선택 (더위 회피)
@@ -505,7 +505,7 @@ Q. 투어를 현지에서 예약해도 되나요?
 A. 전날 시내 여행사에서 예약 가능하지만, 성수기엔 마감됩니다.
 
 ## 플라야 델 카르멘 5번가 — 야간 산책과 가격대
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/pdc-5th-avenue.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/pdc-5th-avenue.html
 지역: 플라야 델 카르멘 / 유형: 투어·액티비티 / 공식 예약처: Quinta Avenida 
 요약: 플라야 델 카르멘의 중심 거리입니다. 식당·상점·바가 이어지고 밤늦게까지 활기찹니다.
 순서: 해질 무렵부터 산책 시작 → 식당은 골목 안쪽으로 들어가 가격 비교 → 기념품은 5번가보다 시장·골목 상점 → 자정 이후는 인파·소매치기 주의
@@ -514,7 +514,7 @@ Q. 5번가에서 차를 몰 수 있나요?
 A. 보행자 거리라 차량 통행이 제한됩니다. 주차는 블록 밖에 하세요.
 
 ## 플라야 델 카르멘-코즈멜 페리 — 45분 노선
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/pdc-ferry-cozumel.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/pdc-ferry-cozumel.html
 지역: 플라야 델 카르멘 / 유형: 공항 픽업·교통 / 공식 예약처: Ultramar / Winjet https://www.ultramarferry.com/
 요약: 플라야 델 카르멘 부두에서 코즈멜까지 페리로 45분입니다. 코즈멜 스노클 당일치기가 가능합니다.
 순서: 부두에서 Ultramar·Winjet 시간표 확인 → 왕복권 구매 (편도보다 저렴) → 코즈멜 도착 후 렌터카·스쿠터 대여 → 스노클 투어 예약
@@ -523,7 +523,7 @@ Q. 페리에 차를 실을 수 있나요?
 A. 화물 페리가 별도로 있습니다. 렌터카는 코즈멜에서 대여하세요.
 
 ## 플라야 델 카르멘 숙소 — 5번가 vs 해변
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/pdc-hotel.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/pdc-hotel.html
 지역: 플라야 델 카르멘 / 유형: 올인클루시브 호텔 / 공식 예약처: Playa del Carmen Hotels 
 요약: 플라야 델 카르멘은 5번가 중심가와 해변 구역으로 나뉩니다. 중심가는 편리하지만 밤에 시끄럽습니다.
 순서: 숙소 위치와 5번가 거리 확인 → 해변 접근(비치클럽) 포함 여부 확인 → 에어컨·온수 후기 확인 → 주차 가능 여부 확인
@@ -532,7 +532,7 @@ Q. 플라야 델 카르멘 해변은 무료인가요?
 A. 공공 접근 구간이 있지만 대부분 비치클럽을 통해 이용합니다.
 
 ## 플라야 델 카르멘에서 셀카렛 공원 가기
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/pdc-xcaret-shuttle.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/pdc-xcaret-shuttle.html
 지역: 플라야 델 카르멘 / 유형: 공항 픽업·교통 / 공식 예약처: Grupo Xcaret 셔틀 https://www.xcaret.com/
 요약: 플라야 델 카르멘에서 셀카렛 공원까지 차로 20분입니다. 공원 셔틀을 예약하면 왕복이 편합니다.
 순서: 공원 예약 시 셔틀 포함 상품 선택 → 픽업 호텔·시간 확인 (보통 8시 전후) → 공원 도착 후 입장권 교환 → 저녁 공연 종료 후 셔틀 복귀
@@ -541,7 +541,7 @@ Q. 셀카렛까지 택시 요금은?
 A. 편도 300~400페소 수준입니다. 4인 이상이면 택시가 셔틀과 비슷합니다.
 
 ## 플라야 델 카르멘 장보기 — 월마트·시장 가격
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/pdc-grocery.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/pdc-grocery.html
 지역: 플라야 델 카르멘 / 유형: 팁·결제·안전 / 공식 예약처: Walmart / Mercado 
 요약: 플라야 델 카르멘에는 대형 마트와 현지 시장이 있습니다. 물·과일·간식은 마트에서 사는 것이 저렴합니다.
 순서: 숙소 근처 Walmart·Chedraui 위치 확인 → 생수 6병 묶음 구매 → 시장에서 과일·타코 재료 → 현금 결제 우선, 카드 수수료 확인
@@ -550,7 +550,7 @@ Q. 마트에서 달러로 결제할 수 있나요?
 A. 가능하지만 환율이 불리합니다. 페소 또는 카드(페소 결제)를 쓰세요.
 
 ## 플라야 델 카르멘 세노테 — 반나절 3곳
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/pdc-cenote-tour.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/pdc-cenote-tour.html
 지역: 플라야 델 카르멘 / 유형: 유적·세노떼 / 공식 예약처: Riviera Maya Cenotes 
 요약: 플라야 델 카르멘 주변에 세노테가 많습니다. 반나절 투어로 3곳을 도는 상품이 일반적입니다.
 순서: 전날 투어 예약 (픽업 호텔) → 수영복·수건·방수 신발 준비 → 세노테 3곳 + 점심 코스 → 오후 5번가 복귀
@@ -559,7 +559,7 @@ Q. 세노테 투어에 아이가 갈 수 있나요?
 A. 대부분 가능하지만 구명조끼 사이즈를 확인하세요.
 
 ## 플라야 델 카르멘 비치클럽 — 최소 주문 비교
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/pdc-beach-club.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/pdc-beach-club.html
 지역: 플라야 델 카르멘 / 유형: 유적·세노떼 / 공식 예약처: Playa del Carmen Beach Clubs 
 요약: 플라야 델 카르멘 해변은 비치클럽이 많습니다. 최소 주문 금액과 선베드 조건이 다릅니다.
 순서: 해변을 걸으며 최소 주문 확인 → 평일 프로모션 여부 문의 → 선베드 위치(앞줄) 추가 요금 확인 → 음식 주문은 테이블에서
@@ -568,7 +568,7 @@ Q. 비치클럽에서 수영해도 되나요?
 A. 가능하지만 보트 통행 구간이 있으니 안내 부표를 확인하세요.
 
 ## 코스타 무헤레스 — 조용한 올인클루시브
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/costa-mujeres-hotel.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/costa-mujeres-hotel.html
 지역: 코스타 무헤레스 / 유형: 올인클루시브 호텔 / 공식 예약처: Costa Mujeres Resorts 
 요약: 코스타 무헤레스는 칸쿤 북쪽 해안의 조용한 리조트 지역입니다. 가격이 상대적으로 낮습니다.
 순서: 공식 사이트에서 리조트 선택 (성인/가족) → 공항 셔틀 포함 여부 확인 → 레스토랑 예약 정책 확인 → 주변 편의시설 거리 확인
@@ -577,7 +577,7 @@ Q. 코스타 무헤레스에서 여인의 섬을 갈 수 있나요?
 A. 푸에르토 후아레스까지 차로 20분, 페리로 이동합니다.
 
 ## 코스타 무헤레스 교통 — 공항·여인의 섬 접근
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/costa-mujeres-ferry.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/costa-mujeres-ferry.html
 지역: 코스타 무헤레스 / 유형: 공항 픽업·교통 / 공식 예약처: Ultramar / 공항 셔틀 https://www.ultramarferry.com/
 요약: 코스타 무헤레스는 공항에서 30분, 여인의 섬 페리 터미널에서 20분 거리입니다.
 순서: 공항 도착 후 예약한 셔틀 확인 (터미널 밖 호객 무시) → 리조트 체크인 후 페리 터미널까지 택시 → 페리 시간표 확인 후 여인의 섬 방문 → 복귀는 마지막 배 시간 확인
@@ -586,7 +586,7 @@ Q. 공항에서 코스타 무헤레스까지 택시 요금은?
 A. 편도 60~80달러 수준입니다. 셔틀 예약이 저렴합니다.
 
 ## 코스타 무헤레스 해변 — 파도와 산책
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/costa-mujeres-beach.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/costa-mujeres-beach.html
 지역: 코스타 무헤레스 / 유형: 유적·세노떼 / 공식 예약처: Costa Mujeres 
 요약: 코스타 무헤레스 해변은 파도가 잔잔하고 모래가 고운 편입니다. 리조트별 해변 구역이 나뉩니다.
 순서: 리조트 해변 구역 확인 → 오전 산책과 일출 감상 → 스노클 가능 구역 안내 확인 → 오후에는 그늘에서 휴식
@@ -595,7 +595,7 @@ Q. 코스타 무헤레스 바다는 수영하기 좋은가요?
 A. 대체로 잔잔합니다. 깃발과 리조트 안내를 따르세요.
 
 ## 여인의 섬 플라야 노르테 — 섬에서 가장 잔잔한 해변
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/isla-playa-norte.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/isla-playa-norte.html
 지역: 여인의 섬·코즈멜 / 유형: 유적·세노떼 / 공식 예약처: Isla Mujeres 
 요약: 플라야 노르테는 섬 북쪽의 얕고 잔잔한 해변입니다. 섬에서 수영하기 가장 좋은 곳입니다.
 순서: 페리 터미널에서 도보 10분 또는 골프카트 → 오전 일찍 도착해 그늘 자리 확보 → 얕은 물에서 스노클 → 해변 식당에서 세비체
@@ -604,7 +604,7 @@ Q. 플라야 노르테에 화장실이 있나요?
 A. 유료 화장실과 샤워 시설이 있습니다. 소액 현금을 준비하세요.
 
 ## 여인의 섬 골프카트 — 대여 조건과 일주 코스
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/isla-golf-cart.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/isla-golf-cart.html
 지역: 여인의 섬·코즈멜 / 유형: 공항 픽업·교통 / 공식 예약처: Isla Mujeres Golf Cart Rentals 
 요약: 여인의 섬은 작아 골프카트로 30분이면 일주합니다. 운전면허증과 보증금이 필요합니다.
 순서: 페리 터미널 근처 대여점에서 가격 비교 → 운전면허증·신분증 제시, 보증금 결제 → 섬 남쪽 Punta Sur까지 일주 → 주유 상태 확인 후 반납
@@ -613,7 +613,7 @@ Q. 골프카트에 4명이 탈 수 있나요?
 A. 4인승이 일반적입니다. 6인승도 있지만 요금이 다릅니다.
 
 ## 코즈멜 페리 — 플라야에서 45분, 결항 대비
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cozumel-ferry.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cozumel-ferry.html
 지역: 여인의 섬·코즈멜 / 유형: 공항 픽업·교통 / 공식 예약처: Ultramar / Winjet https://www.ultramarferry.com/
 요약: 코즈멜은 플라야 델 카르멘에서 페리로 45분입니다. 오후엔 파도로 결항이 생깁니다.
 순서: 부두에서 시간표 확인 후 왕복권 구매 → 출항 30분 전 탑승구 대기 → 멀미약 복용 (파도 있을 때) → 복귀는 17시 이전 배로
@@ -622,7 +622,7 @@ Q. 코즈멜 페리는 매일 운항하나요?
 A. 기상에 따라 결항될 수 있습니다. 전날 시간표를 확인하세요.
 
 ## 코즈멜 스노클 — 팔랑카르 리프와 해변 입수
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cozumel-snorkel.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cozumel-snorkel.html
 지역: 여인의 섬·코즈멜 / 유형: 투어·액티비티 / 공식 예약처: Cozumel Reef Tours 
 요약: 코즈멜은 카리브해 최고의 스노클 포인트입니다. 팔랑카르 리프는 보트로만 접근합니다.
 순서: 부두 주변 투어사에서 반나절 스노클 예약 → 장비 사이즈 확인 및 구명조끼 착용 → 리프 2곳 스노클 (보트 10분) → 투어 후 산미구엘 시내 산책
@@ -631,7 +631,7 @@ Q. 코즈멜에서 스쿠버도 가능한가요?
 A. 체험 다이빙이 가능하며 자격증 없이도 참여할 수 있습니다.
 
 ## 코즈멜 크루즈항 — 산미구엘 시내와 세관
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cozumel-cruise-port.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cozumel-cruise-port.html
 지역: 여인의 섬·코즈멜 / 유형: 공항 픽업·교통 / 공식 예약처: Puerta Maya / Punta Langosta 
 요약: 코즈멜에는 크루즈 부두가 여러 개 있습니다. 부두마다 시내까지 거리와 셔틀 유무가 다릅니다.
 순서: 도착 부두 이름 확인 (Puerta Maya·Punta Langosta·International) → 무료 셔틀 또는 도보로 시내 이동 → 세관 신고 후 입국 → 세금환급 카운터 위치 확인
@@ -640,7 +640,7 @@ Q. 크루즈에서 내려 시내까지 걸어갈 수 있나요?
 A. Puerta Maya는 멀어 택시가 필요하고, Punta Langosta는 도보로 갑니다.
 
 ## 푼타 수르 — 섬 남단 절벽과 마야 유적
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/isla-punta-sur.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/isla-punta-sur.html
 지역: 여인의 섬·코즈멜 / 유형: 유적·세노떼 / 공식 예약처: Punta Sur (Isla Mujeres) 
 요약: 여인의 섬 남단 절벽 공원입니다. 마야 여신 유적과 절벽 전망이 있습니다.
 순서: 골프카트로 섬 남쪽 끝까지 이동 → 입장권 구매 후 절벽 산책로 → 이과나 유적과 등대 전망 → 근처 해변에서 마무리
@@ -649,7 +649,7 @@ Q. 푼타 수르에 수영장이 있나요?
 A. 작은 천연 풀이 있습니다. 수영보다 전망 위주로 보세요.
 
 ## 여인의 섬 돌고래 체험 — 윤리적 선택 기준
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/isla-dolphin.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/isla-dolphin.html
 지역: 여인의 섬·코즈멜 / 유형: 투어·액티비티 / 공식 예약처: Dolphin Discovery https://www.dolphindiscovery.com/
 요약: 여인의 섬에는 돌고래 체험 시설이 있습니다. 프로그램과 사진 비용이 따로 붙습니다.
 순서: 공식 사이트에서 프로그램 종류 확인 → 사진 패키지 포함 여부 확인 → 수영복·수건 지참 → 체험 전 동물 복지 정책 확인
@@ -658,7 +658,7 @@ Q. 돌고래 체험은 아이도 가능한가요?
 A. 연령·신장 제한이 있습니다. 프로그램별로 확인하세요.
 
 ## 치첸이트사 — 쿠쿨칸 피라미드와 입장 시간
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/chichen-itza.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/chichen-itza.html
 지역: 세노떼·유적 / 유형: 유적·세노떼 / 공식 예약처: INAH Chichén Itzá https://www.chichenitza.inah.gob.mx/
 요약: 세계 신7대 불가사의 중 하나인 마야 피라미드입니다. 정오엔 더위와 인파가 절정입니다.
 순서: 개장 시간(08:00)에 맞춰 도착 → 입장권(주립+연방) 두 장 구매 확인 → 쿠쿨칸·천문대·세노테 순서 관람 → 정오 전 관람 마치고 이동
@@ -667,7 +667,7 @@ Q. 치첸이트사 입장료가 두 종류인가요?
 A. 주립(Illinois)과 연방(INAH) 입장료를 함께 내는 구조입니다. 총액을 확인하세요.
 
 ## 치첸이트사 투어 — 호텔 픽업과 세노테 포함
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/chichen-tour-pickup.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/chichen-tour-pickup.html
 지역: 세노떼·유적 / 유형: 공항 픽업·교통 / 공식 예약처: 취소·메이투안 투어 
 요약: 치첸이트사는 칸쿤에서 왕복 5시간입니다. 투어로 가면 픽업·점심·세노테가 포함됩니다.
 순서: 전날 투어 예약 (픽업 호텔 확인) → 오전 7시 픽업, 2시간 30분 이동 → 유적 2시간 관람 후 세노테·점심 → 저녁 칸쿤 복귀
@@ -676,7 +676,7 @@ Q. 치첸이트사를 렌터카로 갈 수 있나요?
 A. 가능하며 주차장이 있습니다. 왕복 5시간 운전 부담을 고려하세요.
 
 ## 도스 오호스 — 두 개의 눈, 스노클 코스
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cenote-dos-ojos.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cenote-dos-ojos.html
 지역: 세노떼·유적 / 유형: 유적·세노떼 / 공식 예약처: Cenote Dos Ojos https://www.dosojos.com/
 요약: 도스 오호스는 두 개의 동굴 입구가 이어진 세노테입니다. 스노클로 동굴 사이를 이동합니다.
 순서: 툴룸-코바 도로에서 입구 진입 → 입장권 구매 후 락커·샤워 이용 → 가이드와 함께 스노클 (동굴 내 조명 필요) → 수심 깊은 구간 주의
@@ -685,7 +685,7 @@ Q. 도스오호스에서 다이빙이 가능한가요?
 A. 케이브 다이빙 자격이 있으면 가능합니다. 일반은 스노클만 가능합니다.
 
 ## 익킬 — 치첸이트사 옆 원형 세노테
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cenote-ik-kil.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cenote-ik-kil.html
 지역: 세노떼·유적 / 유형: 유적·세노떼 / 공식 예약처: Cenote Ik Kil 
 요약: 익킬은 원형으로 뚫린 세노테로, 넝쿨이 늘어진 모습이 인상적입니다. 치첸이트사에서 5분 거리입니다.
 순서: 치첸이트사 관람 후 차로 5분 이동 → 입장권 구매 후 계단으로 내려가기 → 구명조끼 착용 (필수) → 수영 20~30분 후 샤워
@@ -694,7 +694,7 @@ Q. 익킬은 수심이 깊나요?
 A. 깊은 편이라 구명조끼가 사실상 필수입니다.
 
 ## 그란 세노테 — 툴룸 근처 거북이 세노테
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/gran-cenote.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/gran-cenote.html
 지역: 세노떼·유적 / 유형: 유적·세노떼 / 공식 예약처: Gran Cenote 
 요약: 툴룸 시내에서 5분 거리的大型 세노테입니다. 동굴과 개방 구역이 이어지고 거북이가 삽니다.
 순서: 오전 9시 이전 도착 (인파 회피) → 샤워 후 입수, 자외선 차단제 금지 → 동굴 구간은 가이드와 함께 → 수건·방수 가방 준비
@@ -703,7 +703,7 @@ Q. 그란 세노테에 주차장이 있나요?
 A. 있지만 오전에 금방 찹니다. 대중교통은 어렵습니다.
 
 ## 욱스말 — 푸크 양식 마야 유적
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/uxmal.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/uxmal.html
 지역: 세노떼·유적 / 유형: 유적·세노떼 / 공식 예약처: INAH Uxmal https://www.inah.gob.mx/
 요약: 욱스말은 푸크 양식의 곡선 건축이 특징인 유적입니다. 치첸이트사보다 한적합니다.
 순서: 메리다 또는 캄페체에서 차로 이동 → 개장 시간 확인 후 오전 관람 → 마법사의 피라미드·수녀원 사각형 → 저녁 빛과 소리 쇼 (운영 여부 확인)
@@ -712,7 +712,7 @@ Q. 욱스말에서 피라미드에 오를 수 있나요?
 A. 안전·보존 이유로 등반이 제한됩니다. 안내판을 따르세요.
 
 ## 바야돌리드 — 노란 도시와 세노테 사마
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/valladolid.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/valladolid.html
 지역: 세노떼·유적 / 유형: 유적·세노떼 / 공식 예약처: Valladolid 
 요약: 바야돌리드는 식민지 시대 건축이 남은 작은 도시입니다. 치첸이트사·익킬 관광의 거점입니다.
 순서: 칸쿤 또는 툴룸에서 버스(ADO)로 이동 → 중심 광장과 산세르바시오 성당 산책 → 세노테 사마(도심 세노테) 방문 → 다음 날 치첸이트사 오전 관람
@@ -721,7 +721,7 @@ Q. 바야돌리드에 하룻밤 묵을 만한가요?
 A. 치첸이트사 이른 관람을 원하면 1박이 효율적입니다.
 
 ## 세노테 사그라도 — 마야 제례 세노테
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cenote-sagrado.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cenote-sagrado.html
 지역: 세노떼·유적 / 유형: 유적·세노떼 / 공식 예약처: Cenote Sagrado (Chichén Itzá) 
 요약: 치첸이트사 안의 성스러운 세노테입니다. 마야 시대 제물을 바치던 곳으로 알려졌습니다.
 순서: 치첸이트사 관람 동선에 포함 → 세노테 주변 산책로 걷기 → 입수 금지 안내 확인 → 사진은 전망대에서
@@ -730,7 +730,7 @@ Q. 세노테 사그라도에서 수영할 수 있나요?
 A. 금지입니다. 관람만 가능합니다.
 
 ## 칸쿤 공항 택시 — 호객 피하고 정찰제 이용
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-airport-taxi.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-airport-taxi.html
 지역: 공항·교통 / 유형: 공항 픽업·교통 / 공식 예약처: Cancun Airport Transportation https://www.cancunairport.com/
 요약: 칸쿤 공항 도착장 밖에는 호객꾼이 많습니다. 공식 택시 카운터나 사전 예약 셔틀을 이용해야 합니다.
 순서: 입국장을 나와 호객꾼 무시, 공식 택시 카운터로 이동 → 목적지와 요금 확인 후 결제 → 차량 번호 확인 후 탑승 → 기사에게 팁 10% (선택)
@@ -739,7 +739,7 @@ Q. 공항에서 우버를 탈 수 있나요?
 A. 칸쿤에서는 우버 규제로 이용이 제한적입니다. 공식 셔틀·택시를 쓰세요.
 
 ## ADO 버스 — 칸쿤에서 툴룸·플라야·메리다
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-ado-bus.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-ado-bus.html
 지역: 공항·교통 / 유형: 공항 픽업·교통 / 공식 예약처: ADO https://www.ado.com.mx/
 요약: ADO는 멕시코 유카탄 반도를 잇는 버스 회사입니다. 칸쿤 시내 터미널에서 툴룸·플라야·메리다로 갑니다.
 순서: 칸쿤 시내 ADO 터미널에서 표 구매 (온라인 가능) → 출발 30분 전 승강장 대기 → 짐은 위탁 후 번호표 보관 → 도착지 터미널에서 택시 이동
@@ -748,7 +748,7 @@ Q. ADO 버스는 예약이 필요한가요?
 A. 성수기엔 온라인 예약을 권합니다. 현장 구매도 가능합니다.
 
 ## 칸쿤 렌터카 — 보험 강매와 주유 정책
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-rental-car.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-rental-car.html
 지역: 공항·교통 / 유형: 공항 픽업·교통 / 공식 예약처: 렌터카 브랜드 공식몰 
 요약: 칸쿤 렌터카는 보험 강매가 심합니다. 예약 조건과 보증금 한도를 미리 확인해야 합니다.
 순서: 공식몰에서 예약하고 보험 포함 여부 확인 → 픽업 시 추가 보험 권유 거절 의사 명확히 → 차량 흠집 사진·영상 촬영 → 주유 정책(풀-풀) 확인 후 반납
@@ -757,7 +757,7 @@ Q. 한국 면허로 렌트할 수 있나요?
 A. 가능하지만 국제면허증을 요구하는 업체가 많습니다.
 
 ## 칸쿤 공항 — 터미널 이동과 출국 수속
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-airport-tips.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-airport-tips.html
 지역: 공항·교통 / 유형: 공항 픽업·교통 / 공식 예약처: Cancun International Airport https://www.cancunairport.com/
 요약: 칸쿤 공항은 터미널이 4개로 나뉩니다. 항공사별 터미널과 이동 시간을 확인해야 합니다.
 순서: 항공권에서 터미널 확인 (T1~T4) → 터미널 간 무료 셔틀 이용 (10분 간격) → 체크인 후 세관 신고서 작성 → 출국 3시간 전 도착
@@ -766,7 +766,7 @@ Q. 공항 라운지가 있나요?
 A. T3·T4에 라운지가 있습니다. 카드사 무료 라운지 여부를 확인하세요.
 
 ## 칸쿤 우버 — 규제와 대안 택시
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-uber.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-uber.html
 지역: 공항·교통 / 유형: 공항 픽업·교통 / 공식 예약처: Cancun 이동 정보 
 요약: 칸쿤에서는 우버 이용이 제한적입니다. 호텔 택시나 사전 예약 셔틀이 현실적입니다.
 순서: 호텔 프런트에서 공식 택시 요금 확인 → 택시 탑승 전 요금 흥정 또는 정찰제 확인 → 차량 번호·기사 이름 기록 → 목적지 도착 후 요금 재확인
@@ -775,7 +775,7 @@ Q. 칸쿤에서 우버가 되나요?
 A. 규제로 사실상 이용이 어렵습니다. 공식 택시를 이용하세요.
 
 ## 칸쿤 환전 — 페소가 유리한 이유와 환전처
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-fx.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-fx.html
 지역: 전역(팁·결제) / 유형: 팁·결제·안전 / 공식 예약처: 멕시코 페소 환전 
 요약: 칸쿤은 달러가 통하지만 환율이 불리합니다. 페소로 환전해 쓰는 편이 10% 이상 저렴합니다.
 순서: 공항에서는 소액만 환전 (택시비 정도) → 시내 은행·환전소에서 여권 제시 후 환전 → 잔돈(20·50페소)을 넉넉히 확보 → 카드 결제 시 페소 청구 선택
@@ -784,7 +784,7 @@ Q. 달러로 결제하면 얼마나 손해인가요?
 A. 환율 1달러=18페소 기준으로 15~20%까지 손해 볼 수 있습니다.
 
 ## 칸쿤 ATM — 수수료와 스키밍 주의
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-atm.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-atm.html
 지역: 전역(팁·결제) / 유형: 팁·결제·안전 / 공식 예약처: 멕시코 은행 ATM 
 요약: 칸쿤 ATM은 수수료가 붙고 스키밍 위험이 있습니다. 은행 내부 기기를 이용하세요.
 순서: 은행 건물 안 ATM 선택 (길거리 기기 회피) → 카드 삽입 전 기기 상태 확인 → 필요 금액만 인출, 영수증 챙기기 → 카드 사용 알림 설정
@@ -793,7 +793,7 @@ Q. ATM에서 달러를 인출할 수 있나요?
 A. 일부 기기만 가능하고 환율이 불리합니다. 페소 인출을 권합니다.
 
 ## 칸쿤 안전 — 호텔존과 시내 주의점
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-safety.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-safety.html
 지역: 전역(팁·결제) / 유형: 팁·결제·안전 / 공식 예약처: Cancun 여행 안전 정보 
 요약: 칸쿤 호텔존은 비교적 안전하지만 시내 일부 구역은 야간 주의가 필요합니다. 마약·호객 제안은 거절하세요.
 순서: 귀중품은 호텔 금고에 보관 → 야간에는 호텔존 내 이동 또는 택시 → 낯선 사람의 음료·약물 권유 거절 → 긴급 911 (영어 가능)
@@ -802,7 +802,7 @@ Q. 칸쿤에서 렌터카 여행이 안전한가요?
 A. 주간 주요 도로는 안전하지만 야간 운전은 피하세요.
 
 ## 칸쿤 투어 예약 — 사기 피하는 확인 3가지
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-tour-booking-safety.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-tour-booking-safety.html
 지역: 전역(팁·결제) / 유형: 팁·결제·안전 / 공식 예약처: Profeco (멕시코 소비자청) https://www.gob.mx/profeco
 요약: 해변·거리에서 파는 투어는 저렴해 보이지만 실제 상품과 다르거나 환불이 안 됩니다.
 순서: 공원·투어 공식 사이트 또는 호텔 데스크에서 예약 → 예약 확인서에 날짜·픽업·포함 항목 기재 확인 → 현장 결제 시 영수증 요구 → 문제 발생 시 Profeco 신고
@@ -811,7 +811,7 @@ Q. 거리에서 투어를 사면 위험한가요?
 A. 상품 누락·환불 거부 사례가 있습니다. 공식 경로를 권합니다.
 
 ## 멕시코 입국 — 관광세(Visitax)와 입국카드
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-visitax.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-visitax.html
 지역: 전역(팁·결제) / 유형: 팁·결제·안전 / 공식 예약처: Visitax / INM https://www.visitax.gob.mx/
 요약: 킨타나로오주를 방문하면 관광세(Visitax)를 내야 합니다. 출국 시 확인하는 경우가 있습니다.
 순서: 공식 사이트에서 여권 정보로 결제 → QR 코드 저장 (오프라인 캡처) → 출국장에서 요청 시 제시 → 항공권·호텔 주소 확인
@@ -820,7 +820,7 @@ Q. Visitax는 꼭 내야 하나요?
 A. 킨타나로오주 방문객 대상이며, 확인 요청이 늘고 있습니다. 미리 결제하세요.
 
 ## 칸쿤 여행 중 아플 때 — 병원·약국 이용
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-medical.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-medical.html
 지역: 전역(팁·결제) / 유형: 팁·결제·안전 / 공식 예약처: Hospital Amerimed / 약국 
 요약: 칸쿤 호텔존에 영어 진료가 가능한 사설병원이 있습니다. 진료비는 선불 또는 카드 결제입니다.
 순서: 호텔 프런트에 병원 연락 요청 → 여권·보험증서 지참 → 진료 후 영수증·진단서 발급 요청 → 약국(Farmacia)에서 처방전 조제
@@ -829,7 +829,7 @@ Q. 응급실 이용 비용은?
 A. 사설병원 응급 진료는 수백 달러 수준입니다. 보험 가입을 권합니다.
 
 ## 칸쿤 고래상어 — 6~9월 시즌과 예약
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-whale-shark.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-whale-shark.html
 지역: 액티비티 / 유형: 투어·액티비티 / 공식 예약처: Whale Shark Tours (Isla Mujeres/Holbox) 
 요약: 6~9월에 칸쿤·여인의 섬 앞바다에 고래상어가 나타납니다. 보트 투어로 스노클합니다.
 순서: 시즌 초 예약 (주말 마감 빠름) → 멀미약 준비, 오전 출발 → 가이드와 함께 2명씩 입수 → 고래상어 3m 거리 유지
@@ -838,7 +838,7 @@ Q. 고래상어 투어는 아이도 가능한가요?
 A. 연령 제한이 있습니다. 예약 시 확인하세요.
 
 ## 칸쿤 딥씨 피싱 — 반일 차터와 면허
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-sportfishing.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-sportfishing.html
 지역: 액티비티 / 유형: 투어·액티비티 / 공식 예약처: Cancun Fishing Charters 
 요약: 칸쿤은 카리브해 낚시로 유명합니다. 반일 차터로 참치·돌핀피시를 노립니다.
 순서: 마리나에서 차터 예약 (4~8인) → 낚시 면허 포함 여부 확인 → 멀미약·자외선 차단 준비 → 잡은 물고기 조리 서비스 확인
@@ -847,7 +847,7 @@ Q. 낚시 초보도 가능한가요?
 A. 가이드가 장비 사용법을 알려줍니다. 초보도 참여 가능합니다.
 
 ## 칸쿤 카타마란 — 선셋 크루즈와 스노클
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-catamaran.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-catamaran.html
 지역: 액티비티 / 유형: 투어·액티비티 / 공식 예약처: Cancun Catamaran Tours 
 요약: 카타마란으로 무헤레스 섬이나 선셋을 즐기는 투어입니다. 음료·스노클이 포함되기도 합니다.
 순서: 마리나에서 투어 선택 (선셋/섬/스노클) → 출항 30분 전 탑승 → 구명조끼 위치 확인 → 음료 포함 여부 확인
@@ -856,7 +856,7 @@ Q. 카타마란에 아이가 탈 수 있나요?
 A. 대부분 가능하지만 구명조끼 사이즈를 확인하세요.
 
 ## 무사 리프 — 초보도 쉬운 스노클 명소
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-musa.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-musa.html
 지역: 액티비티 / 유형: 투어·액티비티 / 공식 예약처: MUSA (Museo Subacuático de Arte) 
 요약: 무사는 바다 밑 조각공원입니다. 수심이 얕아 스노클로도 조각을 볼 수 있습니다.
 순서: 호텔존 마리나에서 투어 예약 → 스노클 장비·구명조끼 착용 → 조각공원 위를 부유하며 관람 → 리프 2곳 추가 스노클
@@ -865,7 +865,7 @@ Q. 무사 리프는 수영 초보도 가능한가요?
 A. 구명조끼를 입으면 가능합니다. 가이드가 동행합니다.
 
 ## 칸쿤 정글 ATV — 세노테·짚라인 콤보
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-jungle-tour.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-jungle-tour.html
 지역: 액티비티 / 유형: 투어·액티비티 / 공식 예약처: Jungle Tours Cancun 
 요약: 칸쿤 외곽 정글에서 ATV·짚라인·세노테를 체험하는 투어입니다. 먼지와 물이 기본입니다.
 순서: 호텔 픽업 예약 → 긴팔·긴바지·운동화 착용 → ATV 안전 교육 후 주행 → 세노테에서 수영 후 샤워
@@ -874,7 +874,7 @@ Q. ATV 투어에 아이가 탈 수 있나요?
 A. 동승은 가능하지만 연령 제한이 있습니다. 예약 시 확인하세요.
 
 ## 칸쿤 돌고래 체험 — 프로그램과 사진 비용
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-dolphin.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-dolphin.html
 지역: 액티비티 / 유형: 투어·액티비티 / 공식 예약처: Dolphin Discovery Cancun https://www.dolphindiscovery.com/
 요약: 칸쿤 호텔존 인근에 돌고래 체험 시설이 있습니다. 프로그램별로 접촉 범위가 다릅니다.
 순서: 공식 사이트에서 프로그램 선택 → 픽업 포함 여부 확인 → 수영복·수건 지참 → 사진 구매 예산 설정
@@ -883,7 +883,7 @@ Q. 돌고래 체험은 몇 살부터인가요?
 A. 프로그램별로 다르며 보통 4~8세 이상입니다.
 
 ## 칸쿤 스냅 촬영 — 현지 포토그래퍼 예약
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-photo.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-photo.html
 지역: 액티비티 / 유형: 투어·액티비티 / 공식 예약처: Cancun Photographers 
 요약: 칸쿤 해변·세노테에서 스냅 촬영을 할 수 있습니다. 리조트는 외부 촬영 허가를 요구하기도 합니다.
 순서: 촬영 작가 포트폴리오 확인 후 예약 → 리조트 외부 촬영 허가 여부 문의 → 촬영 시간(일출·일몰) 조율 → 원본·보정본 전달 조건 확인
@@ -892,7 +892,7 @@ Q. 리조트에서 외부 작가 촬영이 되나요?
 A. 리조트마다 규정이 다릅니다. 사전 허가가 필요할 수 있습니다.
 
 ## 홀복스(Isla Holbox) — 칸쿤에서 2시간 반, 조용한 섬
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-holbox.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-holbox.html
 지역: 액티비티 / 유형: 투어·액티비티 / 공식 예약처: Holbox 
 요약: 홀복스는 차가 거의 없는 모래섬입니다. 플라밍고·고래상어 시즌에 인기입니다.
 순서: 칸쿤에서 차로 2시간, 치키라 페리 승선 → 섬 도착 후 골프카트 대여 → 해변 산책과 카이트서핑 구경 → 1박 후 복귀
@@ -901,7 +901,7 @@ Q. 홀복스를 당일치기로 갈 수 있나요?
 A. 왕복 5시간이라 1박을 권합니다.
 
 ## 리오 라가르토스 — 맹그로브 보트 투어
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-rio-lagarto.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-rio-lagarto.html
 지역: 액티비티 / 유형: 투어·액티비티 / 공식 예약처: Río Lagartos (Biotopo) 
 요약: 리오 라가르토스는 플라밍고와 악어가 사는 맹그로브 보호구역입니다. 칸쿤에서 2시간 30분입니다.
 순서: 투어 예약 (픽업 또는 자차) → 보트로 맹그로브 탐방 → 플라밍고 관찰 (계절) → 진흙 마스크 체험 (선택)
@@ -910,7 +910,7 @@ Q. 리오 라가르토스에서 수영할 수 있나요?
 A. 악어가 서식해 지정 구역 외 입수는 금지입니다.
 
 ## 칸쿤 공원 사진 패키지 — 셀카렛·셀하 비교
-URL: https://fortus0080-ctrl.github.io/chinapass/cancun/guides/cancun-xel-ha-photo.html
+URL: https://fortus0080-ctrl.github.io/localtrip/cancun/guides/cancun-xel-ha-photo.html
 지역: 액티비티 / 유형: 투어·액티비티 / 공식 예약처: Grupo Xcaret Photo Pass https://www.xcaret.com/
 요약: 셀카렛 계열 공원은 방수 카메라 사진 서비스를 판매합니다. 계정 하나로 여러 공원 사진을 모읍니다.
 순서: 입장 시 사진 패스 구매 여부 결정 → 공원 내 사진사에게 패스 QR 제시 → 온라인 계정에서 사진 다운로드 → 여러 공원 방문 시 하나의 패스로 통합

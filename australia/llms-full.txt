@@ -1,7 +1,7 @@
 # 오지캠프 (AussieCamp) 전체 가이드 원문 요약
 
 ## 호주 캠핑카 브랜드(Maui·Britz·Apollo·Jucy) 자사몰 비교 & 보험 절약법
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/campervan-brands.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/campervan-brands.html
 지역: 전국 공통 / 유형: 캠핑카·리로케이션 / 공식 예약처: Maui / Britz / Apollo / Jucy / Spaceships 자사몰 
 요약: 호주 캠핑카는 중개 사이트보다 각 브랜드 공식 자사몰 장기할인(Early Bird)과 자체 보험 vs 외부 면책보험 차이를 아는 것이 수십만 원을 아낍니다.
 순서: 신차급 프리미엄은 Maui/StarRV, 가성비 4~6인 가족형은 Britz/Apollo, 2인 소형은 Jucy/Spaceships 선택 → 공식 자사몰 'Specials' 탭의 얼리버드·장기 대여(14일+·21일+) 할인 코드 확인 → 창구에서 권하는 풀커버(하루 $45~$65) 대신, RentalCover 등 외부 여행자 자차면책 보험과 조건 비교 → 비포장도로(Unsealed Road) 주행 금지 조항 여부 반드시 체크 (일반 2WD 캠핑카는 비포장 진입 시 보험 무효)
@@ -10,7 +10,7 @@ Q. 한국 운전면허증으로 호주 캠핑카 운전이 가능한가요?
 A. 한국 운전면허증 + 국제운전면허증(또는 NAATI 공증 번역본)을 함께 지참하면 일반 승용 면허(2종 보통 이상)로 대부분 6인승 이하 캠핑카까지 운전 가능합니다.
 
 ## 호주 현지인 필수 앱(WikiCamps·CamperMate) & 오수 처리(Dump Point) 가이드
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/campsite-apps.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/campsite-apps.html
 지역: 전국 공통 / 유형: 국립공원·캠핑장 / 공식 예약처: WikiCamps Australia / CamperMate / FuelMap 
 요약: 호주 아웃백과 해안도로는 통신이 끊기는 구간이 많습니다. 무료 캠핑장, 샤워장, 오수 처리(Dump Point)를 찾는 현지인 필수 루틴을 정리했습니다.
 순서: WikiCamps Australia(유료 1회 약 $8) 또는 CamperMate(무료) 앱 설치 후 주별 오프라인 지도 다운로드 → 필터에서 'Free Camps', 'Showers', 'Dump Point(오수/화장실 비우는 곳)', 'Drinking Water' 체크 → 캠핑카 반납 전 반드시 지정 Dump Point에서 화장실 카세트(Black Water) 및 회수(Grey Water) 비우기 → FuelMap 앱으로 지역별 기름값 비교 (시내 벗어나기 전 미리 주유 필수)
@@ -19,7 +19,7 @@ Q. 호주에서 아무 주차장이나 차박(캠핑카 취침)해도 되나요?
 A. 아니요! 해안가 도심이나 국립공원 지정 구역 외 불법 차박 시 카운실 레인저에게 $200~$1,000 이상 벌금을 부과받습니다.
 
 ## 호주 홀리데이 파크(BIG4·Discovery·NRMA) 자사몰 직거래 & 멤버십 10% 할인
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/holiday-parks.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/holiday-parks.html
 지역: 전국 공통 / 유형: 홀리데이 파크·캐빈 / 공식 예약처: big4.com.au / discoveryholidayparks.com.au / nrmaparksandresorts.com.au 
 요약: 호주 로컬 캠핑장·캐빈 숙박은 아고다·부킹닷컴에 수수료가 붙거나 아예 객실이 안 풀립니다. 현지 3대 체인 자사몰과 멤버십 직거래가 정답입니다.
 순서: BIG4(가족·워터파크 강점), Discovery Parks(국립공원·아웃백 거점 강점), NRMA(시설 깔끔) 공식 사이트 직접 접속 → Powered Site(전기+수도 연결) vs Ensuite Site(전용 화장실) vs Cabin(독채 방갈로) 중 선택 → BIG4 Perks+ 또는 Discovery G'day Rewards 멤버십(약 $40~50/2년) 가입 시 1박부터 바로 10% 할인(최대 $50) 적용 → 체크인 마감(보통 17:00~18:00) 이후 도착 시 자사몰 예약 메모에 'Late Check-in' 사전 요청 필수
@@ -28,7 +28,7 @@ Q. Powered Site와 Unpowered Site 차이는 무엇인가요?
 A. Powered Site는 캠핑카에 외부 전기(240V)와 수도를 꽂아 에어컨·전자레인지·충전을 마음껏 쓸 수 있는 구역입니다.
 
 ## NSW 국립공원(시드니·블루마운틴·저비스베이) 자사몰 예약 & 차량 패스
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/nsw-parks.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/nsw-parks.html
 지역: NSW(시드니) / 유형: 국립공원·캠핑장 / 공식 예약처: nationalparks.nsw.gov.au 
 요약: 시드니 근교 블루마운틴, 저비스베이(Booderee 포함), 포트스테판, 바이런베이 캠핑장은 호주 OTA에 없고 NSW 국립공원 공식 사이트에서만 예약됩니다.
 순서: nationalparks.nsw.gov.au 접속 후 'Stay → Camping' 메뉴에서 지역·날짜 검색 → 캠핑장 이용료 외에 차량 1대당 국립공원 입장료(Park Entry Fee, 하루 약 $8~$12) 합산 확인 → 예약 확정 후 이메일로 온 예약번호와 차량 번호판(Rego) 입력 여부 확인 (렌터카 번호판은 픽업 후 마이페이지 수정) → 저비스베이 Booderee 국립공원은 원주민 자치 공원이라 별도 사이트(parksaustralia.gov.au/booderee)에서 예약
@@ -37,7 +37,7 @@ Q. 캠핑카 번호판을 아직 모르는데 미리 예약할 수 있나요?
 A. 네, 예약 시 임의로 입력하거나 비워두고 나중에 렌터카 픽업 후 웹사이트에서 번호판만 업데이트하면 됩니다.
 
 ## 호주 울룰루(Ayers Rock) 캠핑장·킹스캐년·카카두 국립공원 가이드
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/nt-uluru.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/nt-uluru.html
 지역: NT(울룰루) / 유형: 국립공원·캠핑장 / 공식 예약처: parksaustralia.gov.au/uluru / ayersrockresort.com.au 
 요약: 울룰루 주변은 숙박 시설이 사실상 Ayers Rock Resort 한 곳에 집중되어 있어, 자사몰 캠프그라운드 예약과 국립공원 패스 준비가 핵심입니다.
 순서: 울룰루·카타추타 국립공원 입장권(3일권 등)은 parksaustralia.gov.au/uluru 에서 사전 구매 → 숙박/캠핑카 자리는 Ayers Rock Resort Campground 공식 자사몰에서 Powered/Unpowered Site 예약 → 킹스캐년(Kings Canyon) 및 웨스트 맥도넬 산맥(NT Parks) 캠핑장은 nt.gov.au/parks 에서 별도 예약 → 한낮 사막 더위(11~3월)와 한겨울 새벽 영하(6~8월)에 대비해 에어컨/히터 전원 확보
@@ -46,7 +46,7 @@ Q. 울룰루까지 2WD 일반 캠핑카로 갈 수 있나요?
 A. 포장도로(Stuart Hwy → Lasseter Hwy)로 되어 있어 일반 2WD 캠핑카로도 앨리스스프링스·울룰루·킹스캐년까지 문제없이 이동 가능합니다.
 
 ## 퀸즐랜드(QLD) 국립공원 캠핑 & 카가리(프레이저 아일랜드) 4WD 퍼밋 가이드
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/qld-parks.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/qld-parks.html
 지역: QLD(케언즈·골드코스트) / 유형: 국립공원·캠핑장 / 공식 예약처: parks.desi.qld.gov.au 
 요약: 골드코스트·케언즈·휘트선데이즈 및 카가리(프레이저 아일랜드) 해변 캠핑은 QLD 주정부 사이트에서 '캠핑 퍼밋'과 '차량 퍼밋'을 따로 끊어야 합니다.
 순서: parks.desi.qld.gov.au 에서 회원가입 후 원하는 국립공원/해변 캠핑 구역(Zone) 선택 → 카가리(K'gari / Fraser Island)나 모튼 아일랜드는 4WD 차량 진입 허가증(Vehicle Access Permit)도 같은 사이트에서 별도 구매 → 발급된 캠핑 퍼밋 태그 번호를 출력해 차량 대시보드와 텐트에 부착 → 케언즈·에얼리비치(휘트선데이즈)는 열대 기후라 에어컨이 되는 Powered Site 또는 BIG4 캐빈 선호도가 높음
@@ -55,7 +55,7 @@ Q. 일반 2WD 캠핑카로 프레이저 아일랜드(카가리)에 들어갈 수
 A. 불가합니다. 모래섬이라 반드시 4WD 차량 및 4WD 허용 보험이 있어야 들어갈 수 있습니다.
 
 ## 호주 캠핑카 하루 $1~$5 편도 탁송(Relocation) 예약 노하우 총정리
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/relocation-deals.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/relocation-deals.html
 지역: 전국 공통 / 유형: 캠핑카·리로케이션 / 공식 예약처: Imoova / Transfercar / Britz·Apollo 자사몰 
 요약: 호주 현지인들이 가장 잘 쓰는 꿀팁: 렌터카 회사가 차를 다른 도시로 옮겨야 할 때 하루 $1~$5에 내놓는 편도 탁송(Relocation) 매물 잡는 법입니다.
 순서: Imoova(imoova.com) 및 Transfercar(transfercar.com.au)에서 출발·도착 도시(예: 시드니→브리즈번, 멜버른→애들레이드) 알림 설정 → Britz, Maui, Apollo, Jucy, Cruisin 자사몰 하단 'Relocation Deals' 페이지 직접 즐겨찾기 → 제공 일수(예: 4박 5일)와 포함 주행거리(km), 연료비 지원($100~$250 캐시백 포함 여부) 확인 후 즉시 카드 예약 → 보증금(Bond)과 면책 조건 확인 (Relocation은 기본 보험만 포함된 경우가 많아 추가 커버 여부 결정)
@@ -64,7 +64,7 @@ Q. Relocation 캠핑카는 왜 이렇게 싼가요?
 A. 성수기/비수기 전환 시 한 도시로 몰린 캠핑카를 다른 지점으로 옮기는 인건비 대신 여행자에게 초저가로 빌려주는 구조입니다.
 
 ## 태즈메이니아(크래들마운틴·와인글래스베이) 캠핑카·국립공원 패스 가이드
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/tas-parks.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/tas-parks.html
 지역: TAS(태즈메이니아) / 유형: 국립공원·캠핑장 / 공식 예약처: parks.tas.gov.au 
 요약: 호주 캠핑카 성지 태즈메이니아는 무료·저렴한 카운실 캠프사이트가 가장 많고, 국립공원 차량 패스(Holiday Pass) 1장으로 섬 전체를 돌 수 있습니다.
 순서: parks.tas.gov.au 에서 차량 1대당 'Holiday Pass'(최대 2개월 유효, 페리 포함 여부 확인) 온라인 구매 → 프레이시넷(Freycinet) 국립공원 내 캠핑장은 여름(12~2월) 추첨/사전 예약제 → 크래들 마운틴(Cradle Mountain) 입구는 Discovery Parks Cradle Mountain 자사몰에서 Powered Site나 캐빈 예약 권장 → WikiCamps로 바이날롱 베이(Bay of Fires) 무료 해변 캠핑장 위치 확인 후 일찍 자리 선점
@@ -73,7 +73,7 @@ Q. 태즈메이니아로 본토에서 캠핑카를 페리로 실어갈 수 있�
 A. 네, 멜버른(질롱)에서 Spirit of Tasmania 페리를 타거나, 호바트·론세스턴 공항에서 직접 캠핑카를 픽업할 수 있습니다.
 
 ## 빅토리아주(그레이트 오션 로드·윌슨스 프로몬토리) Parks Victoria 예약 가이드
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/vic-parks.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/vic-parks.html
 지역: VIC(멜버른) / 유형: 국립공원·캠핑장 / 공식 예약처: parks.vic.gov.au 
 요약: 멜버른 그레이트 오션 로드(아폴로베이·포트캠벨)와 윌슨스 프로몬토리 국립공원 캠핑장은 Parks Victoria 자사몰과 로컬 카라반 파크로 나뉘어 있습니다.
 순서: 국립공원 캠핑장(Blanket Bay, Aire River 등)은 bookings.parks.vic.gov.au 에서 계정 생성 후 예약 → 12사도 근처나 아폴로베이 시내는 BIG4 Apollo Bay 등 로컬 홀리데이 파크 자사몰 이용이 샤워·전기 면에서 쾌적 → 윌슨스 프로몬토리(Tidal River) 여름 성수기는 추첨(Ballot) 또는 오픈일 경쟁이 매우 치열함 → 그레이트 오션 로드는 야생 코알라가 많은 켄넷 리버(Kennett River) 인근 홀리데이 파크가 인기
@@ -82,7 +82,7 @@ Q. 그레이트 오션 로드 캠핑장 1박 추천 거점은 어디인가요?
 A. 중간 지점인 아폴로베이(Apollo Bay)나 12사도 인근 포트캠벨(Port Campbell)이 동선상 가장 좋습니다.
 
 ## 서호주(퍼스·마가렛리버·칼바리·엑스머스) Park Stay WA 예약 노하우
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-parks.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-parks.html
 지역: WA(퍼스) / 유형: 국립공원·캠핑장 / 공식 예약처: exploreparks.dbca.wa.gov.au 
 요약: 서호주 로드트립의 핵심인 에스페란스(럭키베이), 마가렛리버, 닝갈루 리프(케이프 레인지) 캠핑장은 Park Stay WA 자사몰에서 180일 전 광클이 필요합니다.
 순서: exploreparks.dbca.wa.gov.au (Park Stay WA)에서 가고 싶은 국립공원 캠핑장(Lucky Bay, Osprey Bay 등) 오픈일 계산 → 서호주 시간(AWST, 한국보다 1시간 느림) 기준 180일 전 자정 오픈 시 즉시 예약 → 국립공원 입장료는 개별 결제보다 'Holiday Park Pass(5일/14일/4주권)'를 미리 사두면 무제한 입장 가능 → 서호주는 주유소·마트 간격이 수백 km에 달하므로 물 10L 이상과 여분 식량을 항상 싣고 이동
@@ -91,7 +91,7 @@ Q. 서호주 국립공원 패스는 캠핑비까지 포함인가요?
 A. 아니요! Holiday Park Pass는 차량 입장료만 커버하며, 캠핑장 숙박비는 Park Stay WA에서 별도 결제해야 합니다.
 
 ## 퍼스공항 Dollar 렌터카 — 7일 렌트 실사용과 보험 함정
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-perth-airport-dollar.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-perth-airport-dollar.html
 지역: WA(퍼스) / 유형: 렌터카·공항 / 공식 예약처: Dollar Car Rental 호주 공식몰 https://www.dollar.com.au/
 요약: 퍼스공항 렌터카 카운터는 T1·T2 국제선과 T3·T4 국내선이 떨어져 있습니다. 반납 시간과 보험 면책 조건을 미리 확인하지 않으면 공항에서 30분을 잃습니다.
 순서: 퍼스공항 도착 후 렌터카 표지 따라 셔틀 또는 연결 통로로 카운터 이동 (T1·T2는 Redcliffe 지점) → 여권·한국 면허증·국제면허증(영문) 제시, 보증금 카드 등록 → 면책 보험(Excess Reduction) 가입 여부를 계약서에서 확인 — 기본 보험은 자기부담금 3,000~5,500호주달러 → 반납 시 주유 잔량과 차량 사진을 찍고 영수증 수령
@@ -100,7 +100,7 @@ Q. 한국 면허증만으로 렌트가 되나요?
 A. 영문 표기가 없으면 국제면허증이 필요합니다. 호주는 한국 면허증+국제면허증 조합을 요구하는 경우가 많습니다.
 
 ## 퍼스 킹스파크 — 무료 전망대와 야생화 시즌
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-perth-kings-park.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-perth-kings-park.html
 지역: WA(퍼스) / 유형: 도시·먹거리 / 공식 예약처: Botanic Gardens and Parks Authority https://www.bgpa.wa.gov.au/
 요약: 킹스파크는 퍼스 CBD를 내려다보는 도심 공원입니다. 9~11월 야생화 시즌에 가장 아름답고 입장은 무료입니다.
 순서: 퍼스 CAT 무료 버스(Red/Blue)로 킹스파크 정류장 하차 → State War Memorial 전망대에서 스완강·CBD 조망 → 식물원 산책로를 따라 1시간 코스 → 일몰 시간대에 다시 올라 야경
@@ -109,7 +109,7 @@ Q. 킹스파크 입장료가 있나요?
 A. 무료입니다. 주차만 유료(시간당 2~3호주달러)입니다.
 
 ## 퍼스 스완강 — 무료 CAT 버스와 사우스퍼스 페리
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-perth-swan-river.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-perth-swan-river.html
 지역: WA(퍼스) / 유형: 도시·먹거리 / 공식 예약처: Transperth https://www.transperth.wa.gov.au/
 요약: 퍼스는 스완강을 사이에 두고 CBD와 사우스퍼스가 나뉩니다. CAT 버스는 무료이고 페리로 강을 건너는 코스가 짧습니다.
 순서: 퍼스역에서 Blue CAT 버스 탑승 (무료) → Barrack Street Jetty에서 사우스퍼스행 페리 승선 → 사우스퍼스 산책로에서 CBD 스카이라인 사진 → 돌아와 엘리자베스 키 야경
@@ -118,7 +118,7 @@ Q. 퍼스 CAT 버스는 정말 무료인가요?
 A. 네, 시내 순환 CAT 버스는 무료입니다. 노선도는 정류장에 붙어 있습니다.
 
 ## 로트네스트 익스프레스 — 노스포트 06시 출항 실사용
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-perth-rottnest-express.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-perth-rottnest-express.html
 지역: WA(퍼스) / 유형: 투어·체험·페리 / 공식 예약처: Rottnest Express https://www.rottnestexpress.com.au/
 요약: 로트네스트 페리는 프리맨틀(노스포트·B Shed)과 퍼스 Barrack Street에서 출발합니다. 노스포트 06:00 첫 배는 섬에서 가장 조용한 오전을 만들어 줍니다.
 순서: 공식 사이트에서 날짜·시간대 예약 후 QR 이메일 보관 (체크인 불필요) → 출항 20분 전 노스포트 터미널 도착 — 주차는 Wilson Parking 앱 사전 결제 → QR을 크루에게 보여주고 승선, 25분 후 섬 도착 → 귀항은 B Shed 경유편도 선택 가능
@@ -127,7 +127,7 @@ Q. 페리 표에 섬 입장료가 포함되나요?
 A. 로트네스트 섬 입장료(Island Admission Fee)가 포함되어 발권됩니다. 별도 결제는 없습니다.
 
 ## 로트네스트 아일랜드 익스플로러 — 쿼카코치 홉온홉오프 27달러
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-rottnest-quokka-hoho.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-rottnest-quokka-hoho.html
 지역: WA(로트네스트) / 유형: 투어·체험·페리 / 공식 예약처: Quokka Coaches (Australian Pinnacle Tours) https://www.australianpinnacletours.com.au/
 요약: 로트네스트 섬은 자전거 아니면 이 순환버스가 유일한 대중교통입니다. 08:30 첫 차를 타면 주요 해변을 하루에 다 볼 수 있습니다.
 순서: 메인 버스 정류장에서 예약 확인서를 보여주고 손목밴드 수령 (스크린샷 불가, 원본 이메일 필요) → 08:30 첫 차로 스톱 19 西端(Wadjemup) 방면 이동 → West End·Pinky Beach·Little Salmon Bay에서 하차 후 다음 차로 이동 → 마지막 차 시간을 확인하고 16시 전 메인 정류장 복귀
@@ -136,7 +136,7 @@ Q. 홉온홉오프 표에 페리가 포함되나요?
 A. 포함되지 않습니다. 페리와 별도로 예약해야 합니다.
 
 ## 프리맨틀 마켓 — 주말 운영 시간과 먹거리
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-fremantle-markets.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-fremantle-markets.html
 지역: WA(퍼스) / 유형: 도시·먹거리 / 공식 예약처: Fremantle Markets https://www.fremantlemarkets.com.au/
 요약: 프리맨틀 마켓은 1897년부터 이어진 시장으로 금~일요일만 엽니다. 과일·치즈·수공예품이 한 건물에 모여 있습니다.
 순서: 퍼스역에서 프리맨틀선 기차 25분, 도보 10분 → 금 09:00~20:00 / 토·일 09:00~18:00 운영 확인 → Halls A·B 구분해서 과일·델리·기념품 순서로 보기 → 근처 프리맨틀 항구와 어시장 산책
@@ -145,7 +145,7 @@ Q. 프리맨틀 마켓은 매일 여나요?
 A. 아니요, 금·토·일요일만 운영합니다. 공휴일은 별도 공지가 있습니다.
 
 ## 퍼스 대중교통 — SmartRider 카드와 무료 CAT
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-perth-transperth.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-perth-transperth.html
 지역: WA(퍼스) / 유형: 도시·먹거리 / 공식 예약처: Transperth https://www.transperth.wa.gov.au/
 요약: 퍼스는 기차·버스·페리가 Transperth로 통합되어 있습니다. SmartRider 카드를 쓰면 요금이 20% 할인되고 하루 상한도 적용됩니다.
 순서: 퍼스역 매표소나 편의점에서 SmartRider 카드 구매 (카드값 10호주달러) → 웹사이트에 등록해 자동충전·할인 활성화 → 탑승·하차 시 카드 태그 (하차 태그 필수) → 시내 CAT 버스는 카드 없이 무료
@@ -154,7 +154,7 @@ Q. 한국 카드로 대중교통을 탈 수 있나요?
 A. 컨택리스 카드 태그가 가능한 노선이 있지만 SmartRider가 가장 저렴합니다.
 
 ## 퍼스 CBD 주차 — 무료 구간과 앱 결제
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-perth-parking.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-perth-parking.html
 지역: WA(퍼스) / 유형: 렌터카·공항 / 공식 예약처: City of Perth Parking https://www.cityofperthparking.com.au/
 요약: 퍼스 시내 주차는 시간당 4~8호주달러로 비쌉니다. 주말·공휴일 무료 구역과 앱 결제를 알아두면 하루 3만 원을 아낍니다.
 순서: 주차 표지판의 요금 시간(보통 월~금 08:00~17:00) 확인 → EasyPark 앱 또는 표지판 QR로 결제 → 일요일·공휴일 무료 구역은 초록 표지 → 퍼스역 근처는 만차가 빠르니 30분 여유
@@ -163,7 +163,7 @@ Q. 주차 위반 딱지는 얼마인가요?
 A. 100호주달러 안팎입니다. 렌터카 회사로 청구서가 오니 시간을 꼭 확인하세요.
 
 ## 옵터스 스타디움 — 경기 관람과 스타디움 투어
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-perth-optus-stadium.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-perth-optus-stadium.html
 지역: WA(퍼스) / 유형: 투어·체험·페리 / 공식 예약처: Optus Stadium https://www.optusstadium.com.au/
 요약: 옵터스 스타디움은 호주 최대급 경기장입니다. 비경기일에 스타디움 투어로 라커룸·루프탑을 볼 수 있습니다.
 순서: 공식 사이트에서 투어 날짜·시간 예약 → 퍼스역에서 스타디움 기차선(Stadium Station) 이용 → 투어 90분 — 미디어석·라커룸·VIP 룸 → 경기일이면 입장 2시간 전 도착
@@ -172,7 +172,7 @@ Q. 스타디움 투어는 사전 예약이 필요한가요?
 A. 네, 공식 사이트에서 시간대별로 예약합니다. 당일 현장 판매는 제한적입니다.
 
 ## 로트네스트 자전거 대여 — 전기 vs 일반, 22km 일주
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-rottnest-bike-hire.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-rottnest-bike-hire.html
 지역: WA(로트네스트) / 유형: 투어·체험·페리 / 공식 예약처: Rottnest Island Authority 자전거 대여 https://www.ria.wa.gov.au/
 요약: 섬 일주는 22km이고 언덕이 많습니다. 일반 자전거는 하루 30호주달러, 전기자전거는 70호주달러 안팎입니다.
 순서: 페리 도착 후 메인 정류장 옆 대여소에서 자전거 선택 → 헬멧 착용 의무 — 사이즈 확인 → 남쪽 West End 방면으로 시계방향 일주 (오전에 남쪽) → 반납 시간 확인 후 15분 전 도착
@@ -181,7 +181,7 @@ Q. 자전거 없이 섬을 볼 수 있나요?
 A. 홉온홉오프 버스로 주요 해변은 갈 수 있습니다. 자전거가 더 자유롭습니다.
 
 ## 로트네스트 핑키비치 — 스노클 장비 없이 즐기기
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-rottnest-pinky-beach.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-rottnest-pinky-beach.html
 지역: WA(로트네스트) / 유형: 도시·먹거리 / 공식 예약처: Rottnest Island Authority https://www.ria.wa.gov.au/
 요약: 핑키비치는 섬 남동쪽의 완만한 해변으로 스노클 입문에 좋습니다. 물이 얕고 파도가 약합니다.
 순서: 홉온홉오프 스톱 12 Pinky Beach 하차 → 모래사장 왼쪽 바위 지대에서 스노클 시작 → 물 온도가 낮으니 래시가드 착용 → 바스스 정류장 옆 카페에서 쉬기
@@ -190,7 +190,7 @@ Q. 핑키비치에 상어가 있나요?
 A. 해변에 상어 감시 안내판이 있습니다. 안내에 따라 수영하고, 혼자 멀리 나가지 마세요.
 
 ## 로트네스트 섬 숙박 — 새벽·일몰을 혼자 갖는 법
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-rottnest-stay.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-rottnest-stay.html
 지역: WA(로트네스트) / 유형: 홀리데이 파크·캐빈 / 공식 예약처: Rottnest Island Authority / Discovery Rottnest https://www.ria.wa.gov.au/
 요약: 섬 숙박은 1박 30만 원부터로 비쌉니다. 대신 마지막 배가 떠난 뒤의 해변과 새벽 쿼카를 볼 수 있습니다.
 순서: 공식 숙소(Governor's Lodge, Discovery Rottnest) 또는 ria.wa.gov.au의 유닛 예약 → 페리+숙박 패키지 여부 확인 → 짐은 최소로 — 섬 내 차량 없음 → 다음 날 07시 해변 산책 후 첫 배로 복귀
@@ -199,7 +199,7 @@ Q. 섬에서 하룻밤 자면 뭘 할 수 있나요?
 A. 일몰 해변, 별 관측, 새벽 쿼카 산책이 핵심입니다. 식당은 2곳뿐이라 예약을 권합니다.
 
 ## 로트네스트 쿼카 — 만지지도 먹이지도 말아야 하는 이유
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-rottnest-rules.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-rottnest-rules.html
 지역: WA(로트네스트) / 유형: 도시·먹거리 / 공식 예약처: Rottnest Island Authority https://www.ria.wa.gov.au/
 요약: 쿼카는 사람을 무서워하지 않아 쉽게 다가갑니다. 하지만 먹이 제공·접촉은 벌금 대상이고, 쿼카에게는 치명적입니다.
 순서: 셀피는 쿼카가 스스로 다가오게 두고 1m 거리 유지 → 음식·물을 절대 주지 않기 (과자·빵 금지) → 자전거 위에서 쿼카를 피해 서행 → 섬 내 쓰레기통 뚜껑 닫기
@@ -208,7 +208,7 @@ Q. 쿼카를 만질 수 있나요?
 A. 금지입니다. 접촉·먹이 제공은 벌금 대상이며 동물 건강에도 해롭습니다.
 
 ## 퍼스공항에서 CBD까지 — 공항선 기차 vs 택시
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-perth-airport-transfer.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-perth-airport-transfer.html
 지역: WA(퍼스) / 유형: 렌터카·공항 / 공식 예약처: Transperth Airport Line https://www.transperth.wa.gov.au/
 요약: 퍼스공항은 2022년 공항선이 개통해 CBD까지 기차로 20분입니다. 택시보다 10배 저렴합니다.
 순서: 터미널에서 Airport Line 표지 따라 지하 역사 이동 → SmartRider 카드 또는 카드 태그로 탑승 → 퍼스역까지 20분, CBD 도보 연결 → 짐이 많으면 퍼스역에서 택시로 짧게 이동
@@ -217,7 +217,7 @@ Q. 공항선은 24시간 운행하나요?
 A. 아니요, 첫차 05시경·막차 24시경입니다. 심야 도착은 택시나 차량 호출을 이용하세요.
 
 ## 마가렛리버 와이너리 — 시음료와 지정운전자 규칙
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-margaret-river-wineries.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-margaret-river-wineries.html
 지역: WA(마가렛리버) / 유형: 도시·먹거리 / 공식 예약처: Margaret River Wine Association https://www.margaretriver.wine/
 요약: 마가렛리버는 호주 3대 와인 산지입니다. 시음은 유료로 바뀌었고, 운전자는 반드시 시음하지 않아야 합니다.
 순서: 방문 전 3~4곳만 정해 동선 짜기 (Caves Road 축) → 시음 시 운전자 표시를 요청하면 별도 잔을 준다 → 점심은 와이너리 레스토랑 예약 (주말 필수) → 오후 4시 이후는 음주하지 않고 숙소 복귀
@@ -226,7 +226,7 @@ Q. 시음이 무료인 곳도 있나요?
 A. 예전엔 무료가 많았지만 지금은 10~15호주달러가 일반적이고 구매 시 차감해주는 곳도 있습니다.
 
 ## 던스보로 — 이글베이와 스노클 포인트
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-dunsborough-beach.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-dunsborough-beach.html
 지역: WA(마가렛리버) / 유형: 도시·먹거리 / 공식 예약처: City of Busselton https://www.busselton.wa.gov.au/
 요약: 던스보로는 마가렛리버 지역의 조용한 해변 마을입니다. 이글베이는 물이 잔잔해 가족 스노클에 좋습니다.
 순서: 버셀턴에서 차로 25분, 던스보로 타운 도착 → Eagle Bay·Meelup Beach 중 하나 선택 → 오전 물때 확인 후 스노클 → 저녁은 던스보로 타운에서 피시앤칩스
@@ -235,7 +235,7 @@ Q. 던스보로와 마가렛리버 중 어디에 묵을까요?
 A. 해변 중심이면 던스보로, 와이너리 중심이면 마가렛리버 타운이 편합니다.
 
 ## 버셀턴 부두(jetty) — 1.8km 수상 기차와 해저관
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-busselton-jetty.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-busselton-jetty.html
 지역: WA(마가렛리버) / 유형: 투어·체험·페리 / 공식 예약처: Busselton Jetty https://www.busseltonjetty.com.au/
 요약: 남반구 최장 목조 부두 1.8km를 수상 기차로 달립니다. 끝에는 수심 8m 해저 관람관이 있습니다.
 순서: 공식 사이트에서 기차+Underwater Observatory 콤보 예약 → 부두 입구 매표소에서 승차권 교환 → 기차 45분 왕복, 해저관 20분 해설 → 부두 입구 카페에서 쉬기
@@ -244,7 +244,7 @@ Q. 부두를 걸어서 갈 수 있나요?
 A. 도보 입장권(4호주달러)으로 가능하지만 왕복 3.6km입니다. 기차를 권합니다.
 
 ## 마가렛리버 동굴 — 4개 동굴 중 하나만 고르기
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-margaret-river-caves.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-margaret-river-caves.html
 지역: WA(마가렛리버) / 유형: 투어·체험·페리 / 공식 예약처: Margaret River Caves https://www.margaretrivercaves.com.au/
 요약: 마가렛리버 지역에는 주얼·레이크·마무스·응기리 동굴이 있습니다. 가이드 투어와 자유 관람이 나뉩니다.
 순서: 공식 사이트에서 동굴별 투어 시간 확인 → 주얼 케이브(가이드) 또는 레이크 케이브(자유) 선택 → 동굴 내부 기온 16도 — 겉옷 준비 → 예약 시간 15분 전 도착
@@ -253,7 +253,7 @@ Q. 동굴 투어 예약이 필요한가요?
 A. 가이드 투어는 인원 제한이 있어 사전 예약을 권합니다. 자유 관람 동굴은 현장 구매 가능합니다.
 
 ## 케이프 리웬 등대 — 인도양과 남극해가 만나는 곳
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-cape-leeuwin.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-cape-leeuwin.html
 지역: WA(마가렛리버) / 유형: 투어·체험·페리 / 공식 예약처: Cape Leeuwin Lighthouse https://www.capelights.com.au/
 요약: 호주 본토 최남서단 등대입니다. 인도양과 남극해가 만나는 지점 표지석이 있습니다.
 순서: 마가렛리버에서 차로 45분, Augusta 방면 → 등대 투어 시간 확인 후 매표 → 등대 176계단 오르기 (가이드 동행) → 근처 해안 바위 전망대 산책
@@ -262,7 +262,7 @@ Q. 등대 내부에 들어갈 수 있나요?
 A. 가이드 투어로만 가능합니다. 외부와 전망대는 무료입니다.
 
 ## 얼링업 서핑 — 초보 강습과 파도 시간
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-yallingup-surf.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-yallingup-surf.html
 지역: WA(마가렛리버) / 유형: 도시·먹거리 / 공식 예약처: Surfing WA / Yallingup https://www.surfingwa.com.au/
 요약: 얼링업은 서호주 서핑 성지입니다. 초보는 오전 파도가 잔잔한 시간에 강습을 받는 것이 좋습니다.
 순서: 현지 서핑 스쿨에서 2시간 그룹 강습 예약 → 래시가드·부기보드 제공 여부 확인 → 오전 7~9시 물때에 입수 → 강습 후 근처 카페에서 온수 샤워
@@ -271,7 +271,7 @@ Q. 서핑을 처음 해도 되나요?
 A. 초보 강습이 잘 갖춰져 있습니다. 수영 실력이 기본이고 12세 이상이 일반적입니다.
 
 ## 마가렛리버 숙소 — 홀리데이 파크와 와이너리 스테이
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-margaret-river-stay.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-margaret-river-stay.html
 지역: WA(마가렛리버) / 유형: 홀리데이 파크·캐빈 / 공식 예약처: Summerstar / BIG4 / Discovery https://www.summerstar.com.au/
 요약: 마가렛리버 숙소는 와이너리 스테이·캐빈·캠핑장으로 나뉩니다. 성수기엔 6개월 전 마감이 흔합니다.
 순서: 여행 시기 확정 후 홀리데이 파크 공식몰에서 캐빈 조회 → 2박 이상·비수기 할인 조건 확인 → 주방·세탁 시설 여부 체크 (장기 체류 시 중요) → 예약 후 무료취소 기한 메모
@@ -280,7 +280,7 @@ Q. 캠핑장과 캐빈 중 어디가 좋나요?
 A. 캐빈은 화장실·주방이 있어 편하고, 캠핑장은 비용이 절반입니다. 겨울엔 캐빈을 권합니다.
 
 ## 마가렛리버 먹거리 — 브루어리·치즈·초콜릿 코스
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-margaret-river-food.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-margaret-river-food.html
 지역: WA(마가렛리버) / 유형: 도시·먹거리 / 공식 예약처: Margaret River 지역 상점 
 요약: 마가렛리버는 와인 외에 브루어리·치즈 공방·초콜릿 공장이 이어집니다. 가족 여행이면 이 코스가 더 인기입니다.
 순서: 오전 치즈 공방에서 시식 후 소량 구매 → 점심은 브루어리에서 버거·맥주 플라이트 → 오후 초콜릿 공방과 올리브 오일 농장 → 저녁은 숙소 바비큐
@@ -289,7 +289,7 @@ Q. 아이와 갈 만한 곳이 있나요?
 A. 치즈·초콜릿 공방과 브루어리(주스 제공)는 가족에게 적합합니다. 와이너리 시음은 아이 동반이 제한됩니다.
 
 ## 올버니 더 갭·내추럴 브리지 — 무료 절경 3곳
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-albany-gap.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-albany-gap.html
 지역: WA(올버니·덴마크) / 유형: 도시·먹거리 / 공식 예약처: City of Albany https://www.albany.wa.gov.au/
 요약: 올버니는 남해안 절경이 모인 도시입니다. The Gap·Natural Bridge·Blowholes가 차로 10분 거리에 있습니다.
 순서: 올버니 시내에서 Torndirrup 국립공원 방면으로 이동 → The Gap 전망대 → Natural Bridge → Blowholes 순서 → 바람이 강한 날은 파도가 절벽을 넘으니 안전선 준수 → 돌아와 올버니 타운에서 저녁
@@ -298,7 +298,7 @@ Q. 올버니 절경은 하루에 다 볼 수 있나요?
 A. 네, 차로 반나절이면 충분합니다. 앨버니 타운의 옛 시가지도 함께 보세요.
 
 ## 앨버니 포경기지 박물관 — 6~10월 고래 관찰
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-albany-whaling.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-albany-whaling.html
 지역: WA(올버니·덴마크) / 유형: 투어·체험·페리 / 공식 예약처: Discovery Bay Albany https://www.discoverybay.com.au/
 요약: 옛 포경기지를 그대로 보존한 박물관입니다. 6~10월에는 해안에서 남방고래를 볼 수 있습니다.
 순서: 공식 사이트에서 입장권 예약 (고래 시즌엔 권장) → 오디오 가이드로 포경선·작업장 동선 관람 → 전망대에서 고래 분수 찾기 → 기념품점에서 지역 역사 책자
@@ -307,7 +307,7 @@ Q. 고래 투어도 있나요?
 A. 앨버니 항구에서 보트 투어가 있습니다. 해안 관찰만으로도 충분히 볼 수 있습니다.
 
 ## 덴마크 그린스풀 — 바위 사이 천연 수영장
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-denmark-greens-pool.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-denmark-greens-pool.html
 지역: WA(올버니·덴마크) / 유형: 도시·먹거리 / 공식 예약처: Denmark Visitor Centre https://www.denmark.com.au/
 요약: 그린스풀은 거대한 화강암 사이로 바닷물이 들어오는 천연 수영장입니다. 파도가 잔잔한 날만 입수 가능합니다.
 순서: 덴마크 타운에서 차로 20분, 주차장 도착 → 계단으로 내려가 수심·파도 확인 → 입수 시 바위 미끄럼 주의, 신발 착용 → 엘리펀트록 전망대까지 10분 산책
@@ -316,7 +316,7 @@ Q. 그린스풀은 수영해도 안전한가요?
 A. 잔잔한 날은 가능하지만 파도·조류가 강할 수 있습니다. 현지 안내판과 다른 방문객을 참고하세요.
 
 ## 월폴 밸리 오브 자이언츠 — 나무 위 산책로
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-walpole-tree-top.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-walpole-tree-top.html
 지역: WA(올버니·덴마크) / 유형: 투어·체험·페리 / 공식 예약처: Valley of the Giants https://www.valleyofthegiants.com.au/
 요약: 거대한 팅글 나무 위를 걷는 산책로입니다. 지상 40m 높이에서 숲을 내려다봅니다.
 순서: 덴마크에서 차로 40분, 월폴 도착 → 트리톱워크 입장권 구매 후 600m 코스 → 나무 위 흔들림이 있으니 손잡이 사용 → 지상 산책로(무료)와 고대 나무 관람
@@ -325,7 +325,7 @@ Q. 트리톱워크와 지상 산책로 중 뭘 골라야 하나요?
 A. 높이를 원하면 트리톱워크, 무료로 즐기려면 지상 산책로입니다.
 
 ## 펨버튼 트램 — 목재 수송선로와 카리 나무 숲
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-pemberton-tram.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-pemberton-tram.html
 지역: WA(올버니·덴마크) / 유형: 투어·체험·페리 / 공식 예약처: Pemberton Tramway Company https://www.pembertontramway.com.au/
 요약: 옛 목재 수송 철로를 달리는 트램입니다. 카리 나무 숲과 다리를 지나갑니다.
 순서: 펨버튼 타운 매표소에서 출발 시간 확인 → 왕복 코스 승차 후 숲 구간 창가 자리 → 중간 정류장에서 숲 산책 (선택) → 귀환 후 타운 카페
@@ -334,7 +334,7 @@ Q. 트램은 미리 예약해야 하나요?
 A. 성수기엔 예약을 권합니다. 비수기는 현장 구매도 가능합니다.
 
 ## 올버니 숙소 — 남해안 로드트립 중간 기착지
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-albany-stay.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-albany-stay.html
 지역: WA(올버니·덴마크) / 유형: 홀리데이 파크·캐빈 / 공식 예약처: BIG4 / Summerstar Albany https://www.big4.com.au/
 요약: 올버니는 퍼스와 에스페란스 사이 중간 기착지로 숙박 수요가 몰립니다. 홀리데이 파크 캐빈이 실속입니다.
 순서: BIG4·Summerstar 공식몰에서 올버니 지점 캐빈 조회 → 주방·세탁기 포함 여부 확인 → 체크인 시간(보통 14시) 전 도착하면 짐 보관 요청 → 다음 날 에스페란스 방면 출발
@@ -343,7 +343,7 @@ Q. 올버니에 호텔도 있나요?
 A. 시내에 모텔·호텔이 있지만 캐빈이 가족·장기 체류에 유리합니다.
 
 ## 덴마크 와이너리 — 마가렛리버보다 조용한 시음
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-denmark-wine.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-denmark-wine.html
 지역: WA(올버니·덴마크) / 유형: 도시·먹거리 / 공식 예약처: Denmark Wine Region https://www.denmark.com.au/
 요약: 덴마크는 남해안의 작은 와인 산지입니다. 규모는 작지만 시음실이 조용하고 가격이 합리적입니다.
 순서: 덴마크 타운 주변 와이너리 2곳 선정 → 시음 시간(보통 10~16시) 확인 → 운전자는 시음하지 않기 → 점심은 와이너리 레스토랑 또는 타운 베이커리
@@ -352,7 +352,7 @@ Q. 덴마크 와이너리는 예약이 필요한가요?
 A. 대부분 필요 없지만 소규모 농가는 예약을 권합니다.
 
 ## 에스페란스 베이 홀리데이 파크 — 스튜디오 캐빈 실사용
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-esperance-bay-park.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-esperance-bay-park.html
 지역: WA(에스페란스) / 유형: 홀리데이 파크·캐빈 / 공식 예약처: Summerstar Tourist Parks (Esperance Bay Holiday Park) https://www.summerstar.com.au/
 요약: 에스페란스 시내 중심, 162 Dempster Street에 있는 홀리데이 파크입니다. 스튜디오 캐빈은 2인 기준 주방·욕실이 갖춰져 있고 시내와 해변에 가깝습니다.
 순서: summerstar.com.au에서 에스페란스 베이 지점 선택, 캐빈 타입·날짜 조회 → 예약 시 도착 예정 시간을 입력 (늦으면 프런트 운영시간 확인) → 체크인 14시 이후, 체크아웃 10시 — 리셉션 운영 08:30~18:00 → 차량 번호를 예약에 등록하고 주차장 위치 확인
@@ -361,7 +361,7 @@ Q. 캐빈에 주방이 있나요?
 A. 스튜디오 캐빈은 간단한 조리 시설과 냉장고가 있습니다. 취사도구는 프런트에 요청하면 받을 수 있습니다.
 
 ## 럭키베이 — 캥거루 해변 캠핑 예약 180일 전쟁
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-esperance-lucky-bay.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-esperance-lucky-bay.html
 지역: WA(에스페란스) / 유형: 국립공원·캠핑장 / 공식 예약처: Park Stay WA (Cape Le Grand National Park) https://exploreparks.dbca.wa.gov.au/
 요약: 럭키베이는 백사장에 캥거루가 있는 것으로 유명한 캠핑장입니다. 자리는 Park Stay WA에서 방문일 180일 전에 열립니다.
 순서: exploreparks.dbca.wa.gov.au에서 Lucky Bay 캠프사이트 오픈일 계산 → 서호주 시간 자정(한국 01시) 오픈 시 즉시 예약 → 차량 1대·텐트 1동 기준으로 예약, 추가 인원 입력 → 도착 시 국립공원 입장료 별도 결제
@@ -370,7 +370,7 @@ Q. 럭키베이에 샤워 시설이 있나요?
 A. 간이 화장실과 야외 샤워만 있습니다. 온수는 없으니 시내 숙소에서 씻는 편이 좋습니다.
 
 ## 케이프 르 그랑 — 르 그랑 해변과 프렌치맨 피크
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-esperance-le-grand.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-esperance-le-grand.html
 지역: WA(에스페란스) / 유형: 국립공원·캠핑장 / 공식 예약처: Cape Le Grand National Park https://exploreparks.dbca.wa.gov.au/
 요약: 케이프 르 그랑 국립공원은 에스페란스 최고의 해변들을 품고 있습니다. 르 그랑 해변은 흰 모래와 바위가 절경입니다.
 순서: 에스페란스에서 차로 1시간, 국립공원 입구에서 입장권 구매 → 르 그랑 해변 주차 후 바위 왼쪽 스노클 → 프렌치맨 피크 정상 30분 등반 (전망) → 헬파이어 베이에서 일몰
@@ -379,7 +379,7 @@ Q. 국립공원 입장료는 며칠 유효한가요?
 A. 차량 기준 1일권이 기본이고, Holiday Park Pass(2주권)가 별도로 있습니다.
 
 ## 에스페란스 핑크레이크 — 물색이 진한 시기와 전망
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-esperance-pink-lake.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-esperance-pink-lake.html
 지역: WA(에스페란스) / 유형: 도시·먹거리 / 공식 예약처: Lake Hillier / Pink Lake Esperance 
 요약: 에스페란스 근처에는 분홍빛 호수가 여러 곳 있습니다. 물색은 염도와 조류에 따라 계절마다 다릅니다.
 순서: 에스페란스에서 차로 10분, Pink Lake 전망대 도착 → 오전 햇빛이 강할 때 색이 가장 진함 → 호수에 들어가지 않기 (염도 높음) → 이어서 Great Ocean Drive 40km 드라이브
@@ -388,7 +388,7 @@ Q. 핑크레이크는 항상 분홍색인가요?
 A. 아니요. 계절·염도에 따라 다르고, 진한 분홍을 보려면 건조한 시기가 좋습니다.
 
 ## 레이븐스소프 그린헤이븐 관광파크 — 이메일 직예약 실사용
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-ravensthorpe-greenhaven.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-ravensthorpe-greenhaven.html
 지역: WA(에스페란스) / 유형: 홀리데이 파크·캐빈 / 공식 예약처: Green Haven Tourist Park https://www.greenhaventouristpark.com.au/
 요약: 퍼스와 에스페란스 사이 레이븐스소프의 관광파크입니다. 공식 홈페이지 문의 폼으로 예약하면 중개 수수료가 없고 답장이 빠릅니다.
 순서: greenhaventouristpark.com.au 문의 폼에 날짜·인원·객실 타입 기재 → 회신 메일로 요금 확인 후 카드 정보 전달 (도착일에 결제) → 도착 후 컨택트리스 등록 — 잠금장치 비밀번호를 메일로 받음 → 체크아웃 10시, 열쇠는 지정된 곳에 반납
@@ -397,7 +397,7 @@ Q. 예약금을 미리 내야 하나요?
 A. 객실 보증은 카드 정보로 하고 결제는 도착일에 이뤄집니다. 72시간 전 취소 규정이 적용됩니다.
 
 ## 에스페란스 주유·장보기 — 다음 도시까지 400km 대비
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-esperance-fuel-food.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-esperance-fuel-food.html
 지역: WA(에스페란스) / 유형: 도시·먹거리 / 공식 예약처: FuelWatch WA https://www.fuelwatch.wa.gov.au/
 요약: 에스페란스에서 퍼스까지 700km, 노스만 방면은 400km 무인 구간입니다. 출발 전 주유와 식수를 반드시 채우세요.
 순서: 에스페란스 시내 주유소에서 만땅 (FuelWatch로 최저가 확인) → 물 10L·간식·응급키트 구비 → Coles/Woolworths에서 3일치 식량 구매 → 다음 주유소 위치를 미리 지도에 표시
@@ -406,7 +406,7 @@ Q. 에스페란스에 대형 마트가 있나요?
 A. Coles와 Woolworths가 있습니다. 일요일 영업시간이 짧으니 확인하세요.
 
 ## 칼바리 스카이워크 — 협곡 위 100m 전망대 무료 코스
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-kalbarri-skywalk.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-kalbarri-skywalk.html
 지역: WA(칼바리·제럴턴) / 유형: 도시·먹거리 / 공식 예약처: Kalbarri Skywalk (Parks and Wildlife WA) https://exploreparks.dbca.wa.gov.au/
 요약: 칼바리 협곡 위로 뻗은 전망대 두 개가 있습니다. 입장은 무료이고 일몰 시간대가 가장 아름답습니다.
 순서: 칼바리 타운에서 차로 20분, Murchison Gorge 주차장 → 스카이워크 두 플랫폼 모두 걸어보기 → 일몰 30분 전 도착해 협곡 색 변화 관찰 → 해질 무렵 캥거루·에뮤 출현 주의
@@ -415,7 +415,7 @@ Q. 스카이워크에 입장료가 있나요?
 A. 전망대 자체는 무료이고, 칼바리 국립공원 차량 입장료만 있습니다.
 
 ## 칼바리 네이처스 윈도우 — 절벽 바위 창과 해안 절경
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-kalbarri-natures-window.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-kalbarri-natures-window.html
 지역: WA(칼바리·제럴턴) / 유형: 도시·먹거리 / 공식 예약처: Kalbarri National Park https://exploreparks.dbca.wa.gov.au/
 요약: 파도가 바위를 뚫어 만든 자연 창입니다. 칼바리 해안 절벽 구간의 대표 포토스팟입니다.
 순서: 칼바리 타운에서 해안 도로로 20분 → Natural Bridge와 Nature's Window 주차장 구분 확인 → 돌길이 미끄러우니 운동화 착용 → 일몰 시간대 촬영
@@ -424,7 +424,7 @@ Q. 네이처스 윈도우와 스카이워크 거리?
 A. 차로 40분 거리입니다. 같은 날 오전·오후로 나눠 보세요.
 
 ## 아브롤호스 제도 — 경비행기+보트 당일 투어
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-geraldton-abrolhos.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-geraldton-abrolhos.html
 지역: WA(칼바리·제럴턴) / 유형: 투어·체험·페리 / 공식 예약처: Abrolhos Islands Tours https://www.abrolhosis.com.au/
 요약: 제럴턴 앞바다의 산호 제도입니다. 경비행기로 이동해 스노클·낚시를 하는 당일 투어가 있습니다.
 순서: 제럴턴 관광안내소에서 투어 가능일 확인 (주 2~3회) → 예약 시 체중·수하물 제한 확인 (경비행기) → 아침 출발, 오후 복귀 — 멀미약 준비 → 스노클·선크림 지참
@@ -433,7 +433,7 @@ Q. 아브롤호스는 당일치기로 가능한가요?
 A. 가능하지만 날씨 영향을 크게 받습니다. 1박 투어도 있습니다.
 
 ## 주리엔베이 — 퍼스에서 2시간, 형제바다 스노클
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-jurien-bay.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-jurien-bay.html
 지역: WA(칼바리·제럴턴) / 유형: 도시·먹거리 / 공식 예약처: Jurien Bay Tourist Park https://www.jurienbaytouristpark.com.au/
 요약: 주리엔베이는 퍼스 북쪽 220km의 작은 해변 마을입니다. 바다사자 투어와 스노클로 유명합니다.
 순서: 퍼스에서 Indian Ocean Drive로 2시간 30분 → 주리엔베이 타운에서 바다사자 투어 예약 → 오전 투어 후 해변 산책 → 피너클스까지 1시간 더 북상
@@ -442,7 +442,7 @@ Q. 주리엔베이에서 바다사자를 볼 수 있나요?
 A. 보트 투어로 바다사자 군락을 볼 수 있습니다. 해변에서는 가끔 헤엄치는 개체를 봅니다.
 
 ## 제럴턴 — HMAS 시드니 기념관과 해안 전망
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-geraldton-hmas.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-geraldton-hmas.html
 지역: WA(칼바리·제럴턴) / 유형: 투어·체험·페리 / 공식 예약처: HMAS Sydney II Memorial https://www.geraldtontourism.com.au/
 요약: 제럴턴은 서호주 중서부의 거점 도시입니다. HMAS 시드니 기념관에서 인도양 일몰을 볼 수 있습니다.
 순서: 제럴턴 시내에서 기념관 주차장으로 이동 → 돔 전망대와 이름 새겨진 벽 관람 → 일몰 시간대 인도양 조망 → 시내 카페에서 저녁
@@ -451,7 +451,7 @@ Q. 제럴턴에서 아브롤호스까지 얼마나 걸리나요?
 A. 보트로 1시간 30분, 경비행기로 30분입니다.
 
 ## 몽키미아 돌고래 먹이주기 — 시간대와 입장
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-monkey-mia.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-monkey-mia.html
 지역: WA(샤크베이·카나번) / 유형: 투어·체험·페리 / 공식 예약처: Monkey Mia Dolphin Resort / Parks and Wildlife https://www.sharkbay.org/
 요약: 몽키미아는 야생 돌고래가 해변까지 오는 곳입니다. 먹이주기는 하루 1~2회, 공식 진행 요원이 통제합니다.
 순서: 입구에서 국립공원 입장료 결제 후 해변으로 → 오전 7:45경 진행 공지 확인, 지정 구역 대기 → 발목까지만 입수 — 무릎 이상 들어가면 퇴장 → 리조트 카페에서 아침
@@ -460,7 +460,7 @@ Q. 돌고래에게 직접 먹이를 줄 수 있나요?
 A. 선발된 소수만 가능하며 진행 요원의 안내에 따라야 합니다. 대부분은 관찰만 합니다.
 
 ## 샤크베이 — 세계유산 스트로마톨라이트와 이글 블러프
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-shark-bay-ocean-park.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-shark-bay-ocean-park.html
 지역: WA(샤크베이·카나번) / 유형: 국립공원·캠핑장 / 공식 예약처: Shark Bay World Heritage https://www.sharkbay.org/
 요약: 샤크베이는 지구에서 가장 오래된 생명체 스트로마톨라이트가 사는 세계유산 지역입니다.
 순서: 하멜린풀에서 스트로마톨라이트 관찰 (보드워크) → 이글 블러프 전망대에서 만 전경 → 셸비치(조개껍데기 해변) 산책 → 몽키미아까지 차로 40분
@@ -469,7 +469,7 @@ Q. 셸비치는 정말 조개껍데기인가요?
 A. 네, 수미터 두께의 조개껍데기층으로 이루어진 해변입니다. 조개 반출은 금지입니다.
 
 ## 카나번 — 우주추적국 박물관과 바나나 농장
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-carnarvon-space.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-carnarvon-space.html
 지역: WA(샤크베이·카나번) / 유형: 투어·체험·페리 / 공식 예약처: Carnarvon Space and Technology Museum https://www.carnarvonmuseum.org.au/
 요약: 카나번은 아폴로 시대 우주 추적 기지가 있던 도시입니다. 박물관에서 당시 장비와 통신 체험을 할 수 있습니다.
 순서: 카나번 시내에서 박물관 방문 (10~16시) → 추적 안테나와 통제실 전시 관람 → 근처 바나나·망고 농장 직판장 들르기 → 해안 선착장 산책
@@ -478,7 +478,7 @@ Q. 카나번은 로드트립 중 하루 묵을 만한가요?
 A. 주유·장보기·숙박이 모두 가능한 중간 기착지로 적합합니다.
 
 ## 코랄베이 — 해변에서 바로 닿는 닝갈루 리프
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-coral-bay-ningaloo.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-coral-bay-ningaloo.html
 지역: WA(샤크베이·카나번) / 유형: 투어·체험·페리 / 공식 예약처: Coral Bay Visitor Centre https://www.coralbay.org/
 요약: 코랄베이는 해변에서 수영만 해도 산호와 물고기를 볼 수 있는 곳입니다. 닝갈루 리프의 남쪽 입구입니다.
 순서: 빌리즈 비치 주차장에서 스노클 준비 → 물때 확인 후 리프 안쪽에서 스노클 → 드리프트 스노클 투어 예약 (보트) → 일몰은 마우스 폴 비치
@@ -487,7 +487,7 @@ Q. 코랄베이에서 고래상어를 볼 수 있나요?
 A. 3~7월 시즌에 투어가 운영됩니다. 예약은 2~3일 전에도 마감됩니다.
 
 ## 닝갈루 리프 — 해변별 입장료와 오이스터 스택
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-exmouth-ningaloo.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-exmouth-ningaloo.html
 지역: WA(엑스머스·닝갈루) / 유형: 국립공원·캠핑장 / 공식 예약처: Ningaloo Marine Park (Parks and Wildlife) https://exploreparks.dbca.wa.gov.au/
 요약: 닝갈루는 호주 최대 산호초입니다. 엑스머스 북쪽 해변마다 입구가 있고 차량 입장권으로 모두 이용합니다.
 순서: 엑스머스 방문자센터에서 해변 지도 수령 → Turquoise Bay·Oyster Stacks 입장권 결제 → 물때표 확인 후 스노클 (오이스터 스택은 만조만) → 일몰은 Lighthouse Bay
@@ -496,7 +496,7 @@ Q. 닝갈루 리프 입장료는 어떻게 내나요?
 A. 해변 입구 봉투에 현금을 넣거나 온라인으로 결제합니다. 차량 기준입니다.
 
 ## 닝갈루 고래상어 투어 — 3~7월 시즌과 예약
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-exmouth-whale-shark.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-exmouth-whale-shark.html
 지역: WA(엑스머스·닝갈루) / 유형: 투어·체험·페리 / 공식 예약처: Ningaloo Whale Shark Tours https://www.visitningaloo.com.au/
 요약: 닝갈루는 고래상어를 만날 확률이 세계에서 가장 높은 곳입니다. 3~7월 시즌에 보트 투어가 운영됩니다.
 순서: 엑스머스에서 투어사 3곳 비교 후 예약 (스노클 포함 여부) → 출발 전날 장비 사이즈 확정 → 오전 출발, 보트 1시간 후 스노클 2~3회 → 사진·영상 패키지 포함 여부 확인
@@ -505,7 +505,7 @@ Q. 고래상어를 못 보면 환불되나요?
 A. 투어사마다 다릅니다. 재승선 무료 또는 부분 환불 조건을 예약 전 확인하세요.
 
 ## 케이프 레인지 국립공원 — 야디 크리크 협곡
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-cape-range.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-cape-range.html
 지역: WA(엑스머스·닝갈루) / 유형: 국립공원·캠핑장 / 공식 예약처: Cape Range National Park https://exploreparks.dbca.wa.gov.au/
 요약: 케이프 레인지는 닝갈루 리프와 맞닿은 협곡 국립공원입니다. 붉은 절벽과 에메랄드 바다가 대비됩니다.
 순서: 엑스머스에서 차로 40분, 입구에서 입장권 구매 → Yardie Creek 협곡 산책 (왕복 1시간) → Sandy Bay·Osprey Bay 해변 스노클 → 석양에 케이프 레인지 도로 드라이브
@@ -514,7 +514,7 @@ Q. 케이프 레인지에서 캠핑할 수 있나요?
 A. Osprey Bay 등 지정 캠프장에서 가능하며 Park Stay WA 예약이 필요합니다.
 
 ## 엑스머스 숙소 — 고래상어 시즌 6개월 전 예약
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-exmouth-stay.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-exmouth-stay.html
 지역: WA(엑스머스·닝갈루) / 유형: 홀리데이 파크·캐빈 / 공식 예약처: RAC Exmouth Cape Holiday Park / Ningaloo Lighthouse https://www.rac.com.au/
 요약: 엑스머스는 고래상어 시즌(3~7월)에 숙소가 완전히 매진됩니다. 캐빈·캠프장 모두 일찍 예약해야 합니다.
 순서: 여행 날짜 확정 후 RAC·Ningaloo Lighthouse 공식몰 조회 → 캐빈은 6개월, 캠프장은 3개월 전 예약 → 주방·에어컨 여부 확인 (여름 40도) → 투어 픽업 지점과의 거리 확인
@@ -523,7 +523,7 @@ Q. 엑스머스에 대형 마트가 있나요?
 A. IGA가 있고 가격은 비쌉니다. 카나번에서 장을 보고 오는 편이 저렴합니다.
 
 ## 카리지니 — 협곡 4곳과 수영 지점
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-karijini-gorges.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-karijini-gorges.html
 지역: WA(카리지니) / 유형: 국립공원·캠핑장 / 공식 예약처: Karijini National Park https://exploreparks.dbca.wa.gov.au/
 요약: 카리지니는 25억 년 된 암석이 깎여 만들어진 협곡 국립공원입니다. 협곡마다 수영 지점이 있습니다.
 순서: 토머스 프라이스 방문자센터에서 지도와 물 상황 확인 → Dales Gorge(포티스큐 폭포·서큘러 풀) 산책 → Hamersley Gorge·Joffre Gorge는 차로 이동 → 일몰은 옥스서 전망대
@@ -532,7 +532,7 @@ Q. 카리지니는 4WD가 필요한가요?
 A. 주요 협곡은 일반 승용차로 접근 가능하지만 비포장 구간이 있습니다. 렌터카 보험 조건을 확인하세요.
 
 ## 카리지니 캠프장 — 사바나 캠프와 예약
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-karijini-camp.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-karijini-camp.html
 지역: WA(카리지니) / 유형: 국립공원·캠핑장 / 공식 예약처: Karijini Eco Retreat / Dales Campground https://exploreparks.dbca.wa.gov.au/
 요약: 카리지니 숙박은 국립공원 캠프장과 에코 리트리트로 나뉩니다. 캠프장은 저렴하지만 시설이 기본입니다.
 순서: Park Stay WA에서 Dales Campground 예약 (성수기 필수) → 에코 리트리트는 공식 사이트에서 사파리 텐트 예약 → 물·식량은 토머스 프라이스에서 보충 → 밤 기온이 크게 떨어지니 침낭 준비
@@ -541,7 +541,7 @@ Q. 카리지니에 샤워가 있나요?
 A. Dales 캠프장은 간이 샤워가 있고 온수는 제한적입니다. 에코 리트리트는 온수 샤워가 됩니다.
 
 ## 필바라 광산 투어 — 토머스 프라이스 채굴 현장
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-pilbara-tom-price.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-pilbara-tom-price.html
 지역: WA(카리지니) / 유형: 투어·체험·페리 / 공식 예약처: Rio Tinto Pilbara Mine Tours https://www.riotinto.com/
 요약: 필바라는 호주 철광석 산업의 중심입니다. 토머스 프라이스에서 광산 투어가 운영됩니다.
 순서: 방문자센터에서 투어 일정 확인 후 예약 → 긴 바지·닫힌 신발 착용 (안전 규정) → 버스로 채굴 현장·적재장 견학 → 더스터/모자 지참
@@ -550,7 +550,7 @@ Q. 광산 투어에 카메라를 가져갈 수 있나요?
 A. 가능하지만 일부 구역 촬영이 제한됩니다. 가이드 안내를 따르세요.
 
 ## 브룸 케이블 비치 — 낙타 투어와 일몰
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-broome-cable-beach.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-broome-cable-beach.html
 지역: WA(브룸) / 유형: 도시·먹거리 / 공식 예약처: Cable Beach https://www.broome.com.au/
 요약: 브룸 케이블 비치는 22km 백사장으로 유명합니다. 일몰 낙타 투어가 대표 체험입니다.
 순서: 일몰 1시간 전 해변 도착, 주차장 확인 → 낙타 투어 예약 시간 30분 전 집결 → 낙타 탑승 후 해변 일몰 관람 → 투어 후 해변 산책
@@ -559,7 +559,7 @@ Q. 케이블비치에서 수영해도 되나요?
 A. 해파리(11~4월)와 조류 주의 안내가 있습니다. 안내판과 해수욕 안전 표지를 확인하세요.
 
 ## 브룸 Summerstar — 진주 산지의 홀리데이 파크
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-broome-summerstar.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-broome-summerstar.html
 지역: WA(브룸) / 유형: 홀리데이 파크·캐빈 / 공식 예약처: Summerstar Broome Vacation Village https://www.summerstar.com.au/
 요약: 브룸의 대표 홀리데이 파크입니다. 건기 시즌엔 캐빈·캠프장 모두 몇 달 전 마감됩니다.
 순서: summerstar.com.au에서 브룸 지점 날짜 조회 → 캐빈·캠프사이트·파워 사이트 구분 확인 → 공항 픽업 서비스 여부 문의 → 체크인 시 지역 투어 안내 받기
@@ -568,7 +568,7 @@ Q. 브룸은 어느 계절이 좋나요?
 A. 5~9월 건기가 최적입니다. 우기는 강수와 더위로 야외 활동이 어렵습니다.
 
 ## 호리즌탈 폴스 — 수평 폭포와 경비행기 투어
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-broome-horizontal-falls.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-broome-horizontal-falls.html
 지역: WA(브룸) / 유형: 투어·체험·페리 / 공식 예약처: Horizontal Falls Adventures https://www.horizontalfallsadventures.com.au/
 요약: 호리즌탈 폴스는 조수 차이로 물이 수평으로 쏟아지는 곳입니다. 경비행기와 보트를 조합해야 볼 수 있습니다.
 순서: 투어 예약 시 조수 시간(최대 유량) 확인 → 브룸 공항에서 경비행기로 탈라베이 이동 → 보트로 폭포 통과 (안전 규정 준수) → 점심 포함 여부 확인
@@ -577,7 +577,7 @@ Q. 호리즌탈 폴스는 헬기로도 갈 수 있나요?
 A. 헬기+보트 투어도 있습니다. 가격과 소요 시간이 다릅니다.
 
 ## 윌리 크릭 진주 농장 — 진주 양식 투어
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-broome-pearls.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-broome-pearls.html
 지역: WA(브룸) / 유형: 투어·체험·페리 / 공식 예약처: Willie Creek Pearls https://www.williecreekpearls.com.au/
 요약: 브룸은 세계적 진주 산지입니다. 윌리 크릭 농장 투어에서 양식 과정과 진주 채취를 볼 수 있습니다.
 순서: 시내 윌리 크릭 매장에서 투어 예약 (셔틀 포함) → 농장 도착 후 보트로 양식장 이동 → 진주 채취 시연과 등급 설명 → 시내 쇼룸에서 가격 비교 후 구매
@@ -586,7 +586,7 @@ Q. 진주 투어에 아이도 갈 수 있나요?
 A. 가능하지만 보트 이동이 있어 유아는 제한될 수 있습니다.
 
 ## 웨이브록 — 파도 모양 바위와 히든 밸리
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-wave-rock.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-wave-rock.html
 지역: WA(퍼스 남부) / 유형: 도시·먹거리 / 공식 예약처: Wave Rock https://www.waverock.com.au/
 요약: 높이 15m의 파도 모양 화강암입니다. 원주민 문화 유적 히든 밸리와 함께 보는 코스입니다.
 순서: 퍼스에서 차로 3시간 30분, 하이든 타운 경유 → 입장권 구매 후 바위 산책로 (1시간) → 히든 밸리 원주민 유적지 관람 → 근처 솔트레이크 전망
@@ -595,7 +595,7 @@ Q. 웨이브록에서 하룻밤 묵을 만한 곳이 있나요?
 A. 하이든 타운에 모텔·캐러밴 파크가 있습니다.
 
 ## 피너클스 — 석회암 기둥 사막과 별 관측
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-pinnacles.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-pinnacles.html
 지역: WA(퍼스 남부) / 유형: 국립공원·캠핑장 / 공식 예약처: Nambung National Park https://exploreparks.dbca.wa.gov.au/
 요약: 모래사막에 수천 개의 석회암 기둥이 솟은 곳입니다. 낮보다 일몰과 별 관측이 압도적입니다.
 순서: 퍼스에서 차로 2시간, 세르반테스 타운 경유 → 입구에서 차량 입장권 결제, 4km 드라이브 코스 → 일몰 30분 전 도착해 서쪽 전망 → 해진 후 별 관측 (달 없는 날)
@@ -604,7 +604,7 @@ Q. 피너클스 야간 관람이 가능한가요?
 A. 공원은 24시간 개방이지만 야간엔 조명이 없습니다. 손전등을 챙기세요.
 
 ## 스완밸리 — 퍼스에서 30분, 반나절 와이너리
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/wa-swan-valley.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/wa-swan-valley.html
 지역: WA(퍼스 남부) / 유형: 도시·먹거리 / 공식 예약처: Swan Valley Visitor Centre https://www.swanvalley.com.au/
 요약: 퍼스 근교 와인·맥주·초콜릿 산지입니다. 차 없이 투어로도 반나절에 돌 수 있습니다.
 순서: 퍼스에서 차 또는 투어버스로 30분 → 와이너리 2곳 + 브루어리 1곳 동선 → 점심은 와이너리 레스토랑 예약 → 오후엔 초콜릿·치즈 공방
@@ -613,7 +613,7 @@ Q. 스완밸리는 대중교통으로 갈 수 있나요?
 A. 기차로 길퍼드까지 간 뒤 택시를 이용하거나, 투어 상품을 쓰는 편이 편합니다.
 
 ## 호주 아웃백 주유 — 로드하우스 가격과 연료 고르기
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/au-fuel-roadhouse.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/au-fuel-roadhouse.html
 지역: 전국 공통 / 유형: 렌터카·공항 / 공식 예약처: FuelWatch (WA) / FuelCheck (NSW) https://www.fuelwatch.wa.gov.au/
 요약: 호주 아웃백은 주유소 간격이 200~400km입니다. 로드하우스는 리터당 2호주달러를 넘기도 합니다.
 순서: 출발 전 FuelWatch·FuelCheck 앱으로 최저가 주유소 확인 → 디젤·무연(Unleaded 91/95/98) 구분 확인 → 아웃백 구간은 연료 1/2 이하로 내려가기 전 주유 → 영수증 보관 (렌터카 정산용)
@@ -622,7 +622,7 @@ Q. 렌터카에 어떤 연료를 넣어야 하나요?
 A. 연료캡 스티커의 표기(Unleaded/Diesel)를 확인하세요. 잘못 넣으면 보험 적용이 안 됩니다.
 
 ## 호주 렌터카 보험 — 자기부담금 0원 만드는 조합
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/au-rental-insurance.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/au-rental-insurance.html
 지역: 전국 공통 / 유형: 렌터카·공항 / 공식 예약처: 렌터카 브랜드 공식몰 / 외부 면책보험 
 요약: 호주 렌터카 기본 보험은 자기부담금이 3,000~5,500호주달러입니다. 카운터에서 파는 면책 축소는 비싸고, 외부 보험이 저렴합니다.
 순서: 예약 시 기본 자기부담금(Excess) 금액 확인 → 외부 면책보험 가입 후 증서 출력 → 픽업 시 카운터의 추가 보험 권유는 거절 → 차량 인수 전 흠집 사진·영상 촬영
@@ -631,7 +631,7 @@ Q. 카운터 보험을 안 들으면 차를 못 받나요?
 A. 아니요, 거절할 수 있습니다. 다만 보증금이 더 크게 잡힐 수 있습니다.
 
 ## 호주 해변 4WD — 타이어 공기압과 주행 허가
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/au-4wd-beach.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/au-4wd-beach.html
 지역: 전국 공통 / 유형: 렌터카·공항 / 공식 예약처: 주별 국립공원청 (beach driving permit) 
 요약: 호주 해변은 4WD로 달릴 수 있는 곳이 많지만 허가와 타이어 공기압 감압이 필요합니다.
 순서: 해당 주 국립공원 사이트에서 차량 허가 구매 → 해변 입구에서 타이어 공기압 15~18psi로 감압 → 물때(간조) 확인 후 입장 — 만조엔 통행 불가 → 주행 후 공기압 복원, 염분 세척
@@ -640,7 +640,7 @@ Q. 일반 SUV로 해변을 달릴 수 있나요?
 A. 차량 허가와 보험이 있어도 차종에 따라 위험합니다. 4WD 전용 차량을 권합니다.
 
 ## 호주 해변 안전 — 깃발 사이에서만 수영해야 하는 이유
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/au-water-safety.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/au-water-safety.html
 지역: 전국 공통 / 유형: 도시·먹거리 / 공식 예약처: Surf Life Saving Australia https://sls.com.au/
 요약: 호주 해변 사고는 대부분 안전 깃발 밖에서 발생합니다. 빨강·노랑 깃발 사이에서만 수영하세요.
 순서: 해변 입구 안내판에서 조류·해파리 경보 확인 → 빨강·노랑 깃발 사이에서만 입수 → 이안류 발생 시 옆으로 헤엄쳐 빠져나오기 → 북부(QLD·NT)는 11~5월 해파리 시즌 — 스팅어 슈트 착용
@@ -649,7 +649,7 @@ Q. 해파리가 위험한가요?
 A. 호주 북부는 상자해파리가 있어 시즌엔 스팅어 슈트 없이 입수하지 마세요.
 
 ## 호주 eSIM — 아웃백 신호와 데이터 용량
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/au-sim-esim.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/au-sim-esim.html
 지역: 전국 공통 / 유형: 도시·먹거리 / 공식 예약처: Telstra / Optus / Vodafone 
 요약: 호주는 도시 밖에서 통신이 끊깁니다. 아웃백 로드트립이면 Telstra 망을 쓰는 eSIM이 안전합니다.
 순서: 출발 전 eSIM 구매 (Telstra 망 여부 확인) → 설치 후 데이터 로밍 ON → 오프라인 지도(구글·오프라인맵) 미리 다운로드 → 위성 SOS 기능 있는 폰이면 설정 확인
@@ -658,7 +658,7 @@ Q. 호주 eSIM으로 한국 번호를 쓸 수 있나요?
 A. 듀얼심이면 가능합니다. 통화는 로밍 요금이 붙으니 메신저를 쓰세요.
 
 ## 호주 펍 음식 — 카운터 주문과 팁 문화
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/au-pub-food.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/au-pub-food.html
 지역: 전국 공통 / 유형: 도시·먹거리 / 공식 예약처: 호주 펍 일반 
 요약: 호주 펍은 카운터에서 주문하고 번호표를 받습니다. 팁은 선택이고 보통 주지 않습니다.
 순서: 입구에서 자리 잡고 테이블 번호 확인 → 카운터에서 음식·음료 주문 (테이블 번호 입력) → 음료는 즉시 받아 오고 음식은 서빙 → 계산은 카운터 또는 테이블 QR
@@ -667,7 +667,7 @@ Q. 호주에서 팁을 줘야 하나요?
 A. 일반적으로 주지 않습니다. 고급 레스토랑에서 10% 정도가 선택 사항입니다.
 
 ## 호주 입국 검역 — 라면·한과도 신고 대상
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/au-border-quarantine.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/au-border-quarantine.html
 지역: 전국 공통 / 유형: 도시·먹거리 / 공식 예약처: Australian Border Force https://www.abf.gov.au/
 요약: 호주는 식품·목재·흙 반입 규정이 엄격합니다. 라면·육포·한과도 신고해야 하며, 미신고 적발 시 벌금이 큽니다.
 순서: 입국카드의 식품·동식물 질문에 정확히 기재 → 신고 물품은 별도 검사 줄로 이동 → 가공식품·라면은 대부분 허용, 육류·과일·씨앗은 압수 → 기내 반입 물·음식도 검사 대상
@@ -676,7 +676,7 @@ Q. 김·라면을 가져갈 수 있나요?
 A. 신고하면 대부분 허용됩니다. 육류 성분이 들어간 제품은 압수될 수 있습니다.
 
 ## 호주 운전 — 회전교차로·과속 카메라·캥거루
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/au-driving-rules.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/au-driving-rules.html
 지역: 전국 공통 / 유형: 렌터카·공항 / 공식 예약처: 주별 교통청 
 요약: 호주는 좌측 통행, 회전교차로 우선권, 엄격한 과속 단속이 특징입니다. 캥거루 충돌도 흔합니다.
 순서: 회전교차로 진입 시 오른쪽 차량에 양보 → 스쿨존(학교 구역) 속도 40km/h 준수 → 해질 무렵·새벽엔 캥거루 출현 주의, 속도 줄이기 → 주유소에서 벌레 세척 도구 활용
@@ -685,7 +685,7 @@ Q. 한국 면허로 호주에서 운전할 수 있나요?
 A. 관광객은 한국 면허증+국제면허증으로 가능합니다. 영문 번역 공증도 인정됩니다.
 
 ## 호주 캠핑장 예절 — 소음·불·화장실 규칙
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/au-camping-etiquette.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/au-camping-etiquette.html
 지역: 전국 공통 / 유형: 국립공원·캠핑장 / 공식 예약처: 주별 국립공원청 
 요약: 호주 캠핑장은 소음·불 사용·폐기물 규칙이 엄격합니다. 무료 캠프장은 특히 규정을 지켜야 유지됩니다.
 순서: 조용한 시간(보통 22시~7시) 확인 → 화덕은 지정된 곳에서만, 총화기 금지 기간 확인 → 음식물은 차량·밀폐 박스에 보관 (딩고·쿼카) → 화장실 없는 곳은 지정 매설 방식 준수
@@ -694,7 +694,7 @@ Q. 무료 캠핑장은 예약이 필요한가요?
 A. 주마다 다릅니다. 서호주·퀸즐랜드는 예약제가 늘고 있습니다.
 
 ## 시드니 오페라하우스 — 투어 예약과 하버브리지 전망
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/nsw-sydney-opera.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/nsw-sydney-opera.html
 지역: NSW(시드니) / 유형: 도시·먹거리 / 공식 예약처: Sydney Opera House https://www.sydneyoperahouse.com/
 요약: 오페라하우스는 가이드 투어로 내부를 볼 수 있습니다. 하버브리지는 무료 도보로 건널 수 있습니다.
 순서: 공식 사이트에서 투어 시간 예약 (한국어 투어 여부 확인) → 콘서트홀·조안 서덜랜드 극장 관람 → 투어 후 하버브리지 도보 횡단 (30분) → 키리스키리 상가에서 점심
@@ -703,7 +703,7 @@ Q. 오페라하우스 투어는 예약이 필요한가요?
 A. 현장 구매도 가능하지만 시간대별 인원 제한이 있어 예약을 권합니다.
 
 ## 블루마운틴 — 3자매봉과 시닉월드 케이블카
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/nsw-blue-mountains.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/nsw-blue-mountains.html
 지역: NSW(시드니) / 유형: 국립공원·캠핑장 / 공식 예약처: Blue Mountains National Park https://www.nationalparks.nsw.gov.au/
 요약: 시드니에서 기차로 2시간, 유칼립투스 안개가 만드는 푸른 산입니다. 3자매봉과 케이블카가 대표적입니다.
 순서: 센트럴역에서 블루마운틴선 기차 2시간, 카툼바 하차 → 3자매봉 전망대까지 버스 또는 도보 20분 → 시닉월드에서 레일웨이·케이블카 콤보 구매 → 에코 포인트 전망대에서 일몰
@@ -712,7 +712,7 @@ Q. 블루마운틴을 당일치기로 갈 수 있나요?
 A. 가능합니다. 기차 왕복 4시간이라 오전 8시 출발이 적당합니다.
 
 ## 본다이-쿠지 해안 산책 — 6km 절벽 코스
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/nsw-bondi-coastal.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/nsw-bondi-coastal.html
 지역: NSW(시드니) / 유형: 도시·먹거리 / 공식 예약처: Waverley Council https://www.waverley.nsw.gov.au/
 요약: 본다이에서 쿠지까지 절벽을 따라 걷는 6km 코스입니다. 시드니에서 가장 유명한 해안 산책로입니다.
 순서: 시티에서 333번 버스로 본다이 비치 하차 → 본다이 남쪽 절벽 시작점에서 출발 → 타마라마 비치 → 브론테 → 쿠지 순서 → 쿠지에서 버스로 시티 복귀
@@ -721,7 +721,7 @@ Q. 본다이 해수욕장은 안전한가요?
 A. 깃발 사이에서만 수영하세요. 이안류가 강한 구간이 있습니다.
 
 ## 시드니 페리 — 오팔카드 대신 컨택리스 카드
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/nsw-sydney-ferry.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/nsw-sydney-ferry.html
 지역: NSW(시드니) / 유형: 투어·체험·페리 / 공식 예약처: Transport for NSW https://transportnsw.info/
 요약: 시드니 교통은 오팔카드 또는 컨택리스 카드로 결제합니다. 페리는 맨리·와이니드 정원 코스가 인기입니다.
 순서: 개찰구에서 컨택리스 카드 또는 폰 태그 → Circular Quay에서 맨리행 페리 승선 (30분) → 맨리 비치 산책 후 페리 복귀 → 일요일엔 교통비 상한이 낮아 많이 이동하기 좋음
@@ -730,7 +730,7 @@ Q. 오팔카드를 꼭 사야 하나요?
 A. 아니요, 해외 컨택리스 카드로 개찰구 통과가 됩니다.
 
 ## 헌터밸리 — 시드니에서 2시간, 와이너리 반나절
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/nsw-hunter-valley.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/nsw-hunter-valley.html
 지역: NSW(시드니) / 유형: 도시·먹거리 / 공식 예약처: Hunter Valley Wine Country https://www.winecountry.com.au/
 요약: 시드니 근교 최대 와인 산지입니다. 차 없이 투어버스로 와이너리·치즈 공방을 돌 수 있습니다.
 순서: 시드니 센트럴에서 기차로 뉴캐슬 방면, 또는 투어버스 → 와이너리 3곳 예약 (주말 필수) → 점심은 와이너리 레스토랑 → 치즈·초콜릿 공방 들르기
@@ -739,7 +739,7 @@ Q. 헌터밸리를 당일치기로 갈 수 있나요?
 A. 가능하지만 왕복 4시간이라 1박이 여유롭습니다.
 
 ## 저비스베이 — 화이트샌즈와 보더리 국립공원
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/nsw-jervis-bay.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/nsw-jervis-bay.html
 지역: NSW(시드니) / 유형: 국립공원·캠핑장 / 공식 예약처: Booderee National Park https://parksaustralia.gov.au/booderee/
 요약: 저비스베이는 시드니에서 3시간, 백사장과 맑은 물로 유명합니다. 보더리 국립공원이 함께 있습니다.
 순서: 시드니에서 차로 3시간, 저비스베이 타운 도착 → 화이트샌즈 워크 입장 (셔틀) → 보더리 국립공원에서 스노클·캠핑 → 커래머란 비치 산책
@@ -748,7 +748,7 @@ Q. 화이트샌즈는 예약제인가요?
 A. 성수기엔 셔틀 예약이 필요합니다. 공식 사이트에서 확인하세요.
 
 ## 멜버른 CBD — 골목 커피와 무료 트램 구역
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/vic-melbourne-cbd.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/vic-melbourne-cbd.html
 지역: VIC(멜버른) / 유형: 도시·먹거리 / 공식 예약처: City of Melbourne https://www.melbourne.vic.gov.au/
 요약: 멜버른은 골목(laneway) 카페와 스트리트 아트가 유명합니다. CBD 트램은 무료 구역이 있습니다.
 순서: 플린더스역에서 시작해 호시어 레인 → 데그레이브스 스트리트 → 골목 커피 바에서 플랫화이트 주문 → 퀸빅토리아마켓에서 점심 재료 구매 → 사우스뱅크에서 야경
@@ -757,7 +757,7 @@ Q. 멜버른 트램은 무료인가요?
 A. CBD 무료 트램 구역(Free Tram Zone)이 있습니다. 구역을 벗어나면 마이키로 결제해야 합니다.
 
 ## 그레이트오션로드 — 12사도상과 1박 동선
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/vic-great-ocean-road.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/vic-great-ocean-road.html
 지역: VIC(멜버른) / 유형: 투어·체험·페리 / 공식 예약처: Visit Great Ocean Road https://www.visitgreatoceanroad.org.au/
 요약: 멜버른에서 3시간, 해안 절벽과 12사도상이 이어지는 드라이브 코스입니다. 당일치는 왕복 6시간이라 1박을 권합니다.
 순서: 멜버른에서 출발해 토키→앙글시→로른 순서 → 1일차 아폴로베이 숙박 → 2일차 새벽 12사도상 (인파 없음) → 런던브리지·더 그로토 산책
@@ -766,7 +766,7 @@ Q. 당일치기로 가능한가요?
 A. 가능하지만 12시간 이상 걸립니다. 1박 2일을 권합니다.
 
 ## 필립아일랜드 — 펭귄 퍼레이드 예약과 좌석
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/vic-phillip-island.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/vic-phillip-island.html
 지역: VIC(멜버른) / 유형: 투어·체험·페리 / 공식 예약처: Phillip Island Nature Parks https://www.penguins.org.au/
 요약: 해질 무렵 작은 펭귄들이 해변으로 올라오는 퍼레이드입니다. 좌석 등급과 예약 시간이 중요합니다.
 순서: 공식 사이트에서 날짜·좌석 등급 예약 → 일몰 1시간 전 도착 (주차·입장 대기) → 해변 좌석에서 대기 — 촬영 금지 → 퍼레이드 후 퇴장 시 천천히 이동
@@ -775,7 +775,7 @@ Q. 펭귄 퍼레이드는 매일 있나요?
 A. 일몰 시간에 맞춰 매일 운영되지만 계절별 시간이 다릅니다. 공식 사이트에서 확인하세요.
 
 ## 그램피언스 — 절벽 전망과 원주민 암각화
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/vic-grampians.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/vic-grampians.html
 지역: VIC(멜버른) / 유형: 국립공원·캠핑장 / 공식 예약처: Grampians National Park https://www.parks.vic.gov.au/
 요약: 멜버른에서 3시간, 기암 절벽과 원주민 암각화가 있는 국립공원입니다.
 순서: 할스갭(Halls Gap) 마을을 거점으로 숙소 예약 → Pinnacle 전망대 등반 (왕복 3시간) → MacKenzie Falls 폭포 산책 → Brambuk 문화센터에서 원주민 문화 관람
@@ -784,7 +784,7 @@ Q. 그램피언스는 차 없이 갈 수 있나요?
 A. 대중교통이 거의 없어 렌터카가 필요합니다.
 
 ## 멜버른 마이키(myki) — 카드 구매와 무료 구역
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/vic-melbourne-tram.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/vic-melbourne-tram.html
 지역: VIC(멜버른) / 유형: 도시·먹거리 / 공식 예약처: PTV (Public Transport Victoria) https://www.ptv.vic.gov.au/
 요약: 멜버른 대중교통은 마이키 카드로 결제합니다. CBD 무료 트램 구역을 벗어나면 태그가 필요합니다.
 순서: 역사·편의점에서 마이키 카드 구매 후 충전 → 트램 승차 시 카드 태그 (무료 구역은 태그 불필요) → 스카이버스로 공항-CBD 30분 → 일일 상한 요금 확인
@@ -793,7 +793,7 @@ Q. 마이키 카드 없이 탈 수 있나요?
 A. 컨택리스 카드 태그도 가능한 노선이 늘고 있습니다. 트램은 마이키가 확실합니다.
 
 ## 케언즈 그레이트 배리어 리프 — 외곽 리프 vs 내곽
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/qld-cairns-gbr.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/qld-cairns-gbr.html
 지역: QLD(케언즈·골드코스트) / 유형: 투어·체험·페리 / 공식 예약처: Klook / 케언즈 리프 투어사 https://www.klook.com/
 요약: 케언즈 리프 투어는 내곽(그린섬·피츠로이)과 외곽(아진코트·노르만 리프)으로 나뉩니다. 외곽이 산호 상태가 좋습니다.
 순서: 클룩·공식 투어사에서 날짜·리프 선택 예약 → 출발 30분 전 리프 플릿 터미널 도착 → 배 1~2시간 이동, 스노클·스쿠버 옵션 선택 → 멀미약은 출발 30분 전 복용
@@ -802,7 +802,7 @@ Q. 리프 투어에 식사가 포함되나요?
 A. 대부분 점심이 포함됩니다. 채식 옵션은 예약 시 요청하세요.
 
 ## 케언즈 Avis — 시내 지점 픽업과 쿠란다 드라이브
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/qld-cairns-avis.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/qld-cairns-avis.html
 지역: QLD(케언즈·골드코스트) / 유형: 렌터카·공항 / 공식 예약처: Avis Australia https://www.avis.com.au/
 요약: 케언즈는 공항과 시내 모두 렌터카 지점이 있습니다. 시내 지점에서 받으면 공항 셔틀을 기다리지 않아도 됩니다.
 순서: 시내 Avis 지점 예약 후 여권·면허 제시 → 차량 인수 전 흠집 사진 촬영 → 쿠란다·포트더글러스 방면 드라이브 → 반납 시 주유 영수증 보관
@@ -811,7 +811,7 @@ Q. 케언즈에서 차가 꼭 필요한가요?
 A. 시내만 본다면 불필요하지만, 쿠란다·포트더글러스·아서튼 테이블랜드를 보려면 필요합니다.
 
 ## 골드코스트 테마파크 — 멀티패스와 방문 순서
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/qld-gold-coast-theme.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/qld-gold-coast-theme.html
 지역: QLD(케언즈·골드코스트) / 유형: 투어·체험·페리 / 공식 예약처: Village Roadshow Theme Parks https://themeparks.com.au/
 요약: 골드코스트는 영화월드·시월드·Wet'n'Wild가 한 회사입니다. 멀티패스로 묶으면 저렴합니다.
 순서: 공식 사이트에서 3일 멀티패스 구매 → 영화월드 오전 일찍 입장 (인기 놀이기구 줄) → 점심 후 시월드로 이동 → Wet'n'Wild는 더운 날 오후
@@ -820,7 +820,7 @@ Q. 테마파크 티켓을 현장에서 사도 되나요?
 A. 가능하지만 온라인 멀티패스가 훨씬 저렴합니다.
 
 ## K'gari(프레이저 아일랜드) — 4WD 투어와 딩고 규칙
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/qld-kgari.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/qld-kgari.html
 지역: QLD(케언즈·골드코스트) / 유형: 국립공원·캠핑장 / 공식 예약처: K'gari (Fraser Island) https://parks.desi.qld.gov.au/
 요약: 세계 최대 모래섬입니다. 4WD만 다닐 수 있고, 딩고 주의 규칙이 엄격합니다.
 순서: 허비베이에서 4WD 투어 또는 렌트 예약 → 페리로 섬 입도 (40분) → 75마일 비치·마헤노 호수·와비 호수 코스 → 음식은 차량에 보관, 딩고에게 주지 않기
@@ -829,7 +829,7 @@ Q. 일반 승용차로 갈 수 있나요?
 A. 불가능합니다. 모래길이라 4WD만 통행할 수 있습니다.
 
 ## 휘트선데이즈 — 화이트헤이븐 비치와 1박 항해
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/qld-whitsundays.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/qld-whitsundays.html
 지역: QLD(케언즈·골드코스트) / 유형: 투어·체험·페리 / 공식 예약처: Whitsundays Tourism https://www.tourismwhitsundays.com.au/
 요약: 74개 섬으로 이루어진 휘트선데이즈는 항해·스노클 여행지입니다. 화이트헤이븐 비치는 세계 최고 백사장 중 하나입니다.
 순서: 에어리비치를 거점으로 항해 투어 예약 → 1박 이상 항해 상품은 2~3개월 전 마감 → 스노클 장비·스팅어 슈트 제공 여부 확인 → 화이트헤이븐 비치 상륙 (일부 투어만)
@@ -838,7 +838,7 @@ Q. 화이트헤이븐 비치는 어떻게 가나요?
 A. 정규 투어·경비행기·헬기로만 접근합니다. 개인 보트는 제한됩니다.
 
 ## 브리즈번 — 사우스뱅크와 무료 페리
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/qld-brisbane-cbd.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/qld-brisbane-cbd.html
 지역: QLD(케언즈·골드코스트) / 유형: 도시·먹거리 / 공식 예약처: Brisbane City Council https://www.brisbane.qld.gov.au/
 요약: 브리즈번은 강을 따라 도심이 이어집니다. 사우스뱅크 인공 해변과 시티캣 페리가 무료입니다.
 순서: 사우스뱅크 파크랜드에서 인공 해변 이용 → 시티캣 페리로 강 건너기 (무료 구간) → 퀸스트리트몰 쇼핑 → 일몰에 캉가루 포인트 전망대
@@ -847,7 +847,7 @@ Q. 브리즈번은 며칠이면 충분한가요?
 A. 도심은 1~2일이면 충분하고, 골드코스트·선샤인코스트를 함께 보려면 3~4일이 좋습니다.
 
 ## 크래들마운틴 — 셔틀 예약과 서킷 트랙
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/tas-cradle-mountain.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/tas-cradle-mountain.html
 지역: TAS(태즈메이니아) / 유형: 국립공원·캠핑장 / 공식 예약처: Parks Tasmania https://parks.tas.gov.au/
 요약: 태즈메이니아의 상징인 산입니다. 성수기엔 셔틀버스로만 입장할 수 있습니다.
 순서: Parks Tasmania에서 공원 패스 구매 → 크래들마운틴 셔틀 예약 (성수기 필수) → Dove Lake 서킷 트랙 3시간 산책 → 저녁은 세인트클레어 호수 근처
@@ -856,7 +856,7 @@ Q. 크래들마운틴은 차로 올라갈 수 있나요?
 A. 성수기엔 셔틀만 운행합니다. 비수기는 차량 통행이 가능하지만 주차가 제한됩니다.
 
 ## 태즈메이니아 이스트코스트 — 베이오브파이어스와 빈스
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/tas-east-coast.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/tas-east-coast.html
 지역: TAS(태즈메이니아) / 유형: 국립공원·캠핑장 / 공식 예약처: East Coast Tasmania https://www.eastcoasttasmania.com/
 요약: 콜스베이·빈스·베이오브파이어스가 이어지는 해안 드라이브 코스입니다. 굴과 해산물이 유명합니다.
 순서: 호바트에서 차로 2시간 30분, 콜스베이 도착 → 빈스 해변 산책과 굴 양식장 방문 → 베이오브파이어스 전망대 등반 (1시간) → 캠프장 예약 후 일몰
@@ -865,7 +865,7 @@ Q. 태즈메이니아는 며칠이 필요한가요?
 A. 이스트코스트만 보면 4일, 섬 전체는 10일 이상이 필요합니다.
 
 ## 호바트 — 살라만카 마켓과 MONA
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/tas-hobart.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/tas-hobart.html
 지역: TAS(태즈메이니아) / 유형: 도시·먹거리 / 공식 예약처: MONA / Hobart https://mona.net.au/
 요약: 호바트는 작은 항구 도시입니다. 살라만카 마켓(토요일)과 MONA 미술관이 핵심입니다.
 순서: 토요일 살라만카 마켓에서 현지 식재료 구매 → MONA 페리로 미술관 이동 (30분) → MONA 관람 3시간 → 저녁은 항구 쪽 해산물 식당
@@ -874,7 +874,7 @@ Q. 호바트에서 차 없이 여행할 수 있나요?
 A. 시내는 도보·버스로 가능하지만 크래들마운틴 등은 렌터카가 필요합니다.
 
 ## 울룰루 — 일출·일몰 전망대와 입장권
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/nt-uluru-kata.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/nt-uluru-kata.html
 지역: NT(울룰루) / 유형: 국립공원·캠핑장 / 공식 예약처: Parks Australia (Uluru-Kata Tjuta) https://parksaustralia.gov.au/uluru/
 요약: 울룰루는 호주 중앙 사막의 거대한 바위입니다. 일출·일몰 전망대와 별 관측이 핵심입니다.
 순서: 온라인으로 3일 입장권 구매 (차량 번호 입력) → 일출 30분 전 Talinguru Nyakunytjaku 전망대 도착 → 낮엔 카타츄타(올가스) 산책 → 일몰은 울룰루 서쪽 전망대
@@ -883,7 +883,7 @@ Q. 울룰루 등반이 가능한가요?
 A. 등반은 2019년부터 금지되었습니다. 문화적 이유로 현지 안내를 따르세요.
 
 ## 카카두 — 4WD 필요 구간과 원주민 암화
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/nt-kakadu.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/nt-kakadu.html
 지역: NT(울룰루) / 유형: 국립공원·캠핑장 / 공식 예약처: Parks Australia (Kakadu) https://parksaustralia.gov.au/kakadu/
 요약: 다윈에서 3시간, 습지·폭포·원주민 암화가 있는 거대한 국립공원입니다.
 순서: 다윈에서 차로 3시간, 자빌루 도착 → 우비르 폭포·노란 물 웅덩이 산책 → 원주민 암화 투어 (가이드) → 습지 크루즈 (일몰)
@@ -892,7 +892,7 @@ Q. 카카두는 4WD가 필요한가요?
 A. 주요 명소는 일반 차로 가능하지만 일부 구간은 4WD만 통행합니다.
 
 ## 플린더스 산맥 — 윌페나 파운드와 호주 유산
-URL: https://fortus0080-ctrl.github.io/chinapass/australia/guides/sa-flinders.html
+URL: https://fortus0080-ctrl.github.io/localtrip/australia/guides/sa-flinders.html
 지역: SA(애들레이드) / 유형: 국립공원·캠핑장 / 공식 예약처: Flinders Ranges / Ikara-Flinders Ranges NP https://www.parks.sa.gov.au/
 요약: 애들레이드에서 5시간, 8억 년 된 지층이 드러난 산맥입니다. 윌페나 파운드가 핵심입니다.
 순서: 애들레이드에서 차로 5시간, 윌페나 파운드 도착 → 윌페나 파운드 전망대 등반 (왕복 3시간) → 브라이언스 협곡 드라이브 → 일몰에 레인지 전망

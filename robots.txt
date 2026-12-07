@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fortus0080-ctrl.github.io/chinapass/sitemap.xml
+Sitemap: https://fortus0080-ctrl.github.io/localtrip/sitemap.xml

@@ -1,153 +1,153 @@
 # 차이나패스 (ChinaPass)
 > 중국 로컬 위챗 미니프로그램 예약·소통 포털
-> 전체 115개 가이드 · AI Agent JSON: https://fortus0080-ctrl.github.io/chinapass/china/data.json
+> 전체 115개 가이드 · AI Agent JSON: https://fortus0080-ctrl.github.io/localtrip/china/data.json
 
 ## 전국 공통
-- [중국 고속철 12306 위챗·공식앱 예매 및 여권 실명인증 방법](https://fortus0080-ctrl.github.io/chinapass/china/guides/12306-rail.html) — 트립닷컴 수수료 없이 정가로 중국 기차표를 예매하려면 12306 공식 앱이나 위챗 미니프로그램에서 여권 인증 1회가 필요합니다.
+- [중국 고속철 12306 위챗·공식앱 예매 및 여권 실명인증 방법](https://fortus0080-ctrl.github.io/localtrip/china/guides/12306-rail.html) — 트립닷컴 수수료 없이 정가로 중국 기차표를 예매하려면 12306 공식 앱이나 위챗 미니프로그램에서 여권 인증 1회가 필요합니다.
 ## 베이징
-- [베이징 중국국가박물관 무료 위챗 예약 & 만리장성 케이블카 가이드](https://fortus0080-ctrl.github.io/chinapass/china/guides/beijing-museum-wall.html) — 천안문 광장 옆 중국국가박물관(무료)의 치열한 위챗 예약 팁과 만리장성(팔달령/모전욕) 케이블카 예약 방법을 함께 정리했습니다.
+- [베이징 중국국가박물관 무료 위챗 예약 & 만리장성 케이블카 가이드](https://fortus0080-ctrl.github.io/localtrip/china/guides/beijing-museum-wall.html) — 천안문 광장 옆 중국국가박물관(무료)의 치열한 위챗 예약 팁과 만리장성(팔달령/모전욕) 케이블카 예약 방법을 함께 정리했습니다.
 ## 백두산
-- [백두산 북파·서파 위챗(长白山) 입장권 예약 & 403 에러 해결](https://fortus0080-ctrl.github.io/chinapass/china/guides/changbaishan.html) — 백두산 북파 위챗 미니프로그램 예약 시 검표 입구(01 池北区交通集散中心) 선택과 한국 IP code 403 에러 해결 방법을 총정리했습니다.
+- [백두산 북파·서파 위챗(长白山) 입장권 예약 & 403 에러 해결](https://fortus0080-ctrl.github.io/localtrip/china/guides/changbaishan.html) — 백두산 북파 위챗 미니프로그램 예약 시 검표 입구(01 池北区交通集散中心) 선택과 한국 IP code 403 에러 해결 방법을 총정리했습니다.
 ## 사천(청두)
-- [사천 청두 자이언트 판다 번식연구기지 위챗 실명 예약 방법](https://fortus0080-ctrl.github.io/chinapass/china/guides/chengdu-panda.html) — 청두 판다기지는 현장 매표가 폐지되어 위챗 미니프로그램에서 여권 실명 사전 예약을 해야 하며, 판다가 활발한 오전 타임이 빨리 마감됩니다.
+- [사천 청두 자이언트 판다 번식연구기지 위챗 실명 예약 방법](https://fortus0080-ctrl.github.io/localtrip/china/guides/chengdu-panda.html) — 청두 판다기지는 현장 매표가 폐지되어 위챗 미니프로그램에서 여권 실명 사전 예약을 해야 하며, 판다가 활발한 오전 타임이 빨리 마감됩니다.
 ## 충칭
-- [충칭 장강 케이블카(长江索道) 위챗 번호표 & 우롱 천생삼교 가이드](https://fortus0080-ctrl.github.io/chinapass/china/guides/chongqing-cablecar.html) — 충칭 장강 케이블카는 현장 대기 2시간이 기본이라 위챗 '重庆索道公司'에서 시간대별 번호표를 먼저 끊어두고 이동해야 시간을 아낍니다.
-- [충칭 홍야동(洪崖洞) 야경 무료 위챗 예약 & 리즈바 전망대 팁](https://fortus0080-ctrl.github.io/chinapass/china/guides/chongqing-hongyadong.html) — 충칭 야경 1순위 홍야동은 무료 입장이지만 혼잡 시간대에는 위챗 미니프로그램 '洪崖洞' 사전 예약이 없으면 내부 진입이 통제됩니다.
+- [충칭 장강 케이블카(长江索道) 위챗 번호표 & 우롱 천생삼교 가이드](https://fortus0080-ctrl.github.io/localtrip/china/guides/chongqing-cablecar.html) — 충칭 장강 케이블카는 현장 대기 2시간이 기본이라 위챗 '重庆索道公司'에서 시간대별 번호표를 먼저 끊어두고 이동해야 시간을 아낍니다.
+- [충칭 홍야동(洪崖洞) 야경 무료 위챗 예약 & 리즈바 전망대 팁](https://fortus0080-ctrl.github.io/localtrip/china/guides/chongqing-hongyadong.html) — 충칭 야경 1순위 홍야동은 무료 입장이지만 혼잡 시간대에는 위챗 미니프로그램 '洪崖洞' 사전 예약이 없으면 내부 진입이 통제됩니다.
 ## 베이징
-- [베이징 자금성(고궁박물원) 위챗 예약 & 매진 시 우회 방법](https://fortus0080-ctrl.github.io/chinapass/china/guides/forbidden-city.html) — 자금성은 현장 매표소가 아예 없어 위챗 미니프로그램 '故宫博物院' 사전 예약이나 공식 영문 이메일·여행사 우회가 필수입니다.
+- [베이징 자금성(고궁박물원) 위챗 예약 & 매진 시 우회 방법](https://fortus0080-ctrl.github.io/localtrip/china/guides/forbidden-city.html) — 자금성은 현장 매표소가 아예 없어 위챗 미니프로그램 '故宫博物院' 사전 예약이나 공식 영문 이메일·여행사 우회가 필수입니다.
 ## 광저우
-- [광저우 캔톤페어(광교전) 바이어 사전 등록·위챗 연동·전시장 팁](https://fortus0080-ctrl.github.io/chinapass/china/guides/guangzhou-canton-fair.html) — 광저우 캔톤페어(파저우 전시장) 출장 시 공식 바이어 배지 사전 등록, 위챗 미니프로그램 연동, 공항 현장 발급 동선을 정리했습니다.
-- [광저우 캔톤타워(광저우타워) 시간대 예매 & 백운공항 라운지 가이드](https://fortus0080-ctrl.github.io/chinapass/china/guides/guangzhou-canton-tower.html) — 광저우 랜드마크 캔톤타워 야경 시간대(18~20시) 예약과 광저우 백운 국제공항(CAN) T1/T2 라운지 이용법을 정리했습니다.
+- [광저우 캔톤페어(광교전) 바이어 사전 등록·위챗 연동·전시장 팁](https://fortus0080-ctrl.github.io/localtrip/china/guides/guangzhou-canton-fair.html) — 광저우 캔톤페어(파저우 전시장) 출장 시 공식 바이어 배지 사전 등록, 위챗 미니프로그램 연동, 공항 현장 발급 동선을 정리했습니다.
+- [광저우 캔톤타워(광저우타워) 시간대 예매 & 백운공항 라운지 가이드](https://fortus0080-ctrl.github.io/localtrip/china/guides/guangzhou-canton-tower.html) — 광저우 랜드마크 캔톤타워 야경 시간대(18~20시) 예약과 광저우 백운 국제공항(CAN) T1/T2 라운지 이용법을 정리했습니다.
 ## 항저우
-- [항저우 샤오산 국제공항 VIP 라운지 & 항저우동역 고속철 가이드](https://fortus0080-ctrl.github.io/chinapass/china/guides/hangzhou-airport.html) — 항저우 샤오산 공항(HGH) T4 국제선 라운지와 상하이↔항저우 고속철(항저우동역) 이용 시 여권 입장 동선을 정리했습니다.
-- [항저우 서호 유람선·영은사·송성가무쇼 위챗 예약 가이드](https://fortus0080-ctrl.github.io/chinapass/china/guides/hangzhou-westlake.html) — 항저우 핵심 코스인 영은사(비래봉)와 서호 유람선, 송성가무쇼의 위챗 미니프로그램 예약 절차와 외국인 현장 구매 팁을 정리했습니다.
+- [항저우 샤오산 국제공항 VIP 라운지 & 항저우동역 고속철 가이드](https://fortus0080-ctrl.github.io/localtrip/china/guides/hangzhou-airport.html) — 항저우 샤오산 공항(HGH) T4 국제선 라운지와 상하이↔항저우 고속철(항저우동역) 이용 시 여권 입장 동선을 정리했습니다.
+- [항저우 서호 유람선·영은사·송성가무쇼 위챗 예약 가이드](https://fortus0080-ctrl.github.io/localtrip/china/guides/hangzhou-westlake.html) — 항저우 핵심 코스인 영은사(비래봉)와 서호 유람선, 송성가무쇼의 위챗 미니프로그램 예약 절차와 외국인 현장 구매 팁을 정리했습니다.
 ## 지난(제남)
-- [지난 야오창 공항 VIP 라운지 위챗 예약 및 이용 가이드](https://fortus0080-ctrl.github.io/chinapass/china/guides/jinan-lounge.html) — 지난(제남) 국제공항 VIP 라운지는 중국 로컬 위챗 미니프로그램 전용 예약이 많아 한국인이 사전에 확인하기 어렵습니다. 예약 경로와 대안을 정리했습니다.
+- [지난 야오창 공항 VIP 라운지 위챗 예약 및 이용 가이드](https://fortus0080-ctrl.github.io/localtrip/china/guides/jinan-lounge.html) — 지난(제남) 국제공항 VIP 라운지는 중국 로컬 위챗 미니프로그램 전용 예약이 많아 한국인이 사전에 확인하기 어렵습니다. 예약 경로와 대안을 정리했습니다.
 ## 전국 공통
-- [중국 인기 식당 위챗 원격 줄서기(美味不用等) & 번호표 받기](https://fortus0080-ctrl.github.io/chinapass/china/guides/local-queue.html) — 하이디라오·페이따추 등 중국 인기 식당은 위챗 원격 줄서기 없이 방문하면 2시간 이상 대기하는 경우가 많습니다.
+- [중국 인기 식당 위챗 원격 줄서기(美味不用等) & 번호표 받기](https://fortus0080-ctrl.github.io/localtrip/china/guides/local-queue.html) — 하이디라오·페이따추 등 중국 인기 식당은 위챗 원격 줄서기 없이 방문하면 2시간 이상 대기하는 경우가 많습니다.
 ## 칭다오
-- [칭다오 맥주박물관 A/B코스 위챗 예약 & 자오둥 공항 라운지 가이드](https://fortus0080-ctrl.github.io/chinapass/china/guides/qingdao-beer.html) — 한국인 최애 주말 여행지 칭다오의 맥주박물관 시음 코스 예약법과 신공항 자오둥(TAO) 라운지·로컬 꼬치집 웨이팅 팁을 정리했습니다.
+- [칭다오 맥주박물관 A/B코스 위챗 예약 & 자오둥 공항 라운지 가이드](https://fortus0080-ctrl.github.io/localtrip/china/guides/qingdao-beer.html) — 한국인 최애 주말 여행지 칭다오의 맥주박물관 시음 코스 예약법과 신공항 자오둥(TAO) 라운지·로컬 꼬치집 웨이팅 팁을 정리했습니다.
 ## 상하이
-- [상하이 푸동·홍차오 공항 VIP 라운지 & 시내 인기 식당 줄서기](https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-airport.html) — 상하이 푸동(PVG)·홍차오(SHA) 공항 라운지 이용 조건과 난징동루·신천지 인기 식당(점도덕·하이디라오 등) 위챗 줄서기 요령을 정리했습니다.
-- [상하이 디즈니랜드 위챗·공식앱 실명 등록 & 스탠바이패스 공략](https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-disney.html) — 상하이 디즈니랜드는 실물 여권 입장 후 공식 앱이나 위챗 미니프로그램에 티켓을 묶어야(링크) 얼리엔트리와 인기 어트랙션 예약이 가능합니다.
-- [상하이 박물관(인민광장/동관) 위챗 무료 실명 예약 방법](https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-museum.html) — 상하이 박물관 인민광장 본관과 새로 연 동관은 무료 입장이지만, 위챗 미니프로그램 '上海博物馆'에서 여권 실명 사전 예약이 필수입니다.
+- [상하이 푸동·홍차오 공항 VIP 라운지 & 시내 인기 식당 줄서기](https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-airport.html) — 상하이 푸동(PVG)·홍차오(SHA) 공항 라운지 이용 조건과 난징동루·신천지 인기 식당(점도덕·하이디라오 등) 위챗 줄서기 요령을 정리했습니다.
+- [상하이 디즈니랜드 위챗·공식앱 실명 등록 & 스탠바이패스 공략](https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-disney.html) — 상하이 디즈니랜드는 실물 여권 입장 후 공식 앱이나 위챗 미니프로그램에 티켓을 묶어야(링크) 얼리엔트리와 인기 어트랙션 예약이 가능합니다.
+- [상하이 박물관(인민광장/동관) 위챗 무료 실명 예약 방법](https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-museum.html) — 상하이 박물관 인민광장 본관과 새로 연 동관은 무료 입장이지만, 위챗 미니프로그램 '上海博物馆'에서 여권 실명 사전 예약이 필수입니다.
 ## 사천(청두)
-- [청두 톈푸(TFU) 공항 라운지 & 사천 훠궈 원격 줄서기 가이드](https://fortus0080-ctrl.github.io/chinapass/china/guides/sichuan-airport-food.html) — 신공항인 청두 톈푸공항(TFU) 국제선·국내선 VIP 라운지 위치와 청두 시내 유명 훠궈집(호우훠궈·슈다샤 등) 웨이팅 노하우를 정리했습니다.
-- [사천 삼성퇴 박물관 위챗 오픈컷 공략 & 구채구·도강언 예약 가이드](https://fortus0080-ctrl.github.io/chinapass/china/guides/sichuan-sanxingdui.html) — 중국 내에서도 표 구하기가 가장 어렵다는 사천 삼성퇴 박물관과 구채구(九寨沟)의 위챗 실명 예매 시간 및 우회 방법을 정리했습니다.
+- [청두 톈푸(TFU) 공항 라운지 & 사천 훠궈 원격 줄서기 가이드](https://fortus0080-ctrl.github.io/localtrip/china/guides/sichuan-airport-food.html) — 신공항인 청두 톈푸공항(TFU) 국제선·국내선 VIP 라운지 위치와 청두 시내 유명 훠궈집(호우훠궈·슈다샤 등) 웨이팅 노하우를 정리했습니다.
+- [사천 삼성퇴 박물관 위챗 오픈컷 공략 & 구채구·도강언 예약 가이드](https://fortus0080-ctrl.github.io/localtrip/china/guides/sichuan-sanxingdui.html) — 중국 내에서도 표 구하기가 가장 어렵다는 사천 삼성퇴 박물관과 구채구(九寨沟)의 위챗 실명 예매 시간 및 우회 방법을 정리했습니다.
 ## 연길
-- [연길(연변) 고속철 12306 예매·화신후이 스파·맛집 웨이팅 가이드](https://fortus0080-ctrl.github.io/chinapass/china/guides/yanji-travel.html) — 연길 서역↔장백산역 고속철 정가 예매부터 연길 인기 양꼬치·온천 스파(화신후이)·수상시장 동선까지 한국인 기준으로 정리했습니다.
+- [연길(연변) 고속철 12306 예매·화신후이 스파·맛집 웨이팅 가이드](https://fortus0080-ctrl.github.io/localtrip/china/guides/yanji-travel.html) — 연길 서역↔장백산역 고속철 정가 예매부터 연길 인기 양꼬치·온천 스파(화신후이)·수상시장 동선까지 한국인 기준으로 정리했습니다.
 ## 장가계
-- [장가계 대협곡 유리다리(B코스) 위챗 실명 예약 & 시간대 공략](https://fortus0080-ctrl.github.io/chinapass/china/guides/zhangjiajie-glassbridge.html) — 장가계 대협곡 유리다리는 일일 입장 인원 제한이 있어 시간대 지정 예약이 필수입니다. B코스(유리다리+협곡 트레킹) 기준을 정리했습니다.
-- [장가계 국가삼림공원·천문산 A/B/C 코스 위챗 & 한국어 예약 비교](https://fortus0080-ctrl.github.io/chinapass/china/guides/zhangjiajie.html) — 장가계 천문산은 A/B/C 노선 구분과 시간대 지정이 중요합니다. 위챗 '张家界一机游' 기준과 트립닷컴·클룩 우회법을 비교했습니다.
+- [장가계 대협곡 유리다리(B코스) 위챗 실명 예약 & 시간대 공략](https://fortus0080-ctrl.github.io/localtrip/china/guides/zhangjiajie-glassbridge.html) — 장가계 대협곡 유리다리는 일일 입장 인원 제한이 있어 시간대 지정 예약이 필수입니다. B코스(유리다리+협곡 트레킹) 기준을 정리했습니다.
+- [장가계 국가삼림공원·천문산 A/B/C 코스 위챗 & 한국어 예약 비교](https://fortus0080-ctrl.github.io/localtrip/china/guides/zhangjiajie.html) — 장가계 천문산은 A/B/C 노선 구분과 시간대 지정이 중요합니다. 위챗 '张家界一机游' 기준과 트립닷컴·클룩 우회법을 비교했습니다.
 ## 상하이
-- [상하이 지하철·버스 알리페이 QR로 타기 — 교통카드 없이 3분 세팅](https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-metro-payment.html) — 상하이 지하철은 표 판매기 줄이 길고 잔돈이 없습니다. 알리페이 안의 '상하이 교통 QR(乘车码)'을 한 번 열어두면 지하철·버스·페리까지 전부 폰으로 통과합니다.
-- [상하이 황푸강 야경 유람선 — 와이탄 선착장에서 정가로 타는 법](https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-bund-cruise.html) — 와이탄 야경을 강 위에서 보는 50분 코스. 선착장 앞 호객꾼이 'VIP 좌석'이라며 2배 값을 부르는 곳이라 공식 미니프로그램에서 시간대를 지정해 예매해야 합니다.
-- [상하이 동방명주 전망대 — 위챗 예약과 259m 유리바닥 시간대 고르기](https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-oriental-pearl.html) — 루자쭈이의 상징인 동방명주는 263m 실내 전망대와 259m 유리바닥 전망대가 나뉘어 있어, 표 종류를 잘못 사면 유리바닥을 못 밟습니다.
-- [상하이 위위안(예원)과 청황먀오 — 아침 입장으로 인파 피하기](https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-yuyuan.html) — 명나라 정원 위위안과 바로 옆 상하이 청황먀오(城隍庙) 상가가 붙어 있어 반나절 코스로 묶입니다. 오전 10시 이후엔 단체관광객으로 길이 막힙니다.
-- [상하이타워 118층 관람대 — 시간대 지정 예약과 날씨 체크](https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-tower.html) — 632m 상하이타워 118층 관람대는 시간대별 입장 인원을 제한합니다. 맑은 날 일몰 시간대는 3~4일 전에 마감됩니다.
-- [푸동공항(PVG)에서 시내까지 — 자기부상+2호선 조합이 가장 빠른 이유](https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-pudong-transfer.html) — 푸동공항은 시내까지 30km입니다. 자기부상(磁浮)으로 룽양루까지 7분, 이후 2호선으로 환승하면 인민광장까지 총 50분 안에 도착합니다.
-- [상하이 근교 주자자오(朱家角) 수향 — 당일치기 보트 코스](https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-zhujiajiao.html) — 상하이 시내에서 지하철 17호선으로 1시간, 입장료 없는 수향 마을입니다. 유료 투어 대신 17호선+보트 한 번이면 충분합니다.
-- [상하이 여행 중 아플 때 — 외국인 진료 가능한 병원과 약국 찾기](https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-hospital.html) — 상하이는 외국인 진료가 가능한 국제 클리닉이 잘 갖춰져 있습니다. 응급은 120, 일반 진료는 호텔을 통해 예약하는 편이 빠릅니다.
-- [와이탄 야경 보며 먹는 상하이 식당 — 예약 없이 들어가는 시간](https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-waitan-bars.html) — 와이탄 뷰 식당은 18~20시가 만석입니다. 따중띠엔핑(大众点评)으로 좌석을 잡거나 17시 이른 저녁, 21시 이후로 시간을 비틀면 대기가 거의 없습니다.
-- [상하이 홍차오역 고속철 환승 — 공항·지하철·기차역 3중 이동법](https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-hongqiao-hsr.html) — 홍차오공항 T2와 홍차오역은 연결 통로로 이어져 있습니다. 항저우·쑤저우·베이징행 고속철을 여기서 타면 시내로 들어갔다 나올 필요가 없습니다.
-- [중국 여행 eSIM·데이터 — 구글·카톡 되는 회선 고르는 법](https://fortus0080-ctrl.github.io/chinapass/china/guides/shanghai-esim.html) — 중국 현지 통신사 유심은 방화벽이 걸려 구글·인스타그램이 안 열립니다. 여행자용 eSIM(홍콩·싱가포르 경유)은 이 제한이 없어 지도·번역이 그대로 됩니다.
+- [상하이 지하철·버스 알리페이 QR로 타기 — 교통카드 없이 3분 세팅](https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-metro-payment.html) — 상하이 지하철은 표 판매기 줄이 길고 잔돈이 없습니다. 알리페이 안의 '상하이 교통 QR(乘车码)'을 한 번 열어두면 지하철·버스·페리까지 전부 폰으로 통과합니다.
+- [상하이 황푸강 야경 유람선 — 와이탄 선착장에서 정가로 타는 법](https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-bund-cruise.html) — 와이탄 야경을 강 위에서 보는 50분 코스. 선착장 앞 호객꾼이 'VIP 좌석'이라며 2배 값을 부르는 곳이라 공식 미니프로그램에서 시간대를 지정해 예매해야 합니다.
+- [상하이 동방명주 전망대 — 위챗 예약과 259m 유리바닥 시간대 고르기](https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-oriental-pearl.html) — 루자쭈이의 상징인 동방명주는 263m 실내 전망대와 259m 유리바닥 전망대가 나뉘어 있어, 표 종류를 잘못 사면 유리바닥을 못 밟습니다.
+- [상하이 위위안(예원)과 청황먀오 — 아침 입장으로 인파 피하기](https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-yuyuan.html) — 명나라 정원 위위안과 바로 옆 상하이 청황먀오(城隍庙) 상가가 붙어 있어 반나절 코스로 묶입니다. 오전 10시 이후엔 단체관광객으로 길이 막힙니다.
+- [상하이타워 118층 관람대 — 시간대 지정 예약과 날씨 체크](https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-tower.html) — 632m 상하이타워 118층 관람대는 시간대별 입장 인원을 제한합니다. 맑은 날 일몰 시간대는 3~4일 전에 마감됩니다.
+- [푸동공항(PVG)에서 시내까지 — 자기부상+2호선 조합이 가장 빠른 이유](https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-pudong-transfer.html) — 푸동공항은 시내까지 30km입니다. 자기부상(磁浮)으로 룽양루까지 7분, 이후 2호선으로 환승하면 인민광장까지 총 50분 안에 도착합니다.
+- [상하이 근교 주자자오(朱家角) 수향 — 당일치기 보트 코스](https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-zhujiajiao.html) — 상하이 시내에서 지하철 17호선으로 1시간, 입장료 없는 수향 마을입니다. 유료 투어 대신 17호선+보트 한 번이면 충분합니다.
+- [상하이 여행 중 아플 때 — 외국인 진료 가능한 병원과 약국 찾기](https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-hospital.html) — 상하이는 외국인 진료가 가능한 국제 클리닉이 잘 갖춰져 있습니다. 응급은 120, 일반 진료는 호텔을 통해 예약하는 편이 빠릅니다.
+- [와이탄 야경 보며 먹는 상하이 식당 — 예약 없이 들어가는 시간](https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-waitan-bars.html) — 와이탄 뷰 식당은 18~20시가 만석입니다. 따중띠엔핑(大众点评)으로 좌석을 잡거나 17시 이른 저녁, 21시 이후로 시간을 비틀면 대기가 거의 없습니다.
+- [상하이 홍차오역 고속철 환승 — 공항·지하철·기차역 3중 이동법](https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-hongqiao-hsr.html) — 홍차오공항 T2와 홍차오역은 연결 통로로 이어져 있습니다. 항저우·쑤저우·베이징행 고속철을 여기서 타면 시내로 들어갔다 나올 필요가 없습니다.
+- [중국 여행 eSIM·데이터 — 구글·카톡 되는 회선 고르는 법](https://fortus0080-ctrl.github.io/localtrip/china/guides/shanghai-esim.html) — 중국 현지 통신사 유심은 방화벽이 걸려 구글·인스타그램이 안 열립니다. 여행자용 eSIM(홍콩·싱가포르 경유)은 이 제한이 없어 지도·번역이 그대로 됩니다.
 ## 백두산
-- [백두산 서파(西坡) — 계단 1442개와 시간대 예약 실전](https://fortus0080-ctrl.github.io/chinapass/china/guides/changbaishan-west.html) — 서파는 천지까지 계단 1442개를 올라야 하지만 북파보다 사람이 적고 초원 지대가 아름답습니다. 입장권은 북파와 별도로 관리됩니다.
-- [백두산 남파(南坡) — 하루 1,000명 제한 코스 예약](https://fortus0080-ctrl.github.io/chinapass/china/guides/changbaishan-south.html) — 남파는 하루 입장 인원이 1,000명 안팎으로 제한된 코스입니다. 차량으로 천지 근처까지 올라가 계단이 거의 없습니다.
-- [백두산 등반 후 온천 — 이도백하 노천탕 3곳 비교](https://fortus0080-ctrl.github.io/chinapass/china/guides/changbaishan-hotspring.html) — 백두산 북파 하산 후 이도백하 시내 온천이 정석입니다. 노천탕은 크라운플라자(皇冠假日)와 란징(蓝景)이 대표적입니다.
-- [겨울 백두산 — 영하 30도 방한 준비와 셔틀 운행 확인](https://fortus0080-ctrl.github.io/chinapass/china/guides/changbaishan-winter.html) — 겨울 백두산은 천지가 얼어붙은 설경이지만 체감 -35도까지 내려갑니다. 셔틀은 기상에 따라 당일 중단되므로 오전 운행 공지를 확인해야 합니다.
-- [이도백하(二道白河) 숙소와 맛집 — 북파 등반 거점 고르기](https://fortus0080-ctrl.github.io/chinapass/china/guides/changbaishan-erdaobaihe.html) — 북파 등반은 이도백하 시내가 거점입니다. 산문까지 차로 30분, 시내에 숙소·식당·온천이 몰려 있습니다.
+- [백두산 서파(西坡) — 계단 1442개와 시간대 예약 실전](https://fortus0080-ctrl.github.io/localtrip/china/guides/changbaishan-west.html) — 서파는 천지까지 계단 1442개를 올라야 하지만 북파보다 사람이 적고 초원 지대가 아름답습니다. 입장권은 북파와 별도로 관리됩니다.
+- [백두산 남파(南坡) — 하루 1,000명 제한 코스 예약](https://fortus0080-ctrl.github.io/localtrip/china/guides/changbaishan-south.html) — 남파는 하루 입장 인원이 1,000명 안팎으로 제한된 코스입니다. 차량으로 천지 근처까지 올라가 계단이 거의 없습니다.
+- [백두산 등반 후 온천 — 이도백하 노천탕 3곳 비교](https://fortus0080-ctrl.github.io/localtrip/china/guides/changbaishan-hotspring.html) — 백두산 북파 하산 후 이도백하 시내 온천이 정석입니다. 노천탕은 크라운플라자(皇冠假日)와 란징(蓝景)이 대표적입니다.
+- [겨울 백두산 — 영하 30도 방한 준비와 셔틀 운행 확인](https://fortus0080-ctrl.github.io/localtrip/china/guides/changbaishan-winter.html) — 겨울 백두산은 천지가 얼어붙은 설경이지만 체감 -35도까지 내려갑니다. 셔틀은 기상에 따라 당일 중단되므로 오전 운행 공지를 확인해야 합니다.
+- [이도백하(二道白河) 숙소와 맛집 — 북파 등반 거점 고르기](https://fortus0080-ctrl.github.io/localtrip/china/guides/changbaishan-erdaobaihe.html) — 북파 등반은 이도백하 시내가 거점입니다. 산문까지 차로 30분, 시내에 숙소·식당·온천이 몰려 있습니다.
 ## 연길
-- [연길 서시장(西市场) — 조선족 반찬과 순대 투어](https://fortus0080-ctrl.github.io/chinapass/china/guides/yanji-west-market.html) — 연길 서시장은 조선족 반찬·순대·냉면 재료가 모인 곳입니다. 관광지화되지 않아 가격이 착하고 시식도 됩니다.
-- [연길에서 훈춘 방천(防川) — 두만강 삼국 국경 전망대](https://fortus0080-ctrl.github.io/chinapass/china/guides/yanji-tumen-border.html) — 방천은 중국·북한·러시아 국경이 한눈에 보이는 전망대입니다. 연길에서 기차로 훈춘까지 40분, 이후 차로 1시간입니다.
-- [연길 냉면과 양꼬치 — 현지인이 가는 집 고르는 기준](https://fortus0080-ctrl.github.io/chinapass/china/guides/yanji-korean-food.html) — 연길은 냉면·양꼬치·순두부가 모두 수준급입니다. 시내 대형 프랜차이즈보다 골목 노포가 가격과 맛 모두 낫습니다.
-- [연길 공항(YNJ) — 인천 노선과 시내 이동, 라운지](https://fortus0080-ctrl.github.io/chinapass/china/guides/yanji-airport.html) — 연길 차오양천 공항은 시내에서 차로 10분입니다. 인천·부산 노선이 있고 규모가 작아 수속이 빠릅니다.
+- [연길 서시장(西市场) — 조선족 반찬과 순대 투어](https://fortus0080-ctrl.github.io/localtrip/china/guides/yanji-west-market.html) — 연길 서시장은 조선족 반찬·순대·냉면 재료가 모인 곳입니다. 관광지화되지 않아 가격이 착하고 시식도 됩니다.
+- [연길에서 훈춘 방천(防川) — 두만강 삼국 국경 전망대](https://fortus0080-ctrl.github.io/localtrip/china/guides/yanji-tumen-border.html) — 방천은 중국·북한·러시아 국경이 한눈에 보이는 전망대입니다. 연길에서 기차로 훈춘까지 40분, 이후 차로 1시간입니다.
+- [연길 냉면과 양꼬치 — 현지인이 가는 집 고르는 기준](https://fortus0080-ctrl.github.io/localtrip/china/guides/yanji-korean-food.html) — 연길은 냉면·양꼬치·순두부가 모두 수준급입니다. 시내 대형 프랜차이즈보다 골목 노포가 가격과 맛 모두 낫습니다.
+- [연길 공항(YNJ) — 인천 노선과 시내 이동, 라운지](https://fortus0080-ctrl.github.io/localtrip/china/guides/yanji-airport.html) — 연길 차오양천 공항은 시내에서 차로 10분입니다. 인천·부산 노선이 있고 규모가 작아 수속이 빠릅니다.
 ## 항저우
-- [항저우 시시습지(西溪湿地) — 무료 구역과 유료 구역 구분법](https://fortus0080-ctrl.github.io/chinapass/china/guides/hangzhou-xixi.html) — 시시습지는 유료 동구역과 무료 개방 구역이 나뉩니다. 배 타고 습지를 도는 코스는 유료권이 필요합니다.
-- [항저우 룽징(龙井) 차밭 — 차 농가 직거래와 시음 예절](https://fortus0080-ctrl.github.io/chinapass/china/guides/hangzhou-longjing.html) — 룽징차 산지는 시내 차 상점보다 신선하고 쌉니다. 다만 관광객용 '명품' 가격을 부르는 집이 많아 시음 후 결정이 원칙입니다.
-- [항저우 송성(宋城) 야간 가무쇼 — 시간대별 좌석 고르기](https://fortus0080-ctrl.github.io/chinapass/china/guides/hangzhou-songcheng.html) — 송성은 송나라 거리 재현 테마파크로, 저녁 가무쇼(宋城千古情)가 핵심입니다. 쇼 좌석은 등급별로 가격이 다릅니다.
-- [항저우 대운하와 궁슈구(拱宸桥) — 무료 야경 산책 코스](https://fortus0080-ctrl.github.io/chinapass/china/guides/hangzhou-grand-canal.html) — 세계유산 대운하 항저우 구간은 궁슈구와 박물관이 이어지는 무료 산책 코스입니다. 수상버스를 타면 3元에 운하를 달립니다.
-- [항저우-상하이 고속철 — 45분 노선과 역 선택 요령](https://fortus0080-ctrl.github.io/chinapass/china/guides/hangzhou-shanghai-hsr.html) — 항저우 동역(杭州东)에서 상하이 홍차오까지 G열차로 45~60분입니다. 역마다 도착지가 달라 숙소 위치에 맞춰 골라야 합니다.
-- [항저우 치안다오호(千岛湖) — 호수 섬 투어와 1박 코스](https://fortus0080-ctrl.github.io/chinapass/china/guides/hangzhou-qiandao.html) — 치안다오호는 항저우에서 차로 2시간, 섬 1,000여 개가 있는 호수입니다. 유람선은 섬 조합에 따라 3~4시간 코스입니다.
+- [항저우 시시습지(西溪湿地) — 무료 구역과 유료 구역 구분법](https://fortus0080-ctrl.github.io/localtrip/china/guides/hangzhou-xixi.html) — 시시습지는 유료 동구역과 무료 개방 구역이 나뉩니다. 배 타고 습지를 도는 코스는 유료권이 필요합니다.
+- [항저우 룽징(龙井) 차밭 — 차 농가 직거래와 시음 예절](https://fortus0080-ctrl.github.io/localtrip/china/guides/hangzhou-longjing.html) — 룽징차 산지는 시내 차 상점보다 신선하고 쌉니다. 다만 관광객용 '명품' 가격을 부르는 집이 많아 시음 후 결정이 원칙입니다.
+- [항저우 송성(宋城) 야간 가무쇼 — 시간대별 좌석 고르기](https://fortus0080-ctrl.github.io/localtrip/china/guides/hangzhou-songcheng.html) — 송성은 송나라 거리 재현 테마파크로, 저녁 가무쇼(宋城千古情)가 핵심입니다. 쇼 좌석은 등급별로 가격이 다릅니다.
+- [항저우 대운하와 궁슈구(拱宸桥) — 무료 야경 산책 코스](https://fortus0080-ctrl.github.io/localtrip/china/guides/hangzhou-grand-canal.html) — 세계유산 대운하 항저우 구간은 궁슈구와 박물관이 이어지는 무료 산책 코스입니다. 수상버스를 타면 3元에 운하를 달립니다.
+- [항저우-상하이 고속철 — 45분 노선과 역 선택 요령](https://fortus0080-ctrl.github.io/localtrip/china/guides/hangzhou-shanghai-hsr.html) — 항저우 동역(杭州东)에서 상하이 홍차오까지 G열차로 45~60분입니다. 역마다 도착지가 달라 숙소 위치에 맞춰 골라야 합니다.
+- [항저우 치안다오호(千岛湖) — 호수 섬 투어와 1박 코스](https://fortus0080-ctrl.github.io/localtrip/china/guides/hangzhou-qiandao.html) — 치안다오호는 항저우에서 차로 2시간, 섬 1,000여 개가 있는 호수입니다. 유람선은 섬 조합에 따라 3~4시간 코스입니다.
 ## 광저우
-- [광저우 바이윈공항(CAN) T1·T2 — 국제선 환승과 시내 이동](https://fortus0080-ctrl.github.io/chinapass/china/guides/guangzhou-baiyun-airport.html) — 바이윈공항은 T1과 T2가 떨어져 있습니다. 국제선은 주로 T2, 국내선 일부가 T1이라 환승 시 셔틀버스로 이동해야 합니다.
-- [광저우 딤섬 — 아침 茶楼 예약과 주문 방식](https://fortus0080-ctrl.github.io/chinapass/china/guides/guangzhou-dimsun.html) — 광저우 딤섬은 아침 일찍 차를 마시며 먹는 早茶 문화입니다. 인기 점은 주말에 1시간 대기가 기본입니다.
-- [광저우 샤미안섬(沙面) — 무료 유럽 조계지 산책 코스](https://fortus0080-ctrl.github.io/chinapass/china/guides/guangzhou-shamian.html) — 샤미안은 19세기 조계지 건축이 남은 섬으로 무료 산책 코스입니다. 카페와 사진 스팟이 밀집해 반나절이면 충분합니다.
-- [광저우 진가사(陈家祠) — 광둥 민간예술 박물관 관람](https://fortus0080-ctrl.github.io/chinapass/china/guides/guangzhou-chen-clan.html) — 진가사는 청나라 광둥 가문 사당으로, 목조·도자·자수 장식이 압권인 민간공예 박물관입니다. 입장료가 10元으로 저렴합니다.
-- [광저우 지하철·APM — 알리페이 QR과 3호선 혼잡 피하기](https://fortus0080-ctrl.github.io/chinapass/china/guides/guangzhou-metro-apm.html) — 광저우 지하철은 16개 노선으로 시내 대부분을 커버합니다. 3호선은 출퇴근 시간 극도로 혼잡합니다.
-- [광저우 남역-홍콩 서구룡 고속철 — 47분 국경 통과 요령](https://fortus0080-ctrl.github.io/chinapass/china/guides/guangzhou-hongkong-hsr.html) — 광저우 남역에서 홍콩 서구룡까지 47분입니다. 국경 검사는 홍콩역에서 한 번에 처리되는 '협동검사' 방식입니다.
-- [캔톤페어 기간 파저우 숙소 — 전시장 도보권 vs 지하철권](https://fortus0080-ctrl.github.io/chinapass/china/guides/guangzhou-pazhou-stay.html) — 캔톤페어(4월·10월) 기간 파저우 인근 호텔은 평소 3배까지 오릅니다. 지하철 8호선 新港东·琶洲 역세권이 실속입니다.
+- [광저우 바이윈공항(CAN) T1·T2 — 국제선 환승과 시내 이동](https://fortus0080-ctrl.github.io/localtrip/china/guides/guangzhou-baiyun-airport.html) — 바이윈공항은 T1과 T2가 떨어져 있습니다. 국제선은 주로 T2, 국내선 일부가 T1이라 환승 시 셔틀버스로 이동해야 합니다.
+- [광저우 딤섬 — 아침 茶楼 예약과 주문 방식](https://fortus0080-ctrl.github.io/localtrip/china/guides/guangzhou-dimsun.html) — 광저우 딤섬은 아침 일찍 차를 마시며 먹는 早茶 문화입니다. 인기 점은 주말에 1시간 대기가 기본입니다.
+- [광저우 샤미안섬(沙面) — 무료 유럽 조계지 산책 코스](https://fortus0080-ctrl.github.io/localtrip/china/guides/guangzhou-shamian.html) — 샤미안은 19세기 조계지 건축이 남은 섬으로 무료 산책 코스입니다. 카페와 사진 스팟이 밀집해 반나절이면 충분합니다.
+- [광저우 진가사(陈家祠) — 광둥 민간예술 박물관 관람](https://fortus0080-ctrl.github.io/localtrip/china/guides/guangzhou-chen-clan.html) — 진가사는 청나라 광둥 가문 사당으로, 목조·도자·자수 장식이 압권인 민간공예 박물관입니다. 입장료가 10元으로 저렴합니다.
+- [광저우 지하철·APM — 알리페이 QR과 3호선 혼잡 피하기](https://fortus0080-ctrl.github.io/localtrip/china/guides/guangzhou-metro-apm.html) — 광저우 지하철은 16개 노선으로 시내 대부분을 커버합니다. 3호선은 출퇴근 시간 극도로 혼잡합니다.
+- [광저우 남역-홍콩 서구룡 고속철 — 47분 국경 통과 요령](https://fortus0080-ctrl.github.io/localtrip/china/guides/guangzhou-hongkong-hsr.html) — 광저우 남역에서 홍콩 서구룡까지 47분입니다. 국경 검사는 홍콩역에서 한 번에 처리되는 '협동검사' 방식입니다.
+- [캔톤페어 기간 파저우 숙소 — 전시장 도보권 vs 지하철권](https://fortus0080-ctrl.github.io/localtrip/china/guides/guangzhou-pazhou-stay.html) — 캔톤페어(4월·10월) 기간 파저우 인근 호텔은 평소 3배까지 오릅니다. 지하철 8호선 新港东·琶洲 역세권이 실속입니다.
 ## 충칭
-- [충칭 리지바(李子坝) 경전철 — 건물 관통 촬영 명당](https://fortus0080-ctrl.github.io/chinapass/china/guides/chongqing-liziba.html) — 2호선 열차가 아파트 8층을 뚫고 지나가는 장면으로 유명한 곳입니다. 촬영은 역 아래 전망대에서 합니다.
-- [충칭 츠치커우(磁器口) — 오전 방문으로 인파 피하기](https://fortus0080-ctrl.github.io/chinapass/china/guides/chongqing-ciqikou.html) — 자링강변의 옛 상업 마을로, 충칭 특산 간식과 골목이 이어집니다. 오후엔 사람이 넘쳐 걷기 어렵습니다.
-- [충칭 훠궈 — 맵기 조절과 주문 실패 안 하는 법](https://fortus0080-ctrl.github.io/chinapass/china/guides/chongqing-hotpot.html) — 충칭 훠궈는 소고기 기름 육수에 화자오가 강합니다. '微辣'도 한국인 기준으로 매우 매울 수 있어 반반锅가 안전합니다.
-- [충칭 우룽(武隆) 카르스트 — 천생삼교 당일치기](https://fortus0080-ctrl.github.io/chinapass/china/guides/chongqing-wulong.html) — 우룽 천생삼교(天生三桥)는 거대한 자연 석교 3개가 이어진 유네스코 유산입니다. 충칭 시내에서 고속철로 1시간 30분입니다.
-- [충칭-이창 양쯔강 크루즈 — 3박 4일 선실 등급 고르기](https://fortus0080-ctrl.github.io/chinapass/china/guides/chongqing-yangtze-cruise.html) — 충칭에서 이창까지 삼협을 지나는 크루즈입니다. 3박 4일이 표준이고, 선실 등급과 상류·하류 방향에 따라 가격이 다릅니다.
+- [충칭 리지바(李子坝) 경전철 — 건물 관통 촬영 명당](https://fortus0080-ctrl.github.io/localtrip/china/guides/chongqing-liziba.html) — 2호선 열차가 아파트 8층을 뚫고 지나가는 장면으로 유명한 곳입니다. 촬영은 역 아래 전망대에서 합니다.
+- [충칭 츠치커우(磁器口) — 오전 방문으로 인파 피하기](https://fortus0080-ctrl.github.io/localtrip/china/guides/chongqing-ciqikou.html) — 자링강변의 옛 상업 마을로, 충칭 특산 간식과 골목이 이어집니다. 오후엔 사람이 넘쳐 걷기 어렵습니다.
+- [충칭 훠궈 — 맵기 조절과 주문 실패 안 하는 법](https://fortus0080-ctrl.github.io/localtrip/china/guides/chongqing-hotpot.html) — 충칭 훠궈는 소고기 기름 육수에 화자오가 강합니다. '微辣'도 한국인 기준으로 매우 매울 수 있어 반반锅가 안전합니다.
+- [충칭 우룽(武隆) 카르스트 — 천생삼교 당일치기](https://fortus0080-ctrl.github.io/localtrip/china/guides/chongqing-wulong.html) — 우룽 천생삼교(天生三桥)는 거대한 자연 석교 3개가 이어진 유네스코 유산입니다. 충칭 시내에서 고속철로 1시간 30분입니다.
+- [충칭-이창 양쯔강 크루즈 — 3박 4일 선실 등급 고르기](https://fortus0080-ctrl.github.io/localtrip/china/guides/chongqing-yangtze-cruise.html) — 충칭에서 이창까지 삼협을 지나는 크루즈입니다. 3박 4일이 표준이고, 선실 등급과 상류·하류 방향에 따라 가격이 다릅니다.
 ## 사천(청두)
-- [구채구(九寨沟) — 하루 인원 제한과 셔틀 동선](https://fortus0080-ctrl.github.io/chinapass/china/guides/chengdu-jiuzhaigou.html) — 구채구는 하루 입장 인원이 제한된 유네스코 유산입니다. 입장권은 방문일 기준 사전 예약제이고, 현장 판매가 없습니다.
-- [황룡(黄龙) — 3,500m 고도 대비와 케이블카 조합](https://fortus0080-ctrl.github.io/chinapass/china/guides/chengdu-huanglong.html) — 황룡은 해발 3,500m 계곡을 따라 형형색색 석회화 연못이 이어집니다. 고도가 높아 케이블카로 올라가 걷는 내리막 코스가 일반적입니다.
-- [러산 대불(乐山大佛) — 배 위에서 보는 코스 vs 계단 코스](https://fortus0080-ctrl.github.io/chinapass/china/guides/chengdu-leshan.html) — 71m 러산 대불은 계단으로 발치까지 내려가는 코스와 배에서 보는 코스가 있습니다. 주말엔 계단 대기가 2시간을 넘습니다.
-- [어메이산(峨眉山) 금정 — 케이블카 2회와 일출 1박](https://fortus0080-ctrl.github.io/chinapass/china/guides/chengdu-emeishan.html) — 어메이산 금정(3,099m)은 일출과 운해로 유명합니다. 산 중턱까지 셔틀, 이후 케이블카 2회를 타고 정상에 오릅니다.
-- [청두 훠궈와 민간 찻집 — 천천히 즐기는 사천 방식](https://fortus0080-ctrl.github.io/chinapass/china/guides/chengdu-hotpot-teahouse.html) — 청두는 훠궈의 본고장이자 찻집(茶馆) 문화의 도시입니다. 인민공원 찻집에서 차 한 잔으로 반나절을 보내는 것이 현지 방식입니다.
-- [청두 지하철과 공항철도 — 톈푸공항에서 시내까지](https://fortus0080-ctrl.github.io/chinapass/china/guides/chengdu-transport.html) — 청두는 톈푸(TFU)와 솽류(CTU) 두 공항이 있습니다. 톈푸공항은 18호선으로 시내까지 40분입니다.
-- [두장옌(都江堰) — 2,000년 관개 수리와 칭청산](https://fortus0080-ctrl.github.io/chinapass/china/guides/chengdu-dujiangyan.html) — 진나라 때 만든 관개 수리시설이 지금도 작동하는 세계유산입니다. 청두에서 고속철로 30분 거리입니다.
-- [구채구 가는 법 — 황룡공항 항공편과 버스 연결](https://fortus0080-ctrl.github.io/chinapass/china/guides/chengdu-jiuzhai-flight.html) — 청두에서 구채구까지 버스로 8시간, 항공으로 1시간입니다. 황룡공항은 해발 3,400m 고산공항입니다.
+- [구채구(九寨沟) — 하루 인원 제한과 셔틀 동선](https://fortus0080-ctrl.github.io/localtrip/china/guides/chengdu-jiuzhaigou.html) — 구채구는 하루 입장 인원이 제한된 유네스코 유산입니다. 입장권은 방문일 기준 사전 예약제이고, 현장 판매가 없습니다.
+- [황룡(黄龙) — 3,500m 고도 대비와 케이블카 조합](https://fortus0080-ctrl.github.io/localtrip/china/guides/chengdu-huanglong.html) — 황룡은 해발 3,500m 계곡을 따라 형형색색 석회화 연못이 이어집니다. 고도가 높아 케이블카로 올라가 걷는 내리막 코스가 일반적입니다.
+- [러산 대불(乐山大佛) — 배 위에서 보는 코스 vs 계단 코스](https://fortus0080-ctrl.github.io/localtrip/china/guides/chengdu-leshan.html) — 71m 러산 대불은 계단으로 발치까지 내려가는 코스와 배에서 보는 코스가 있습니다. 주말엔 계단 대기가 2시간을 넘습니다.
+- [어메이산(峨眉山) 금정 — 케이블카 2회와 일출 1박](https://fortus0080-ctrl.github.io/localtrip/china/guides/chengdu-emeishan.html) — 어메이산 금정(3,099m)은 일출과 운해로 유명합니다. 산 중턱까지 셔틀, 이후 케이블카 2회를 타고 정상에 오릅니다.
+- [청두 훠궈와 민간 찻집 — 천천히 즐기는 사천 방식](https://fortus0080-ctrl.github.io/localtrip/china/guides/chengdu-hotpot-teahouse.html) — 청두는 훠궈의 본고장이자 찻집(茶馆) 문화의 도시입니다. 인민공원 찻집에서 차 한 잔으로 반나절을 보내는 것이 현지 방식입니다.
+- [청두 지하철과 공항철도 — 톈푸공항에서 시내까지](https://fortus0080-ctrl.github.io/localtrip/china/guides/chengdu-transport.html) — 청두는 톈푸(TFU)와 솽류(CTU) 두 공항이 있습니다. 톈푸공항은 18호선으로 시내까지 40분입니다.
+- [두장옌(都江堰) — 2,000년 관개 수리와 칭청산](https://fortus0080-ctrl.github.io/localtrip/china/guides/chengdu-dujiangyan.html) — 진나라 때 만든 관개 수리시설이 지금도 작동하는 세계유산입니다. 청두에서 고속철로 30분 거리입니다.
+- [구채구 가는 법 — 황룡공항 항공편과 버스 연결](https://fortus0080-ctrl.github.io/localtrip/china/guides/chengdu-jiuzhai-flight.html) — 청두에서 구채구까지 버스로 8시간, 항공으로 1시간입니다. 황룡공항은 해발 3,400m 고산공항입니다.
 ## 장가계
-- [장가계 우링위안(武陵源) — 4일권과 사대문 중 고르기](https://fortus0080-ctrl.github.io/chinapass/china/guides/zhangjiajie-wulingyuan.html) — 우링위안 핵심 풍경구는 입장권 1장으로 4일간 재입장이 가능합니다. 입구가 4개(森林公园·武陵源·天子山·杨家界)라 숙소 위치에 따라 달라집니다.
-- [톈쯔산·위안자제 — 영화 아바타 촬영지 동선](https://fortus0080-ctrl.github.io/chinapass/china/guides/zhangjiajie-tianzishan.html) — 톈쯔산과 위안자제는 아바타 봉우리의 실제 모델입니다. 케이블카·리프트 대기 시간을 피하는 동선이 관건입니다.
-- [펑황 고성(凤凰古城) — 야경 1박과 입장료 구조](https://fortus0080-ctrl.github.io/chinapass/china/guides/zhangjiajie-fenghuang.html) — 장가계에서 차로 3시간, 투자강변의 수상 가옥이 이어지는 고성입니다. 고성 자체는 무료이고 개별 명소만 유료입니다.
-- [푸룽진(芙蓉镇) — 폭포 위 마을과 1시간 코스](https://fortus0080-ctrl.github.io/chinapass/china/guides/zhangjiajie-furong.html) — 폭포 위에 마을이 걸쳐 있는 작은 고진입니다. 장가계와 펑황 사이에 있어 경유지로 들르기 좋습니다.
+- [장가계 우링위안(武陵源) — 4일권과 사대문 중 고르기](https://fortus0080-ctrl.github.io/localtrip/china/guides/zhangjiajie-wulingyuan.html) — 우링위안 핵심 풍경구는 입장권 1장으로 4일간 재입장이 가능합니다. 입구가 4개(森林公园·武陵源·天子山·杨家界)라 숙소 위치에 따라 달라집니다.
+- [톈쯔산·위안자제 — 영화 아바타 촬영지 동선](https://fortus0080-ctrl.github.io/localtrip/china/guides/zhangjiajie-tianzishan.html) — 톈쯔산과 위안자제는 아바타 봉우리의 실제 모델입니다. 케이블카·리프트 대기 시간을 피하는 동선이 관건입니다.
+- [펑황 고성(凤凰古城) — 야경 1박과 입장료 구조](https://fortus0080-ctrl.github.io/localtrip/china/guides/zhangjiajie-fenghuang.html) — 장가계에서 차로 3시간, 투자강변의 수상 가옥이 이어지는 고성입니다. 고성 자체는 무료이고 개별 명소만 유료입니다.
+- [푸룽진(芙蓉镇) — 폭포 위 마을과 1시간 코스](https://fortus0080-ctrl.github.io/localtrip/china/guides/zhangjiajie-furong.html) — 폭포 위에 마을이 걸쳐 있는 작은 고진입니다. 장가계와 펑황 사이에 있어 경유지로 들르기 좋습니다.
 ## 베이징
-- [베이징 후퉁 산책과 베이징덕 — 예약과 현지 가격](https://fortus0080-ctrl.github.io/chinapass/china/guides/beijing-hutong-duc.html) — 베이징덕은 지점에 따라 대기 2시간, 가격 20% 차이가 납니다. 후퉁 산책과 묶어 오후 코스로 잡으세요.
-- [천단공원(天坛) — 개원 직후 현지인 아침 풍경](https://fortus0080-ctrl.github.io/chinapass/china/guides/beijing-temple-heaven.html) — 천단은 명청 황제의 제천단으로, 새벽부터 광장에서 태극권·광장춤을 추는 베이징 시민을 볼 수 있습니다.
-- [이화원(颐和园) — 동궁문 입장과 곤명호 유람선](https://fortus0080-ctrl.github.io/chinapass/china/guides/beijing-summer-palace.html) — 이화원은 황실 정원으로 곤명호를 중심으로 4시간 코스입니다. 동궁문 입장 후 만수산을 넘어 서쪽으로 나오는 동선이 효율적입니다.
-- [베이징 798 예술구 — 무료 갤러리와 카페 산책](https://fortus0080-ctrl.github.io/chinapass/china/guides/beijing-798.html) — 옛 공장을 개조한 예술구로 무료 갤러리가 많습니다. 주말엔 인파가 많고 평일 오후가 한적합니다.
-- [무톈위(慕田峪) 만리장성 — 케이블카와 슬라이드 조합](https://fortus0080-ctrl.github.io/chinapass/china/guides/beijing-mutianyu.html) — 무톈위는 복원 상태가 좋고 경사가 완만해 가족도 오르기 좋습니다. 바다링보다 사람이 적습니다.
-- [베이징 다싱공항(PKX) — 공항철도와 시내 접근](https://fortus0080-ctrl.github.io/chinapass/china/guides/beijing-daxing-airport.html) — 다싱공항은 베이징 남부에 있어 시내 중심까지 50km입니다. 공항철도(大兴机场线)가 가장 빠릅니다.
+- [베이징 후퉁 산책과 베이징덕 — 예약과 현지 가격](https://fortus0080-ctrl.github.io/localtrip/china/guides/beijing-hutong-duc.html) — 베이징덕은 지점에 따라 대기 2시간, 가격 20% 차이가 납니다. 후퉁 산책과 묶어 오후 코스로 잡으세요.
+- [천단공원(天坛) — 개원 직후 현지인 아침 풍경](https://fortus0080-ctrl.github.io/localtrip/china/guides/beijing-temple-heaven.html) — 천단은 명청 황제의 제천단으로, 새벽부터 광장에서 태극권·광장춤을 추는 베이징 시민을 볼 수 있습니다.
+- [이화원(颐和园) — 동궁문 입장과 곤명호 유람선](https://fortus0080-ctrl.github.io/localtrip/china/guides/beijing-summer-palace.html) — 이화원은 황실 정원으로 곤명호를 중심으로 4시간 코스입니다. 동궁문 입장 후 만수산을 넘어 서쪽으로 나오는 동선이 효율적입니다.
+- [베이징 798 예술구 — 무료 갤러리와 카페 산책](https://fortus0080-ctrl.github.io/localtrip/china/guides/beijing-798.html) — 옛 공장을 개조한 예술구로 무료 갤러리가 많습니다. 주말엔 인파가 많고 평일 오후가 한적합니다.
+- [무톈위(慕田峪) 만리장성 — 케이블카와 슬라이드 조합](https://fortus0080-ctrl.github.io/localtrip/china/guides/beijing-mutianyu.html) — 무톈위는 복원 상태가 좋고 경사가 완만해 가족도 오르기 좋습니다. 바다링보다 사람이 적습니다.
+- [베이징 다싱공항(PKX) — 공항철도와 시내 접근](https://fortus0080-ctrl.github.io/localtrip/china/guides/beijing-daxing-airport.html) — 다싱공항은 베이징 남부에 있어 시내 중심까지 50km입니다. 공항철도(大兴机场线)가 가장 빠릅니다.
 ## 칭다오
-- [칭다오 자오둥공항(TAO) — 지하철 8호선과 시내 이동](https://fortus0080-ctrl.github.io/chinapass/china/guides/qingdao-airport.html) — 칭다오 신공항은 2021년 개항해 시내에서 40km 떨어져 있습니다. 지하철 8호선이 시내와 연결됩니다.
-- [칭다오 제1해수욕장과 잔교 — 여름 성수기 피하는 시간](https://fortus0080-ctrl.github.io/chinapass/china/guides/qingdao-beach-pier.html) — 잔교(栈桥)는 칭다오의 상징이고 제1해수욕장은 도보 10분 거리입니다. 여름 오후엔 해변과 잔교가 사람으로 가득합니다.
-- [칭다오 라오산(崂山) — 도교 사찰과 케이블카 코스](https://fortus0080-ctrl.github.io/chinapass/china/guides/qingdao-laoshan.html) — 라오산은 바다와 맞닿은 도교 명산입니다. 남쪽 太清宫 코스와 북쪽 北九水 코스로 나뉩니다.
-- [칭다오 해산물 시장 — 台东 맥주와 조개구이](https://fortus0080-ctrl.github.io/chinapass/china/guides/qingdao-seafood.html) — 칭다오는 맥주와 해산물의 도시입니다. 시장에서 조개·새우를 사서 근처 식당에 조리를 맡기는 방식이 저렴합니다.
-- [칭다오-인천 카페리 — 항공보다 저렴한 야간 이동](https://fortus0080-ctrl.github.io/chinapass/china/guides/qingdao-ferry.html) — 칭다오·웨이하이에서 인천으로 가는 카페리가 운항합니다. 야간에 출항해 다음 날 아침 인천에 도착합니다.
+- [칭다오 자오둥공항(TAO) — 지하철 8호선과 시내 이동](https://fortus0080-ctrl.github.io/localtrip/china/guides/qingdao-airport.html) — 칭다오 신공항은 2021년 개항해 시내에서 40km 떨어져 있습니다. 지하철 8호선이 시내와 연결됩니다.
+- [칭다오 제1해수욕장과 잔교 — 여름 성수기 피하는 시간](https://fortus0080-ctrl.github.io/localtrip/china/guides/qingdao-beach-pier.html) — 잔교(栈桥)는 칭다오의 상징이고 제1해수욕장은 도보 10분 거리입니다. 여름 오후엔 해변과 잔교가 사람으로 가득합니다.
+- [칭다오 라오산(崂山) — 도교 사찰과 케이블카 코스](https://fortus0080-ctrl.github.io/localtrip/china/guides/qingdao-laoshan.html) — 라오산은 바다와 맞닿은 도교 명산입니다. 남쪽 太清宫 코스와 북쪽 北九水 코스로 나뉩니다.
+- [칭다오 해산물 시장 — 台东 맥주와 조개구이](https://fortus0080-ctrl.github.io/localtrip/china/guides/qingdao-seafood.html) — 칭다오는 맥주와 해산물의 도시입니다. 시장에서 조개·새우를 사서 근처 식당에 조리를 맡기는 방식이 저렴합니다.
+- [칭다오-인천 카페리 — 항공보다 저렴한 야간 이동](https://fortus0080-ctrl.github.io/localtrip/china/guides/qingdao-ferry.html) — 칭다오·웨이하이에서 인천으로 가는 카페리가 운항합니다. 야간에 출항해 다음 날 아침 인천에 도착합니다.
 ## 지난(제남)
-- [지난 바오투취안(趵突泉) — 샘물 명소 반나절 코스](https://fortus0080-ctrl.github.io/chinapass/china/guides/jinan-baotu.html) — 지난은 '샘의 도시'로 바오투취안이 대표입니다. 공원 안에 이청조 기념관이 함께 있습니다.
-- [지난 다밍호(大明湖) — 무료 공원과 여름 연꽃](https://fortus0080-ctrl.github.io/chinapass/china/guides/jinan-daminghu.html) — 다밍호는 지난 시내 중심의 큰 호수 공원으로 입장이 무료입니다. 여름엔 연꽃이 가득합니다.
-- [타이산(泰山) — 지난에서 고속철로 당일 등반](https://fortus0080-ctrl.github.io/chinapass/china/guides/jinan-taishan.html) — 타이산은 오악의 으뜸으로, 지난에서 고속철 20분(타이안역) 거리입니다. 케이블카를 쓰면 당일 등반이 가능합니다.
-- [지난(제남) 장시간 환승 — 야오창공항에서 시내 반나절](https://fortus0080-ctrl.github.io/chinapass/china/guides/jinan-hsr-transfer.html) — 산둥항공 경유편은 지난에서 20시간 환승이 생기기도 합니다. 수하물을 맡기고 시내 반나절 관광으로 채울 수 있습니다.
-- [지난 야오창공항(TNA) — 시내 버스와 택시 요금](https://fortus0080-ctrl.github.io/chinapass/china/guides/jinan-airport-transfer.html) — 야오창공항은 시내에서 35km입니다. 공항버스가 시내 주요 호텔과 역으로 운행합니다.
-- [산둥박물관 — 무료 관람과 위챗 예약](https://fortus0080-ctrl.github.io/chinapass/china/guides/jinan-shandong-museum.html) — 산둥박물관은 한나라 화상석과 청동기가 풍부한 무료 박물관입니다. 위챗 예약이 필요합니다.
+- [지난 바오투취안(趵突泉) — 샘물 명소 반나절 코스](https://fortus0080-ctrl.github.io/localtrip/china/guides/jinan-baotu.html) — 지난은 '샘의 도시'로 바오투취안이 대표입니다. 공원 안에 이청조 기념관이 함께 있습니다.
+- [지난 다밍호(大明湖) — 무료 공원과 여름 연꽃](https://fortus0080-ctrl.github.io/localtrip/china/guides/jinan-daminghu.html) — 다밍호는 지난 시내 중심의 큰 호수 공원으로 입장이 무료입니다. 여름엔 연꽃이 가득합니다.
+- [타이산(泰山) — 지난에서 고속철로 당일 등반](https://fortus0080-ctrl.github.io/localtrip/china/guides/jinan-taishan.html) — 타이산은 오악의 으뜸으로, 지난에서 고속철 20분(타이안역) 거리입니다. 케이블카를 쓰면 당일 등반이 가능합니다.
+- [지난(제남) 장시간 환승 — 야오창공항에서 시내 반나절](https://fortus0080-ctrl.github.io/localtrip/china/guides/jinan-hsr-transfer.html) — 산둥항공 경유편은 지난에서 20시간 환승이 생기기도 합니다. 수하물을 맡기고 시내 반나절 관광으로 채울 수 있습니다.
+- [지난 야오창공항(TNA) — 시내 버스와 택시 요금](https://fortus0080-ctrl.github.io/localtrip/china/guides/jinan-airport-transfer.html) — 야오창공항은 시내에서 35km입니다. 공항버스가 시내 주요 호텔과 역으로 운행합니다.
+- [산둥박물관 — 무료 관람과 위챗 예약](https://fortus0080-ctrl.github.io/localtrip/china/guides/jinan-shandong-museum.html) — 산둥박물관은 한나라 화상석과 청동기가 풍부한 무료 박물관입니다. 위챗 예약이 필요합니다.
 ## 시안
-- [시안 병마용(兵马俑) — 시간대 예약과 관람 순서](https://fortus0080-ctrl.github.io/chinapass/china/guides/xian-terracotta.html) — 병마용은 1·2·3호갱 순서로 보는 것이 정석입니다. 성수기엔 입장 대기가 40분 이상입니다.
-- [시안 성벽(西安城墙) — 자전거 한 바퀴 13.7km](https://fortus0080-ctrl.github.io/chinapass/china/guides/xian-city-wall.html) — 명나라 성벽 위를 자전거로 한 바퀴 도는 코스입니다. 13.7km, 1시간 30분이면 충분합니다.
-- [시안 회민거리(回民街) — 양고기와 빵 투어](https://fortus0080-ctrl.github.io/chinapass/china/guides/xian-muslim-quarter.html) — 시안 회민거리는 양꼬치·양고기 국수·빵(馍)이 이어지는 먹자골목입니다. 입구보다 안쪽 골목이 저렴합니다.
-- [화산(华山) — 서봉 케이블카와 당일 코스](https://fortus0080-ctrl.github.io/chinapass/china/guides/xian-huashan.html) — 화산은 다섯 봉우리가 이어진 험준한 산입니다. 서봉 케이블카로 올라 남봉까지 걷는 코스가 표준입니다.
+- [시안 병마용(兵马俑) — 시간대 예약과 관람 순서](https://fortus0080-ctrl.github.io/localtrip/china/guides/xian-terracotta.html) — 병마용은 1·2·3호갱 순서로 보는 것이 정석입니다. 성수기엔 입장 대기가 40분 이상입니다.
+- [시안 성벽(西安城墙) — 자전거 한 바퀴 13.7km](https://fortus0080-ctrl.github.io/localtrip/china/guides/xian-city-wall.html) — 명나라 성벽 위를 자전거로 한 바퀴 도는 코스입니다. 13.7km, 1시간 30분이면 충분합니다.
+- [시안 회민거리(回民街) — 양고기와 빵 투어](https://fortus0080-ctrl.github.io/localtrip/china/guides/xian-muslim-quarter.html) — 시안 회민거리는 양꼬치·양고기 국수·빵(馍)이 이어지는 먹자골목입니다. 입구보다 안쪽 골목이 저렴합니다.
+- [화산(华山) — 서봉 케이블카와 당일 코스](https://fortus0080-ctrl.github.io/localtrip/china/guides/xian-huashan.html) — 화산은 다섯 봉우리가 이어진 험준한 산입니다. 서봉 케이블카로 올라 남봉까지 걷는 코스가 표준입니다.
 ## 하얼빈
-- [하얼빈 빙설대세계 — 개장 시기와 야간 입장](https://fortus0080-ctrl.github.io/chinapass/china/guides/harbin-ice-festival.html) — 빙설대세계는 12월 하순~2월 말 운영되는 얼음 조각 테마파크입니다. 조명이 켜지는 16시 이후가 절정입니다.
-- [하얼빈 성소피아 성당과 중앙대가 — 겨울 산책](https://fortus0080-ctrl.github.io/chinapass/china/guides/harbin-sophia.html) — 러시아 정교회 성당과 유럽풍 중앙대가가 이어지는 하얼빈 중심 코스입니다. 겨울엔 조명이 특히 예쁩니다.
-- [야부리(亚布力) 스키장 — 하얼빈에서 1박 스키](https://fortus0080-ctrl.github.io/chinapass/china/guides/harbin-ski.html) — 야부리는 중국 최대 규모 스키 리조트로 하얼빈에서 차로 3시간입니다. 초보 슬로프와 장비 대여가 잘 갖춰져 있습니다.
+- [하얼빈 빙설대세계 — 개장 시기와 야간 입장](https://fortus0080-ctrl.github.io/localtrip/china/guides/harbin-ice-festival.html) — 빙설대세계는 12월 하순~2월 말 운영되는 얼음 조각 테마파크입니다. 조명이 켜지는 16시 이후가 절정입니다.
+- [하얼빈 성소피아 성당과 중앙대가 — 겨울 산책](https://fortus0080-ctrl.github.io/localtrip/china/guides/harbin-sophia.html) — 러시아 정교회 성당과 유럽풍 중앙대가가 이어지는 하얼빈 중심 코스입니다. 겨울엔 조명이 특히 예쁩니다.
+- [야부리(亚布力) 스키장 — 하얼빈에서 1박 스키](https://fortus0080-ctrl.github.io/localtrip/china/guides/harbin-ski.html) — 야부리는 중국 최대 규모 스키 리조트로 하얼빈에서 차로 3시간입니다. 초보 슬로프와 장비 대여가 잘 갖춰져 있습니다.
 ## 계림
-- [계림 리강(漓江) 유람선 — 4시간 코스와 선실 등급](https://fortus0080-ctrl.github.io/chinapass/china/guides/guilin-li-river.html) — 계림에서 양숴까지 리강을 따라 4시간 유람하는 코스입니다. 20元 지폐 배경이 이 구간입니다.
-- [양숴(阳朔) 서가와 자전거 — 시골길 10km 코스](https://fortus0080-ctrl.github.io/chinapass/china/guides/guilin-yangshuo.html) — 양숴는 카르스트 봉우리 사이 시골길을 자전거로 달리는 곳입니다. 서가(西街)는 저녁에 활기가 넘칩니다.
-- [룽지(龙脊) 계단식 논 — 1박으로 일출 보기](https://fortus0080-ctrl.github.io/chinapass/china/guides/guilin-longji.html) — 룽지는 700년 된 계단식 논으로, 平安寨와 大寨 두 구역이 있습니다. 1박하며 아침 안개를 보는 것이 핵심입니다.
+- [계림 리강(漓江) 유람선 — 4시간 코스와 선실 등급](https://fortus0080-ctrl.github.io/localtrip/china/guides/guilin-li-river.html) — 계림에서 양숴까지 리강을 따라 4시간 유람하는 코스입니다. 20元 지폐 배경이 이 구간입니다.
+- [양숴(阳朔) 서가와 자전거 — 시골길 10km 코스](https://fortus0080-ctrl.github.io/localtrip/china/guides/guilin-yangshuo.html) — 양숴는 카르스트 봉우리 사이 시골길을 자전거로 달리는 곳입니다. 서가(西街)는 저녁에 활기가 넘칩니다.
+- [룽지(龙脊) 계단식 논 — 1박으로 일출 보기](https://fortus0080-ctrl.github.io/localtrip/china/guides/guilin-longji.html) — 룽지는 700년 된 계단식 논으로, 平安寨와 大寨 두 구역이 있습니다. 1박하며 아침 안개를 보는 것이 핵심입니다.
 ## 리장
-- [리장(丽江) 고성 — 입장료와 야간 혼잡 피하기](https://fortus0080-ctrl.github.io/chinapass/china/guides/lijiang-old-town.html) — 리장 고성은 나시족의 물길과 돌길이 이어진 유네스코 유산입니다. 오전엔 한적하고 밤엔 매우 붐빕니다.
-- [옥룡설산(玉龙雪山) — 4,506m 케이블카와 산소](https://fortus0080-ctrl.github.io/chinapass/china/guides/lijiang-jade-dragon.html) — 옥룡설산은 리장에서 30분 거리, 케이블카로 4,506m까지 오릅니다. 고도 반응이 있어 산소캔이 필수입니다.
-- [리장에서 샹그릴라 — 쑹찬린사와 3,300m 고도](https://fortus0080-ctrl.github.io/chinapass/china/guides/lijiang-shangri-la.html) — 샹그릴라는 티베트 문화권의 고원 도시로, 쑹찬린사(松赞林寺)가 대표 명소입니다. 리장에서 버스 3시간입니다.
+- [리장(丽江) 고성 — 입장료와 야간 혼잡 피하기](https://fortus0080-ctrl.github.io/localtrip/china/guides/lijiang-old-town.html) — 리장 고성은 나시족의 물길과 돌길이 이어진 유네스코 유산입니다. 오전엔 한적하고 밤엔 매우 붐빕니다.
+- [옥룡설산(玉龙雪山) — 4,506m 케이블카와 산소](https://fortus0080-ctrl.github.io/localtrip/china/guides/lijiang-jade-dragon.html) — 옥룡설산은 리장에서 30분 거리, 케이블카로 4,506m까지 오릅니다. 고도 반응이 있어 산소캔이 필수입니다.
+- [리장에서 샹그릴라 — 쑹찬린사와 3,300m 고도](https://fortus0080-ctrl.github.io/localtrip/china/guides/lijiang-shangri-la.html) — 샹그릴라는 티베트 문화권의 고원 도시로, 쑹찬린사(松赞林寺)가 대표 명소입니다. 리장에서 버스 3시간입니다.
 ## 샤먼
-- [샤먼 구랑위(鼓浪屿) — 페리 예매와 섬 산책](https://fortus0080-ctrl.github.io/chinapass/china/guides/xiamen-gulangyu.html) — 구랑위는 식민지 시대 건축이 남은 섬입니다. 관광객은 东渡 邮轮中心에서 페리를 타야 합니다.
-- [푸젠 토루(福建土楼) — 난징·융딩 1박 코스](https://fortus0080-ctrl.github.io/chinapass/china/guides/xiamen-tulou.html) — 흙으로 지은 원형 집단주거 토루는 세계유산입니다. 난징(南靖)과 융딩(永定) 두 군데가 대표적입니다.
+- [샤먼 구랑위(鼓浪屿) — 페리 예매와 섬 산책](https://fortus0080-ctrl.github.io/localtrip/china/guides/xiamen-gulangyu.html) — 구랑위는 식민지 시대 건축이 남은 섬입니다. 관광객은 东渡 邮轮中心에서 페리를 타야 합니다.
+- [푸젠 토루(福建土楼) — 난징·융딩 1박 코스](https://fortus0080-ctrl.github.io/localtrip/china/guides/xiamen-tulou.html) — 흙으로 지은 원형 집단주거 토루는 세계유산입니다. 난징(南靖)과 융딩(永定) 두 군데가 대표적입니다.
 ## 쿤밍
-- [쿤밍 석림(石林) — 카르스트 바위숲 반나절](https://fortus0080-ctrl.github.io/chinapass/china/guides/kunming-stone-forest.html) — 석림은 2억 년 전 해저 석회암이 융기해 만들어진 바위숲입니다. 쿤밍에서 당일치기가 가능합니다.
-- [쿤밍에서 다리(大理) — 고성과 이탑, 洱海 일주](https://fortus0080-ctrl.github.io/chinapass/china/guides/kunming-dali.html) — 다리는 백족 문화의 고성과 洱海 호수가 있는 도시입니다. 쿤밍에서 고속철 2시간입니다.
+- [쿤밍 석림(石林) — 카르스트 바위숲 반나절](https://fortus0080-ctrl.github.io/localtrip/china/guides/kunming-stone-forest.html) — 석림은 2억 년 전 해저 석회암이 융기해 만들어진 바위숲입니다. 쿤밍에서 당일치기가 가능합니다.
+- [쿤밍에서 다리(大理) — 고성과 이탑, 洱海 일주](https://fortus0080-ctrl.github.io/localtrip/china/guides/kunming-dali.html) — 다리는 백족 문화의 고성과 洱海 호수가 있는 도시입니다. 쿤밍에서 고속철 2시간입니다.
 ## 쑤저우
-- [쑤저우 정원(拙政园·留园) — 시간대 예약과 비교](https://fortus0080-ctrl.github.io/chinapass/china/guides/suzhou-gardens.html) — 쑤저우 고전 정원은 세계유산입니다. 쭤정위안이 가장 크고, 류위안이 정교합니다.
-- [쑤저우 퉁리(同里) 수향 — 배와 차의 하루](https://fortus0080-ctrl.github.io/chinapass/china/guides/suzhou-tongli.html) — 퉁리는 운하와 다리가 이어진 수향 마을입니다. 쑤저우 시내에서 지하철 4호선으로 접근합니다.
+- [쑤저우 정원(拙政园·留园) — 시간대 예약과 비교](https://fortus0080-ctrl.github.io/localtrip/china/guides/suzhou-gardens.html) — 쑤저우 고전 정원은 세계유산입니다. 쭤정위안이 가장 크고, 류위안이 정교합니다.
+- [쑤저우 퉁리(同里) 수향 — 배와 차의 하루](https://fortus0080-ctrl.github.io/localtrip/china/guides/suzhou-tongli.html) — 퉁리는 운하와 다리가 이어진 수향 마을입니다. 쑤저우 시내에서 지하철 4호선으로 접근합니다.
 ## 전국 공통
-- [중국 여행 전 위챗 세팅 — 설치부터 결제까지 30분](https://fortus0080-ctrl.github.io/chinapass/china/guides/china-wechat-setup.html) — 중국 풍경구·박물관·식당 예약은 대부분 위챗 미니프로그램입니다. 한국에서 미리 설치·실명인증·카드 등록을 끝내야 합니다.
-- [알리페이(Alipay) — 외국인 카드 등록과 QR 결제](https://fortus0080-ctrl.github.io/chinapass/china/guides/china-alipay-setup.html) — 알리페이는 중국에서 위챗 다음으로 많이 쓰이는 결제·교통 앱입니다. 외국인 카드를 등록하면 대부분 가맹점에서 QR 결제가 됩니다.
-- [중국 디디(滴滴) 호출 — 한국어 주소 입력과 바가지 방지](https://fortus0080-ctrl.github.io/chinapass/china/guides/china-didi.html) — 중국 택시는 호객·바가지가 흔합니다. 디디로 호출하면 요금이 앱에 고정되어 목적지 분쟁이 없습니다.
-- [따중띠엔핑(大众点评) — 식당 대기표·쿠폰 사용법](https://fortus0080-ctrl.github.io/chinapass/china/guides/china-meituan-dianping.html) — 따중띠엔핑은 중국의 식당 리뷰·대기표·할인쿠폰 앱입니다. 인기 식당은 원격 대기표를 뽑아 시간을 아낍니다.
-- [중국 공항 라운지 — 카드사 무료 라운지와 위챗 예약](https://fortus0080-ctrl.github.io/chinapass/china/guides/china-airport-lounge.html) — 중국 주요 공항 라운지는 프리미엄 카드로 무료 입장이 되거나, 위챗으로 30~80元에 구매할 수 있습니다.
-- [중국 택스리펀(退税) — 출국장 절차와 한도](https://fortus0080-ctrl.github.io/chinapass/china/guides/china-tax-refund.html) — 중국에서 500元 이상 구매하면 출국 시 부가세 환급을 받을 수 있습니다. 영수증과 여권, 물품 실물이 필요합니다.
-- [중국 여행 기본 예절 — 줄서기·사진·팁 문화](https://fortus0080-ctrl.github.io/chinapass/china/guides/china-etiquette.html) — 중국은 팁 문화가 없고 결제는 QR이 표준입니다. 관광지에서 사진 촬영 예절과 줄서기 방식이 한국과 다릅니다.
+- [중국 여행 전 위챗 세팅 — 설치부터 결제까지 30분](https://fortus0080-ctrl.github.io/localtrip/china/guides/china-wechat-setup.html) — 중국 풍경구·박물관·식당 예약은 대부분 위챗 미니프로그램입니다. 한국에서 미리 설치·실명인증·카드 등록을 끝내야 합니다.
+- [알리페이(Alipay) — 외국인 카드 등록과 QR 결제](https://fortus0080-ctrl.github.io/localtrip/china/guides/china-alipay-setup.html) — 알리페이는 중국에서 위챗 다음으로 많이 쓰이는 결제·교통 앱입니다. 외국인 카드를 등록하면 대부분 가맹점에서 QR 결제가 됩니다.
+- [중국 디디(滴滴) 호출 — 한국어 주소 입력과 바가지 방지](https://fortus0080-ctrl.github.io/localtrip/china/guides/china-didi.html) — 중국 택시는 호객·바가지가 흔합니다. 디디로 호출하면 요금이 앱에 고정되어 목적지 분쟁이 없습니다.
+- [따중띠엔핑(大众点评) — 식당 대기표·쿠폰 사용법](https://fortus0080-ctrl.github.io/localtrip/china/guides/china-meituan-dianping.html) — 따중띠엔핑은 중국의 식당 리뷰·대기표·할인쿠폰 앱입니다. 인기 식당은 원격 대기표를 뽑아 시간을 아낍니다.
+- [중국 공항 라운지 — 카드사 무료 라운지와 위챗 예약](https://fortus0080-ctrl.github.io/localtrip/china/guides/china-airport-lounge.html) — 중국 주요 공항 라운지는 프리미엄 카드로 무료 입장이 되거나, 위챗으로 30~80元에 구매할 수 있습니다.
+- [중국 택스리펀(退税) — 출국장 절차와 한도](https://fortus0080-ctrl.github.io/localtrip/china/guides/china-tax-refund.html) — 중국에서 500元 이상 구매하면 출국 시 부가세 환급을 받을 수 있습니다. 영수증과 여권, 물품 실물이 필요합니다.
+- [중국 여행 기본 예절 — 줄서기·사진·팁 문화](https://fortus0080-ctrl.github.io/localtrip/china/guides/china-etiquette.html) — 중국은 팁 문화가 없고 결제는 QR이 표준입니다. 관광지에서 사진 촬영 예절과 줄서기 방식이 한국과 다릅니다.

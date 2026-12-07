@@ -1,6 +1,6 @@
 # 현지인처럼 여행하기 (LocalTrip) 로드맵
 
-- **라이브 URL**: https://fortus0080-ctrl.github.io/chinapass/
+- **라이브 URL**: https://fortus0080-ctrl.github.io/localtrip/
 - **저장소**: `fortus0080-ctrl/chinapass`
 - **현재 규모 (2026-12-07)**: 총 317개 가이드 — 중국 115 · 호주 100(서호주 60%) · 멕시코 칸쿤 102
 
