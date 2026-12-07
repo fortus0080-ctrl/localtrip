@@ -46,11 +46,14 @@ body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Pretendard", 
   --dbx-ink: #0f172a;
   --dbx-line: #e5e8ef;
   --dbx-soft: #f6f7fa;
+  word-break: keep-all;
   max-width: 920px;
   margin: 0 auto;
   padding: 0 16px 44px;
 }
 .dbx a { color: #1d4ed8; }
+.dbx a.dbx-btn, .dbx a.dbx-btn:visited { color: var(--dbx-ink); }
+.dbx a.dbx-btn.primary, .dbx a.dbx-btn.dark { color: #fff; }
 .dbx-hero {
   background:
     radial-gradient(120% 150% at 100% 0%, rgba(255,255,255,.10), transparent 58%),
