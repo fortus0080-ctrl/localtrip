@@ -7,14 +7,28 @@
   <link rel="stylesheet" href="styles.css" />
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4344637937510386" crossorigin="anonymous"></script>
   <meta name="google-adsense-account" content="ca-pub-4344637937510386">
+    <style>
+      .dbx-hub { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+      .dbx-hub .stat-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin: 18px 0 6px; }
+      .dbx-hub .dbx-stat .n { font-size: 18px; }
+      .dbx-hub h2 { font-size: 20px; margin: 0 0 4px; }
+      .dbx-hub .sub { color: #64748b; font-size: 12.5px; margin: 0 0 12px; }
+      .pop-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
+      .pop-card { display: block; text-decoration: none; color: inherit; background: #fff; border: 1px solid #e5e8ef; border-radius: 14px; padding: 14px; box-shadow: 0 2px 10px rgba(15,23,42,.04); }
+      .pop-card:hover { border-color: #cbd5e1; }
+      .pop-card .t { font-weight: 850; font-size: 14px; margin-bottom: 4px; display: flex; gap: 6px; align-items: center; }
+      .pop-card .d { font-size: 12.5px; color: #64748b; line-height: 1.55; }
+      .pop-card .m { font-size: 11.5px; color: #94a3b8; margin-top: 8px; }
+    </style>
 </head>
 <body>
   <header class="topbar"><div class="container topbar-inner"><a href="../index.html" class="logo"><span class="logo-badge">MX</span><span>칸쿤다이렉트</span></a><nav class="nav-links">
+        <a href="#popular">인기 DB</a>
         <a href="#report">제보</a><a href="#guides">자사몰 직거래</a><a href="#tips">바가지 방어</a><a href="#request" class="nav-cta">견적 비교 문의</a></nav></div></header>
   <main>
     <section class="hero"><div class="container">
-      <span class="hero-pill">칸쿤 신혼여행 · 자사몰 직거래 허브</span>
-      <h1>여행사 거품 뺀 칸쿤,<br />호텔·테마파크 자사몰에서 바로 잡으세요</h1>
+      <span class="hero-pill">칸쿤 자사몰 직거래 DB · 102개</span>
+      <h1>칸쿤 호텔·테마파크,<br />자사몰 조건을 표로 비교</h1>
       <p class="hero-sub">스칼렛(Xcaret)·하얏트 지바·르블랑·아틀리에 공식몰 혜택부터<br />공항 픽업 정찰제 셔틀과 팁 노하우까지 한국어로 정리했습니다.</p>
       <div class="search-box"><input id="searchInput" type="search" placeholder="예: 스칼렛, 하얏트 지바, 르블랑, 공항 픽업, 팁..." /><button id="searchClear" type="button" class="btn-ghost" hidden>지우기</button></div>
             <div class="category-chips" id="stateChips" style="margin-bottom:10px;">
@@ -40,7 +54,51 @@
           <button type="button" class="chip" data-cat="site">유적·세노떼</button>
       </div>
     </div></section>
-    <section id="guides" class="section"><div class="container"><div class="section-head"><h2>칸쿤 공식 자사몰 직거래 가이드</h2><span id="resultCount" class="muted">102개 가이드</span></div><div id="guideGrid" class="guide-grid">
+        <section id="popular" class="section" style="padding-bottom:6px;">
+      <div class="dbx-hub">
+        <h2>인기 예약 DB 바로가기</h2>
+        <p class="sub">지금 바로 쓰는 스펙 표·복사 카드·체크리스트가 있는 페이지.</p>
+        <div class="dbx-hub stat-row">
+          <div class="dbx-stat"><div class="n">102개</div><div class="l">예약·이용 DB</div></div>
+          <div class="dbx-stat"><div class="n">11곳</div><div class="l">지역</div></div>
+          <div class="dbx-stat"><div class="n">6종</div><div class="l">예약 유형</div></div>
+          
+        </div>
+        <div class="pop-grid" style="margin-top:12px;">
+          <a class="pop-card" href="guides/xcaret-parks.html">
+            <div class="t">스칼렛·셀하·익스플로르</div>
+            <div class="d">7일 전 10% + 21일 전 15% + 2파크 이상 콤보 최대 25% 즉시 할인</div>
+            <div class="m">리비에라 마야 · 리비에라 마야</div>
+          </a>
+          <a class="pop-card" href="guides/hotel-xcaret.html">
+            <div class="t">호텔 스칼렛 자사몰</div>
+            <div class="d">테마파크 8곳 입장권+왕복 셔틀+식사 전원 포함 (1인 약 $150~$200/일 절약)</div>
+            <div class="m">리비에라 마야 · 리비에라 마야 · 스칼렛</div>
+          </a>
+          <a class="pop-card" href="guides/airport-shuttle.html">
+            <div class="t">공항 정찰제 셔틀</div>
+            <div class="d">공항 현장 택시($100~$150) 대신 왕복 $65~$85 정찰제 프라이빗 밴</div>
+            <div class="m">공항·교통 · 칸쿤 공항(CUN)</div>
+          </a>
+          <a class="pop-card" href="guides/cancun-tipping.html">
+            <div class="t">페소·팁·바가지</div>
+            <div class="d">달러 이중환전 손해 막고 1달러/20페소 지폐 준비로 팁 과다 지출 방지</div>
+            <div class="m">전역(팁·결제) · 칸쿤 전역</div>
+          </a>
+          <a class="pop-card" href="guides/isla-mujeres.html">
+            <div class="t">여인의 섬 페리</div>
+            <div class="d">호텔존 R1/R2 버스($1) + Ultramar 페리 직예매로 1인 $30 이내 자유여행</div>
+            <div class="m">여인의 섬·코즈멜 · 여인의 섬 · 치첸이트사</div>
+          </a>
+          <a class="pop-card" href="guides/hyatt-ziva-leblanc.html">
+            <div class="t">하얏트 지바·르블랑</div>
+            <div class="d">공식 멤버십 요금(Member Rate) + 리조트 크레딧($500~$1,500) 직수령</div>
+            <div class="m">칸쿤 호텔존 · 칸쿤 호텔존</div>
+          </a>
+        </div>
+      </div>
+    </section>
+<section id="guides" class="section"><div class="container"><div class="section-head"><h2>로컬 예약·이용 DB</h2><span id="resultCount" class="muted">102개 가이드</span></div><div id="guideGrid" class="guide-grid">
     <article class="card guide-card" data-region="공항·교통" data-state="공항·교통" data-city="공항·교통" data-cat="transport" data-search="칸쿤 공항(cun) 택시 바가지 피하기 — 현지 공식 프라이빗 셔틀 자사몰 칸쿤 공항(cun) 공항·교통 usa transfers / canada transfers (https://www.usatransfers.com/ / https://www.canadatransfers.com/) 칸쿤 공항 도착 게이트 밖 &#x27;상어존(shark tank)&#x27; 호객 택시에 걸리면 편도 $120 이상 바가지를 씁니다. 북미·현지 검증된 정찰제 셔틀 자사몰 직예약이 필수입니다. 칸쿤 공항 픽업 셔틀 usa transfers 택시 바가지">
       <div>
         <div class="badge-row"><span class="badge">칸쿤 공항(CUN)</span><span class="badge ok">공항 픽업·교통</span></div>

@@ -5,6 +5,7 @@ Renders every country guide page, the country hub cards/chips, sitemaps, RSS,
 llms files and machine-readable data.json from content/*.json.
 """
 import json, os, re, html, glob, datetime, zipfile
+import dbx_render
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://fortus0080-ctrl.github.io/localtrip'
@@ -37,6 +38,13 @@ CATS = {
                   'rental': '렌터카·공항', 'city': '도시·먹거리'},
     'cancun': {'hotel': '올인클루시브 호텔', 'park': '테마파크', 'transport': '공항 픽업·교통',
                'tour': '투어·액티비티', 'money': '팁·결제·안전', 'site': '유적·세노떼'},
+}
+
+# Hand-built DB pages that must never be regenerated.
+PROTECTED = {
+    'china': {'changbaishan'},
+    'australia': {'wa-esperance-bay-park'},
+    'cancun': {'xcaret-parks'},
 }
 
 LEGACY_META = {
@@ -506,9 +514,17 @@ def build():
         for f in glob.glob(os.path.join(gdir, '*.html')):
             if os.path.basename(f) not in keep:
                 os.remove(f)
+        ctx = dict(brand=BRANDS[country], cats=CATS[country], base=BASE, today=TODAY)
+        built = 0
         for e in entries:
-            open(os.path.join(gdir, e['id'] + '.html'), 'w', encoding='utf-8').write(render_guide(e, country, entries))
-        open(os.path.join(ROOT, country, 'index.html'), 'w', encoding='utf-8').write(patch_index(country, entries))
+            if e['id'] in PROTECTED[country]:
+                continue
+            open(os.path.join(gdir, e['id'] + '.html'), 'w', encoding='utf-8').write(
+                dbx_render.render_guide(e, country, entries, ctx))
+            built += 1
+        print(country, 'dbx pages built:', built, '/ protected:', len(PROTECTED[country]))
+        open(os.path.join(ROOT, country, 'index.html'), 'w', encoding='utf-8').write(
+            dbx_render.patch_hub(patch_index(country, entries), country, entries, ctx))
         open(os.path.join(ROOT, country, 'app.js'), 'w', encoding='utf-8').write(APP_JS)
         write_robots(country)
         write_sitemap(country, entries)
